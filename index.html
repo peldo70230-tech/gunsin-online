@@ -421,7 +421,7 @@ footer .disc { flex-basis: 100%; font-size: 11px; opacity: .7; margin-top: -8px;
 .news .tag { display: inline-block; font: 11px/1 var(--f-display); letter-spacing: .16em; color: var(--ink); background: var(--brass); padding: 4px 7px; margin-right: 8px; vertical-align: 2px; }
 .news h3 { margin: 0; font: 19px/1.3 var(--f-display); letter-spacing: .04em; display: inline; }
 .news p { margin: 6px 0 0; color: var(--ash); }
-.events { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 24px; }
+.events { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-top: 24px; }
 .event { border: 1px solid var(--line); padding: 14px 16px; background: rgba(0,0,0,.25); }
 .event .t { font: 500 20px/1 var(--f-mono); color: var(--brass); }
 .event .n { font: 17px/1.2 var(--f-display); letter-spacing: .06em; margin-top: 8px; }
@@ -638,9 +638,14 @@ html.onepage .scroll-hint { display: none; }
     <h2>LATEST NEWS</h2>
     <div class="body">
       <ul class="news" id="news-list">
+        <li><time datetime="2026-11-29">29 Nov 2026</time><div><span class="tag">Event</span><h3>Global Raid</h3><p>Every day at 21:00 all warriors face 9 raid bosses together. Level 50+, no party needed. Watch the trailer below.</p></div></li>
         <li><time datetime="2026-11-01">01 Nov 2026</time><div><span class="tag">Update</span><h3>Gunsin Online 1.0</h3><p>Battlefield arena, Duel Tournament, 3rd job and the first season are live.</p></div></li>
         <li><time datetime="2026-10-28">28 Oct 2026</time><div><span class="tag">Event</span><h3>Daily events</h3><p>Duel Tournament every day at 16:00, Battlefield at 20:00.</p></div></li>
       </ul>
+      <div class="uivid">
+        <video id="raid-video" src="assets/video/global_raid.mp4" poster="assets/video/global_raid.jpg" controls playsinline preload="none"></video>
+        <p class="cap"><strong>Global Raid</strong> &middot; every day at 21:00 server time &middot; Level 50+ &middot; 9 bosses, all players together. Talk to the Global Raid NPC in Temporary Fort or type /raid.</p>
+      </div>
       <div class="uivid">
         <div class="dl-tabs" role="tablist" aria-label="Interface">
           <button type="button" role="tab" class="dl-tab ui-tab" data-ui="old" aria-selected="true">Old UI</button>
@@ -652,6 +657,7 @@ html.onepage .scroll-hint { display: none; }
       <div class="events">
         <div class="event"><div class="t">16:00</div><div class="n">Duel Tournament</div><div class="next" data-at="16:00">&nbsp;</div></div>
         <div class="event"><div class="t">20:00</div><div class="n">Battlefield</div><div class="next" data-at="20:00">&nbsp;</div></div>
+        <div class="event"><div class="t">21:00</div><div class="n">Global Raid</div><div class="next" data-at="21:00">&nbsp;</div></div>
       </div>
     </div>
   </div>
