@@ -1,5 +1,5 @@
-#GUNSIN-PATCHLIST 2026-11-30 08:57:06
-529c43b79edf37881aa11c86ec52f968|1194280|0|data\Config\config.pk
+#GUNSIN-PATCHLIST 2026-11-30 16:53:04
+db51f82f84d2d9147d013fa0148a24f6|1194300|0|data\Config\config.pk
 e15365175370a59270115e1117ecb505|6866|1915|data\Config\GunsinQuestMobs.txt
 532e7b73936b8983528bf46149e1c4bf|16512|4517|data\Effect\Tex\Gunma028_01.gtx
 e144d9f670c0379e64471dd630ae450c|3126|0|data\HyperText\bof8005.bmp
@@ -136,7 +136,7 @@ d9e1301b652f1080ebdc45d67b74b507|853046|134466|data\MAPS\n_032_026.kcm
 0a5ff23a25e0dcdc9dadadbc87fe113c|853046|253248|data\MAPS\n_032_027.kcm
 598692ff5581af9ef27f4fbae6e2f1a0|787510|259382|data\MAPS\n_032_028.kcm
 ea75faa5d023c475659a04cc2e8deb8b|853046|276826|data\MAPS\n_032_029.kcm
-886a3c851733920e321d47b2f5c60341|76503|13705|data\MAPS\n_032_029.opl
+72f16bf6926ecf42541d19cde3b623eb|76269|13656|data\MAPS\n_032_029.opl
 1c8b2bb1012973981a364a2d90105dc9|590902|279653|data\MAPS\n_032_030.kcm
 e95f873af56743367f1f82234cf8933b|590902|292105|data\MAPS\n_032_031.kcm
 3ba5e3f91ef8d62680728af0c1acd340|787510|284964|data\MAPS\n_032_032.kcm
@@ -323,6 +323,20 @@ e45b6b3d00352057e38044bef3d17963|131200|94291|data\MAPS\Tex\Season_fall_03.gtx
 fe7cc2f74c9bd660489fdf46dba65301|131200|91575|data\MAPS\Tex\wild_grass_ground.gtx
 3e7c67f2a4d2381a2b3f09b127796de3|131200|93604|data\MAPS\Tex\wild_ground_mud_01.gtx
 c658bdaf94b0644f7d065da7168d4d98|131200|92293|data\MAPS\Tex\wild_ground_mud_02.gtx
+171602194b9c018bcb253e320a1745aa|120478|73323|data\Npc\Clothes\N169_b1.gb
+957600cfa0ddb390d3ea8390f3b42a96|120478|73323|data\Npc\Clothes\N200_b1.gb
+966aa24bf764de71d828d99a71053ea4|21992|18747|data\Npc\Clothes\Tex\m571_b1.gtx
+2f49e8f73f0deb0c4eb98e5257a65bcd|22000|15077|data\Npc\Clothes\Tex\m571_b2.gtx
+e58f53ffa123f4bb5e2cc6e9573d5259|174904|131992|data\Npc\Clothes\Tex\m571_b3.gtx
+5f2ed7f3d4e2d7e8b3449a1cc7c5c7ad|174904|131064|data\Npc\Clothes\Tex\m571_b4.gtx
+9b7159af5d7855a179d2161ae830d743|21992|13180|data\Npc\Clothes\Tex\m571_b5.gtx
+4c8162713e6d79d404ca020efc1a1079|21992|15863|data\Npc\Clothes\Tex\m571_b6.gtx
+e55a692c9163ce7f166534b1dc1567d3|5616|3446|data\Npc\Clothes\Tex\m571_b7.gtx
+b095384a4f16d8d6be9860334aee985c|21992|8442|data\Npc\Clothes\Tex\m571_b8.gtx
+0d6f2fd3b98c8898c7f72e48f8f79d8c|25195|9019|data\Npc\Motion\T983_0_A_01.gb
+e45e00518bc43221cf5cc7d6a3b5311f|4098|2817|data\Npc\Motion\T983_bone.gb
+0d6f2fd3b98c8898c7f72e48f8f79d8c|25195|9019|data\Npc\Motion\T990_0_A_01.gb
+579ab775876fd2a301748dd4cc31ea54|4098|2816|data\Npc\Motion\T990_bone.gb
 c5b463e4725d3ac5eda0aab711143895|43832|38862|data\OBJECTS\b\1\land\tex\4.dds
 6d63a1e6e443499a2838e50b5a1b812b|43832|38866|data\OBJECTS\b\1\land\tex\4.GTX
 8c82e234e9057b7d5ee4e48e71ecd388|43832|0|data\OBJECTS\b\1\land\tex\7.dds
@@ -748,6 +762,9 @@ e5f2fbbc7d84d0e9aef5c6c7098d2080|808|0|data\profile\[1]ddd.sys
 cd2a4243fc0900e1ce3f7b34639e07ea|808|0|data\profile\[1]dddd.sys
 bb5710b9122840daf2267c13daa656a3|3460|396|data\profile\[1]dddd_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]dddd_QUEST.sys
+d7128f9ab768ad507c010ce1f0770080|808|0|data\profile\[1]ddddd.sys
+ab88103ae91ccc1fc8c36b5610841617|3716|431|data\profile\[1]ddddd_Inven.sys
+dbb678f0fcc1bf1991b1b7b26865125f|12|0|data\profile\[1]ddddd_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]dsa.sys
 5c940639c83e0027c5ff7c9729afcb25|1028|0|data\profile\[1]dsa_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]dsa_QUEST.sys
@@ -770,8 +787,8 @@ b1861eb2c943a9081a23ef31d4635d80|808|0|data\profile\[1]dss.sys
 dd82855341e9ddd1cf6787744dbe8fb1|1924|0|data\profile\[1]eldar_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]eldar_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]esae.sys
-7ca538a8d963ec4c4fce4d3739f15081|808|0|data\profile\[1]GOB.sys
-48090e89b23bbdd21de3225f3d9472b0|18436|1577|data\profile\[1]GOB_Inven.sys
+63db7a0bbbd18035bc3ce4a33cf3dad3|808|0|data\profile\[1]GOB.sys
+6081c582d50a15260a6f5f5a99784337|18436|1590|data\profile\[1]GOB_Inven.sys
 5307212e784903de70625a890b6130cc|12|0|data\profile\[1]GOB_QUEST.sys
 a7d01f17eaaea93924eac5253f0136b3|808|0|data\profile\[1]HERMIT.sys
 294918d9b49e03210ffa59c07cdb29ef|6532|680|data\profile\[1]HERMIT_Inven.sys
@@ -779,8 +796,8 @@ a7d01f17eaaea93924eac5253f0136b3|808|0|data\profile\[1]HERMIT.sys
 3378dafabf202f32b7fafbca55ed8c4f|808|0|data\profile\[1]IG.sys
 b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IG_QUEST.sys
-f0b44020c3869054251c36e9bd0fa891|808|0|data\profile\[1]Intense.sys
-a03f181a7b75b475c1db7d81d93868f3|23044|1972|data\profile\[1]Intense_Inven.sys
+0ab199d2e1b45570fa8f82035e17811f|808|0|data\profile\[1]Intense.sys
+c4ef87643d3c43cef6e8c2ca9da49bea|23044|1986|data\profile\[1]Intense_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]IntenseARCH.sys
 622dd874d471d6a77afa2d36d9b9760d|808|0|data\profile\[1]Intensee.sys
@@ -825,6 +842,9 @@ e4ab6a4d598c0c90b183f56778d23b64|3588|474|data\profile\[1]THIEF_Inven.sys
 b41cf4a048d984b37311ca1279495889|808|0|data\profile\[1]THIEF1.sys
 704a260b19519ad27fea10ad021e5a82|1156|0|data\profile\[1]THIEF1_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]THIEF1_QUEST.sys
+8d1a349b781c5841b1a2b177bdae2f00|808|0|data\profile\[1]thiefe.sys
+aa08d0c94bfb92eef9b5b118bf25d19e|3204|350|data\profile\[1]thiefe_Inven.sys
+5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]thiefe_QUEST.sys
 1e4aa455f8f6ea357b581829978d8b2e|808|0|data\profile\[1]THIEFIS.sys
 f2117f0947c88dde205b2dd6492e712c|1284|0|data\profile\[1]THIEFIS_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]THIEFIS_QUEST.sys
@@ -1032,8 +1052,9 @@ d4a3f417aad25227bea9e60c360d0364|8456|314|data\UI\stari-tab1-on.bmp
 825a7bd39be861ce13266c78bd1d2a35|8454|321|data\UI\stari-tab2-on.bmp
 ab59a8d6c6f47b4b567e8a8cf2ee01e1|1134534|1170|data\UI\UI-boo-back.bmp
 a6335895ea1de4158063cfd1b908714e|1463768|42687|data\UI\UI-Login-popup-image.bmp
-a9f1c0249bf1c82f765dbbe00e3ea089|246784|106295|Engine.dll
-fe61b0339675241fb21d2355dcd896ea|145408|0|GunsinLauncher.exe
+7751c05e61dd7f26357a9a8a3ea82a25|246784|106296|Engine.dll
+3fa6edfa687cd82b890f9fe0312836ce|145920|0|GunsinLauncher.exe
+f9ccaadd1ed700421decffcbce2ebf3d|27|0|launch.tok
 1b9e1ac2a41bfc5a15af3e6e6be60db0|30890|13056|map\lib\stone01.gb
 c1921f200bfd9729d0f2e837165bba54|2889482|2472615|uiset\new\data\HyperText\nui\script.pk
 e24e5e930b3791f926112d1a15fa91f9|224|0|uiset\new\data\UI\action-prograss-l.bmp
@@ -1053,7 +1074,7 @@ d17ca667f42addfccf9498bbb7a11bf8|308|0|uiset\new\data\UI\main-prograss-red-c.bmp
 50037a6468db4e7de309e67ca1f35748|74|0|uiset\new\data\UI\main-prograss-target mophp-r.bmp
 b9e44d0ed3f9e19e87d1154d858d0ce9|16438|5543|uiset\new\data\UI\stari-kompas.bmp
 5eba2b09a9a9a82ed98b83cdbc64373a|5709824|2330598|uiset\new\engine.exe
-16ae6f3369734e2c963135811d708e7a|2771697|0|uiset\old\data\HyperText\nui\script.pk
+8faabb095f18d39bfefb6be9d6264c0c|2771731|0|uiset\old\data\HyperText\nui\script.pk
 eeea15ad0983516869a4e8da980554c1|18596|3330|uiset\old\data\UI\700+_down.bmp
 9b482a579c523742d3a41fc903ac4c31|18596|3299|uiset\old\data\UI\700+_nor.bmp
 edd01c86577677d1bf5fa56e4ab41ddc|18596|2906|uiset\old\data\UI\700+_up.bmp
