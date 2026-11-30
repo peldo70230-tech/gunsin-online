@@ -2,6 +2,10 @@
 # Najnoviji update pisi NA VRH. Redovi koji pocinju sa # se ne prikazuju.
 # Poslije izmjene pokreni OBJAVI_UPDATE.bat
 
+Update 30.11.2026
+- Christmas music! Jingle Bells now plays in the game for the holidays
+- You can turn it off in the launcher: Settings > Christmas music
+
 Update 27.11.2026
 - NEW: Global Raid! Every day at 21:00 (server time) the raid opens for 10 minutes. Level 50+, all players together, no party needed.
 - Join with /raid or through the new Global Raid NPC in Temporary Fort. 9 rounds, a new raid boss every round.
