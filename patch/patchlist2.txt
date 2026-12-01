@@ -1,5 +1,5 @@
-#GUNSIN-PATCHLIST 2026-12-01 22:13:13
-b0172b5e4f9e088d367a01c224a8db2b|1194300|0|data\Config\config.pk
+#GUNSIN-PATCHLIST 2026-12-01 22:41:59
+d1dbc0556a4315c4c14227b42ac332fb|1194300|0|data\Config\config.pk
 e15365175370a59270115e1117ecb505|6866|1915|data\Config\GunsinQuestMobs.txt
 532e7b73936b8983528bf46149e1c4bf|16512|4517|data\Effect\Tex\Gunma028_01.gtx
 e144d9f670c0379e64471dd630ae450c|3126|0|data\HyperText\bof8005.bmp
@@ -812,6 +812,9 @@ c4ef87643d3c43cef6e8c2ca9da49bea|23044|1986|data\profile\[1]Intense_Inven.sys
 1be329ba33113a6e9b8b6d3dbc37a234|808|0|data\profile\[1]kjjj.sys
 abad7cda0e692400fe78f085abfc471f|772|0|data\profile\[1]kjjj_Inven.sys
 b9e24ba654cc4b15369c6b5ae95a068a|12|0|data\profile\[1]kjjj_QUEST.sys
+953e260a2aac59d2d1bb9d8b627c045e|808|0|data\profile\[1]mage1.sys
+3db50a7c9e1e407f7d4be470cc9a8548|4100|449|data\profile\[1]mage1_Inven.sys
+5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]mage1_QUEST.sys
 2e01c9e31f1c87c01cd08e83ae4a04bd|808|0|data\profile\[1]quest.sys
 2f97cde38660a86affffa6f6491e193b|9220|783|data\profile\[1]quest_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]quest_QUEST.sys
