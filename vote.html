@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glasaj za Gunsin Online</title>
+<meta name="description" content="Glasaj za Gunsin Online na top-kal.com. Otvaranje 25.12.2026.">
+<meta property="og:title" content="Glasaj za Gunsin Online">
+<meta property="og:description" content="Svaki glas nas gura prema vrhu top-kal liste. Otvaranje 25.12.2026.">
+<meta property="og:image" content="https://gunsinonline.com/assets/og.jpg">
+<meta property="og:url" content="https://gunsinonline.com/vote.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.ico">
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #140d09; color: #f4ead8; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .box { max-width: 440px; padding: 32px 24px; text-align: center; }
+  h1 { font-size: 26px; letter-spacing: 2px; color: #e8c37a; margin: 0 0 12px; }
+  p { font-size: 17px; line-height: 1.5; margin: 0 0 18px; }
+  .btn { display: block; padding: 16px; border-radius: 12px; font-size: 18px; font-weight: 700; text-decoration: none;
+         margin: 0 0 12px; border: 0; width: 100%; box-sizing: border-box; cursor: pointer; }
+  .main { background: #c2410c; color: #fff7ed; }
+  .sec { background: transparent; color: #f4ead8; border: 2px solid #e8c37a; }
+  .steps { text-align: left; background: rgba(232,195,122,.08); border-radius: 12px; padding: 14px 18px; font-size: 16px; line-height: 1.6; }
+  #inapp { display: none; }
+  small { color: #b8a98f; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>GUNSIN ONLINE</h1>
+  <p id="msg">Otvaram stranicu za glasanje...</p>
+  <div id="inapp">
+    <p>Otvorio si link unutar aplikacije (Facebook, Instagram, Messenger...). Tu se može glasati samo preko Discorda.
+       Za glasanje preko <b>Google (email)</b> računa otvori link u Chromeu ili Safariju:</p>
+    <div class="steps">
+      1. Gore desno pritisni <b>⋯</b> (tri tačkice)<br>
+      2. Izaberi <b>Otvori u browseru</b> / <b>Open in browser</b> / <b>Open in Safari</b>
+    </div>
+    <p></p>
+    <button class="btn sec" id="copy" type="button">Kopiraj link</button>
+    <a class="btn main" id="go" href="https://top-kal.com/server/778/gunsin-online#/vote">Glasaj ovdje (samo Discord)</a>
+    <small>Hvala na glasu! Otvaranje 25.12.2026.</small>
+  </div>
+</div>
+<script>
+(function () {
+  var VOTE = "https://top-kal.com/server/778/gunsin-online#/vote";
+  var SELF = "https://gunsinonline.com/vote.html";
+  var ua = navigator.userAgent || "";
+  var inApp = /FBAN|FBAV|FB_IAB|FBIOS|FB4A|Instagram|Messenger|MessengerForiOS|Line\/|Twitter|TikTok|musical_ly|Snapchat|Discord/i.test(ua);
+  var android = /Android/i.test(ua);
+  var ios = /iPhone|iPad|iPod/i.test(ua);
+  var tried = /[?&]tried=1/.test(location.search);
+
+  function showHelp() {
+    document.getElementById("msg").style.display = "none";
+    document.getElementById("inapp").style.display = "block";
+  }
+
+  document.getElementById("copy").onclick = function () {
+    var b = this;
+    function done() { b.textContent = "Link kopiran - zalijepi ga u Chrome/Safari"; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(SELF).then(done, function () { prompt("Kopiraj link:", SELF); });
+    } else { prompt("Kopiraj link:", SELF); }
+  };
+
+  if (!inApp) { location.replace(VOTE); return; }
+  if (tried) { showHelp(); return; }
+
+  if (android) {
+    // Pokusaj otvoriti u Chromeu; ako ne uspije, vrati se ovdje i pokazi upute
+    location.href = "intent://gunsinonline.com/vote.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" +
+      encodeURIComponent(SELF + "?tried=1") + ";end";
+  } else if (ios) {
+    location.href = "x-safari-" + SELF;
+  }
+  setTimeout(showHelp, 1500);
+})();
+</script>
+</body>
+</html>
