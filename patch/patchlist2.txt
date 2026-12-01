@@ -1,5 +1,5 @@
-#GUNSIN-PATCHLIST 2026-12-01 11:51:59
-7ed484b2730cd1e81ecd515b8de661af|1194300|0|data\Config\config.pk
+#GUNSIN-PATCHLIST 2026-12-01 16:47:26
+fd82effb9857d2fff191bdebee728602|1194300|0|data\Config\config.pk
 e15365175370a59270115e1117ecb505|6866|1915|data\Config\GunsinQuestMobs.txt
 532e7b73936b8983528bf46149e1c4bf|16512|4517|data\Effect\Tex\Gunma028_01.gtx
 e144d9f670c0379e64471dd630ae450c|3126|0|data\HyperText\bof8005.bmp
@@ -763,7 +763,7 @@ cd2a4243fc0900e1ce3f7b34639e07ea|808|0|data\profile\[1]dddd.sys
 bb5710b9122840daf2267c13daa656a3|3460|396|data\profile\[1]dddd_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]dddd_QUEST.sys
 d7128f9ab768ad507c010ce1f0770080|808|0|data\profile\[1]ddddd.sys
-ab88103ae91ccc1fc8c36b5610841617|3716|431|data\profile\[1]ddddd_Inven.sys
+047e1fe76a4e48fc7c3ed81c84bad67f|3460|409|data\profile\[1]ddddd_Inven.sys
 dbb678f0fcc1bf1991b1b7b26865125f|12|0|data\profile\[1]ddddd_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]dsa.sys
 5c940639c83e0027c5ff7c9729afcb25|1028|0|data\profile\[1]dsa_Inven.sys
@@ -1073,7 +1073,7 @@ d17ca667f42addfccf9498bbb7a11bf8|308|0|uiset\new\data\UI\main-prograss-red-c.bmp
 50037a6468db4e7de309e67ca1f35748|74|0|uiset\new\data\UI\main-prograss-target mophp-r.bmp
 b9e44d0ed3f9e19e87d1154d858d0ce9|16438|5543|uiset\new\data\UI\stari-kompas.bmp
 5eba2b09a9a9a82ed98b83cdbc64373a|5709824|2330598|uiset\new\engine.exe
-8faabb095f18d39bfefb6be9d6264c0c|2771731|0|uiset\old\data\HyperText\nui\script.pk
+b72990f35bb809990ef6abdc45a38bee|2818258|0|uiset\old\data\HyperText\nui\script.pk
 eeea15ad0983516869a4e8da980554c1|18596|3330|uiset\old\data\UI\700+_down.bmp
 9b482a579c523742d3a41fc903ac4c31|18596|3299|uiset\old\data\UI\700+_nor.bmp
 edd01c86577677d1bf5fa56e4ab41ddc|18596|2906|uiset\old\data\UI\700+_up.bmp
