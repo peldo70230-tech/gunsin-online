@@ -348,6 +348,7 @@ input, textarea { cursor: text; }
 .coin-hint { color: var(--ash); font-size: 13px; text-align: center; margin-top: 6px; }
 .pack[aria-pressed="true"] { border-color: var(--brass); background: rgba(209,171,99,.14); box-shadow: inset 0 0 0 1px var(--brass); }
 .pp-buttons { margin-bottom: 8px; min-height: 0; }
+.pp-slot + .pp-slot { margin-top: 14px; }
 .pp-buttons:not(:empty) + .btn { margin-top: 2px; }
 .payinfo { margin-top: 14px; border: 1px solid var(--brass); background: rgba(209,171,99,.07); padding: 12px; }
 .payinfo .pay-t { margin: 0 0 8px; font-size: 15px; }
@@ -1483,8 +1484,10 @@ html.onepage .scroll-hint { display: none; }
     sc.src = "https://www.paypal.com/sdk/js?client-id=" + encodeURIComponent(cid) + "&currency=EUR&intent=capture&disable-funding=paylater,venmo";
     sc.onload = function () {
       if (!window.paypal) return;
-      window.paypal.Buttons({
-        style: { layout: "vertical", color: "gold", shape: "rect", label: "pay", height: 42 },
+      // two separate buttons (PayPal and card) with a gap between them, instead of one joined block
+      var ppOpts = function (fs, style) { return {
+        fundingSource: fs,
+        style: style,
         onClick: function (data, actions) { if (!curChar()) { stat("shop-status", "Choose a character first.", true); return actions.reject(); } if (!coinsOk()) { stat("shop-status", "Enter between " + CMIN + " and " + CMAX + " Donation Coins.", true); return actions.reject(); } stat("shop-status", ""); return actions.resolve(); },
         createOrder: function () {
           var c = curChar();
@@ -1501,7 +1504,15 @@ html.onepage .scroll-hint { display: none; }
         },
         onCancel: function () { stat("shop-status", "Payment cancelled."); },
         onError: function () { stat("shop-status", "PayPal error. Please try again.", true); }
-      }).render("#pp-buttons");
+      }; };
+      var box = document.getElementById("pp-buttons");
+      [[window.paypal.FUNDING.PAYPAL, { layout: "vertical", color: "gold", shape: "rect", label: "pay", height: 42 }],
+       [window.paypal.FUNDING.CARD, { layout: "vertical", color: "black", shape: "rect", height: 42 }]].forEach(function (b) {
+        var btn = window.paypal.Buttons(ppOpts(b[0], b[1]));
+        if (btn.isEligible && !btn.isEligible()) return;
+        var slot = document.createElement("div"); slot.className = "pp-slot"; box.appendChild(slot);
+        btn.render(slot);
+      });
     };
     sc.onerror = function () { ppLoaded = false; };
     document.head.appendChild(sc);
