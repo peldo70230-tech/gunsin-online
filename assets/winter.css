@@ -5,23 +5,12 @@
 /* Falling snow canvas: over the scenes, under the nav and floating buttons */
 .winter .snowfall { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 30; pointer-events: none; }
 
-/* Colder shadows over the painted scenes */
-.winter .scene::before { background: linear-gradient(180deg, rgba(8,12,24,.40), rgba(10,14,26,.12) 40%, rgba(8,12,24,.80)); }
-.winter .vign { background:
-  radial-gradient(ellipse at center, transparent 45%, rgba(0,2,8,.62) 100%),
-  radial-gradient(ellipse at center, transparent 62%, rgba(170,205,240,.10) 100%),
-  linear-gradient(rgba(36,70,130,.14), rgba(36,70,130,.14)); }
-
 /* Frost line under the top bar */
-.winter .nav { border-bottom-color: rgba(200,222,245,.28); }
 .winter .frostline { position: absolute; left: 0; right: 0; top: 100%; height: 26px; pointer-events: none;
-  background: linear-gradient(rgba(200,225,250,.10), transparent); }
+  background: linear-gradient(rgba(255,255,255,.06), transparent); }
 .winter .frostline::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(225,240,255,.75) 30%, rgba(225,240,255,.75) 70%, transparent);
-  box-shadow: 0 0 10px rgba(170,210,255,.45); }
-
-/* Cold glow on the big title */
-.winter .home .han { filter: drop-shadow(0 6px 30px rgba(0,0,0,.7)) drop-shadow(0 0 26px rgba(150,195,245,.32)); }
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.55) 30%, rgba(255,255,255,.55) 70%, transparent);
+  box-shadow: 0 0 8px rgba(255,255,255,.25); }
 
 /* Opening countdown on the home screen, in the site's own type */
 .winter .opening { margin: 34px auto 0; max-width: 620px; animation: rise 1.2s cubic-bezier(.2,.7,.2,1) both .9s; }
@@ -38,6 +27,18 @@
   .winter .opening .u b { font-size: 28px; }
   .winter .opening .ok { letter-spacing: .2em; font-size: 12px; }
 }
+
+/* Snow lying on clickable buttons */
+.winter .snowcap { position: absolute; left: -3px; right: -3px; top: -7px; height: 12px; z-index: 3; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='12' viewBox='0 0 140 12' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ffffff'/%3E%3Cstop offset='.55' stop-color='%23f1f3f5'/%3E%3Cstop offset='1' stop-color='%23c9ced4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url%28%23s%29' d='M0 12 V4.5 C7 4.2 11 2.6 19 2.9 C27 3.2 30 4.6 38 4.3 C47 4 50 1.6 61 1.8 C71 2 74 4.1 83 4.0 C92 3.9 96 2.4 106 2.7 C115 3 120 4.8 128 4.6 C133 4.5 137 4.4 140 4.5 V12 Z'/%3E%3Ccircle cx='46.0' cy='4.6' r='0.50' fill='%23fff' opacity='0.54'/%3E%3Ccircle cx='74.9' cy='5.5' r='0.32' fill='%23fff' opacity='0.75'/%3E%3Ccircle cx='7.1' cy='5.7' r='0.32' fill='%23fff' opacity='0.55'/%3E%3Ccircle cx='59.7' cy='7.3' r='0.34' fill='%23fff' opacity='0.61'/%3E%3Ccircle cx='87.3' cy='7.8' r='0.47' fill='%23fff' opacity='0.70'/%3E%3Ccircle cx='134.8' cy='4.2' r='0.56' fill='%23fff' opacity='0.64'/%3E%3Ccircle cx='21.6' cy='4.5' r='0.39' fill='%23fff' opacity='0.91'/%3E%3Ccircle cx='26.6' cy='6.3' r='0.49' fill='%23fff' opacity='0.69'/%3E%3Ccircle cx='76.5' cy='4.3' r='0.32' fill='%23fff' opacity='0.60'/%3E%3Ccircle cx='94.5' cy='5.7' r='0.39' fill='%23fff' opacity='0.79'/%3E%3Ccircle cx='63.6' cy='5.2' r='0.54' fill='%23fff' opacity='0.85'/%3E%3Ccircle cx='35.2' cy='6.3' r='0.46' fill='%23fff' opacity='0.94'/%3E%3Ccircle cx='101.2' cy='5.2' r='0.59' fill='%23fff' opacity='0.56'/%3E%3Ccircle cx='58.9' cy='7.0' r='0.35' fill='%23fff' opacity='0.74'/%3E%3C/svg%3E") 0 0 / 140px 12px repeat-x;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 7px, #000 calc(100% - 7px), transparent);
+          mask: linear-gradient(90deg, transparent, #000 7px, #000 calc(100% - 7px), transparent);
+  filter: drop-shadow(0 1px 1.5px rgba(0,0,0,.45)); }
+.winter .snowcap.word { left: 8px; right: 8px; top: -1px; height: 8px; background-size: 94px 8px;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 5px, #000 calc(100% - 5px), transparent);
+          mask: linear-gradient(90deg, transparent, #000 5px, #000 calc(100% - 5px), transparent); }
+.winter .logo .snowcap.word { left: -2px; right: -2px; top: -7px; }
+.winter .snowcap.inside { left: 0; right: 0; top: -4px; }
 
 /* Small page (vote.html) */
 .winter .box { position: relative; z-index: 31; }
