@@ -133,7 +133,7 @@ a { color: inherit; }
 @media (max-width: 760px) { .stage .bgimg.dlimg { object-position: 83% 40%; filter: brightness(.6) saturate(1.05); } #download .stage::after { background: rgba(10,6,6,.25); } }
 .stage .bgimg.regimg { filter: brightness(.88) saturate(1.05); object-position: 0% 15%; }
 #register .stage::after { content: ""; position: absolute; inset: 0; background: linear-gradient(270deg, rgba(10,6,6,.7) 0%, rgba(10,6,6,.45) 40%, rgba(10,6,6,0) 62%); }
-@media (max-width: 760px) { .stage .bgimg.regimg { object-position: 22% 40%; filter: brightness(.6) saturate(1.05); } #register .stage::after { background: rgba(10,6,6,.25); } }
+@media (max-width: 760px) { .stage .bgimg.regimg { object-position: 40% 30%; filter: brightness(.6) saturate(1.05); } #register .stage::after { background: rgba(10,6,6,.25); } }
 .stage .bgimg.accimg { filter: brightness(.6) saturate(1.05); object-position: 50% 45%; }
 .stage .bgimg.rankimg { filter: brightness(.72) saturate(1.05); object-position: 50% 20%; }
 .stage .bgimg.rulesimg { filter: brightness(.68) saturate(1.05); object-position: 50% 35%; }
@@ -635,7 +635,7 @@ html.onepage .scroll-hint { display: none; }
 </section>
 
 <section class="scene side-l" id="news">
-  <div class="stage" data-scene="fortress" style="--fog:rgba(140,170,220,.4)" aria-hidden="true"><img class="bgimg newsimg" data-d="0.15" src="assets/news_knight.jpg" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
+  <div class="stage" data-scene="fortress" style="--fog:rgba(140,170,220,.4)" aria-hidden="true"><img class="bgimg newsimg" data-d="0.15" src="assets/news_knight.jpg?v=3" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
   <div class="panel">
     <h2>LATEST NEWS</h2>
     <div class="body">
@@ -660,7 +660,7 @@ html.onepage .scroll-hint { display: none; }
 </section>
 
 <section class="scene side-r" id="download">
-  <div class="stage" data-scene="dragon" style="--fog:rgba(255,215,150,.45)" aria-hidden="true"><img class="bgimg dlimg" data-d="0.15" src="assets/dl_thief.jpg" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
+  <div class="stage" data-scene="dragon" style="--fog:rgba(255,215,150,.45)" aria-hidden="true"><img class="bgimg dlimg" data-d="0.15" src="assets/dl_thief.jpg?v=2" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
   <div class="panel">
     <h2>DOWNLOAD<br>GAME CLIENT</h2>
     <div class="body">
@@ -690,7 +690,7 @@ html.onepage .scroll-hint { display: none; }
 </section>
 
 <section class="scene side-l" id="register">
-  <div class="stage" data-scene="temple" style="--fog:rgba(200,235,215,.4)" aria-hidden="true"><img class="bgimg regimg" data-d="0.15" src="assets/reg_mage.jpg" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
+  <div class="stage" data-scene="temple" style="--fog:rgba(200,235,215,.4)" aria-hidden="true"><img class="bgimg regimg" data-d="0.15" src="assets/reg_mage.jpg?v=2" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
   <div class="panel narrow">
     <h2>CREATE ACCOUNT</h2>
     <div class="body">
@@ -709,7 +709,7 @@ html.onepage .scroll-hint { display: none; }
 </section>
 
 <section class="scene" id="account">
-  <div class="stage" data-scene="duel" style="--fog:rgba(255,120,80,.35)" aria-hidden="true"><img class="bgimg accimg" data-d="0.15" src="assets/acc_town.jpg" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
+  <div class="stage" data-scene="duel" style="--fog:rgba(255,120,80,.35)" aria-hidden="true"><img class="bgimg accimg" data-d="0.15" src="assets/acc_town.jpg?v=2" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
   <div class="panel" id="acc-panel">
     <h2><span class="t-guest">LOGIN</span><span class="t-user">MY ACCOUNT</span></h2>
     <div class="body">
@@ -863,7 +863,7 @@ html.onepage .scroll-hint { display: none; }
 </section>
 
 <section class="scene side-r" id="ranking">
-  <div class="stage" data-scene="dragon" style="--fog:rgba(255,200,140,.4)" aria-hidden="true"><img class="bgimg rankimg" data-d="0.15" src="assets/rank_village.jpg" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
+  <div class="stage" data-scene="dragon" style="--fog:rgba(255,200,140,.4)" aria-hidden="true"><img class="bgimg rankimg" data-d="0.15" src="assets/rank_village.jpg?v=2" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
   <div class="panel">
     <h2>RANKING</h2>
     <div class="body">
@@ -882,7 +882,7 @@ html.onepage .scroll-hint { display: none; }
 </section>
 
 <section class="scene" id="rules">
-  <div class="stage" data-scene="battle" style="--fog:rgba(220,200,170,.35)" aria-hidden="true"><img class="bgimg rulesimg" data-d="0.15" src="assets/rules_gate.jpg" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
+  <div class="stage" data-scene="battle" style="--fog:rgba(220,200,170,.35)" aria-hidden="true"><img class="bgimg rulesimg" data-d="0.15" src="assets/rules_gate.jpg?v=2" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
   <div class="panel">
     <h2>RULES</h2>
     <div class="body">
