@@ -54,18 +54,20 @@ var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CE
         var visible = cs.borderTopStyle !== "none" && parseFloat(cs.borderTopWidth) > 0 || !/rgba\(0, 0, 0, 0\)|transparent/.test(cs.backgroundColor) || cs.backgroundImage !== "none";
         if (!visible) return;
         if (cs.position === "static") el.style.position = "relative";
-        var c = document.createElement("span"); c.className = "snowcap"; c.setAttribute("aria-hidden", "true");
-        if (cs.overflow === "hidden") c.classList.add("inside");
-        c.style.backgroundPosition = Math.round(Math.random() * 140) + "px 0";
-        el.classList.add("has-snow"); el.appendChild(c);
+        var c = document.createElement("span"); c.className = "snowcap v" + Math.floor(Math.random() * 4); c.setAttribute("aria-hidden", "true");
+        if (cs.overflow === "hidden") { if (el.closest(".nav")) el.style.overflow = "visible"; else c.classList.add("inside"); }
+        var hh = Math.round(Math.min(17, 10 + r.width / 45)); c.style.height = hh + "px"; c.style.top = -(hh - 4) + "px";
+        el.classList.add("has-snow");
+        if (cs.clipPath && cs.clipPath !== "none") {  /* cut corners would hide the snow: hold it in a wrapper instead */
+          var w = document.createElement("span"); w.className = "snow-wrap"; el.parentNode.insertBefore(w, el); w.appendChild(el); w.appendChild(c); c.style.top = (el.offsetTop - hh + 6) + "px";
+        } else el.appendChild(c);
       });
     }
-    /* Snow on the menu words and the logo text */
-    [].forEach.call(document.querySelectorAll(".menu a, .logo .han, .logo .lat"), function (el) {
+    /* Snow on the menu words */
+    [].forEach.call(document.querySelectorAll(".menu a"), function (el) {
       if (el.querySelector(":scope > .snowcap")) return;
       if (getComputedStyle(el).position === "static") el.style.position = "relative";
-      var c = document.createElement("span"); c.className = "snowcap word"; c.setAttribute("aria-hidden", "true");
-      c.style.backgroundPosition = Math.round(Math.random() * 110) + "px 0";
+      var c = document.createElement("span"); c.className = "snowcap word v" + Math.floor(Math.random() * 4); c.setAttribute("aria-hidden", "true");
       el.appendChild(c);
     });
 
@@ -75,8 +77,8 @@ var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CE
         var a = c.parentNode, tn = a.firstChild; if (!tn || tn.nodeType !== 3) return;
         var rg = document.createRange(); rg.selectNodeContents(tn); var tr = rg.getBoundingClientRect(), ar = a.getBoundingClientRect();
         if (!tr.width) return;
-        c.style.left = (tr.left - ar.left - 3) + "px"; c.style.right = "auto"; c.style.width = (tr.width + 6) + "px";
-        c.style.top = (tr.top - ar.top - 6) + "px";
+        c.style.left = (tr.left - ar.left - 4) + "px"; c.style.right = "auto"; c.style.width = (tr.width + 8) + "px";
+        c.style.top = (tr.top - ar.top - 8) + "px";
       });
     }
     fitWords(); window.addEventListener("resize", fitWords);
@@ -85,8 +87,8 @@ var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CE
     var capT = null;
     new MutationObserver(function () { clearTimeout(capT); capT = setTimeout(capAll, 250); }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["hidden", "class"] });
 
-    /* Falling snow: WebGL, every flake moves on the graphics card */
-    if (reduce) return;
+    /* Falling snow: WebGL, every flake moves on the graphics card.
+       Shown even when Windows animations are off, just calmer (fewer and slower flakes). */
     var cv = document.createElement("canvas"); cv.className = "snowfall"; cv.setAttribute("aria-hidden", "true");
     document.body.appendChild(cv);
     var gl = cv.getContext("webgl", { alpha: true, premultipliedAlpha: true, antialias: false }) || cv.getContext("experimental-webgl");
@@ -122,7 +124,7 @@ var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CE
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, tc);
     gl.generateMipmap(gl.TEXTURE_2D);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
-    var N = innerWidth < 700 ? 35 : innerWidth < 1200 ? 60 : 85;
+    var N = innerWidth < 700 ? 35 : innerWidth < 1200 ? 60 : 85; if (reduce) N = Math.round(N * .5);
     var data = new Float32Array(N * 4);
     for (var i = 0; i < N; i++) { data[i * 4] = Math.random(); data[i * 4 + 1] = Math.random(); data[i * 4 + 2] = Math.random(); data[i * 4 + 3] = Math.random(); }
     var buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
@@ -135,7 +137,7 @@ var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CE
     var t = 0, wind = 0, last = performance.now(), running = true;
     function frame(now) {
       if (!running) return;
-      var dt = Math.min(.05, (now - last) / 1000); last = now; t = (t + dt) % 4000;
+      var dt = Math.min(.05, (now - last) / 1000); last = now; t = (t + dt * (reduce ? .5 : 1)) % 4000;
       wind = (wind + (Math.sin(t * .11) * .010 + Math.sin(t * .37) * .004 + .003) * dt) % 1;
       gl.uniform1f(uT, t); gl.uniform1f(uW, wind);
       gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.POINTS, 0, N);
