@@ -1,4 +1,4 @@
-/* Gunsin Online: winter theme (falling snow, icicles, snow on buttons, opening countdown).
+/* Gunsin Online: winter theme (falling snow, frost line, opening countdown).
    Settings: */
 var WINTER_UNTIL = "2027-01-15T00:00:00+01:00";  /* the theme switches itself off after this date */
 var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CET); set the exact hour here */
@@ -11,17 +11,9 @@ var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CE
   function ready(fn) { if (document.readyState !== "loading") fn(); else document.addEventListener("DOMContentLoaded", fn); }
 
   ready(function () {
-    /* Icicles under the top bar */
+    /* Thin frost line under the top bar */
     var nav = document.querySelector(".nav");
-    if (nav) { var ic = document.createElement("span"); ic.className = "icicles"; ic.setAttribute("aria-hidden", "true"); nav.appendChild(ic); }
-
-    /* Snow on buttons and boxes */
-    var capSel = ".btn.primary, .dl-btn:not(.soon), .login-btn, .vote-float, .event, .dcard, .box .btn.main";
-    [].forEach.call(document.querySelectorAll(capSel), function (el) {
-      if (el.closest(".home .actions") || el.querySelector(":scope > .snowcap")) return;
-      var c = document.createElement("span"); c.className = "snowcap"; c.setAttribute("aria-hidden", "true");
-      el.classList.add("has-snow"); el.appendChild(c);
-    });
+    if (nav) { var fl = document.createElement("span"); fl.className = "frostline"; fl.setAttribute("aria-hidden", "true"); nav.appendChild(fl); }
 
     /* Opening countdown under the home title */
     var tag = document.querySelector(".home .tag") || document.querySelector(".home h1");
@@ -30,11 +22,10 @@ var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CE
       var box = document.createElement("div"); box.className = "opening";
       box.innerHTML = '<div class="ok" id="open-label">GRAND OPENING · 25 DECEMBER 2026</div>' +
         '<div class="cd" id="open-cd">' +
-          '<div class="u has-snow"><b id="cd-d">--</b><span>DAYS</span></div>' +
-          '<div class="u has-snow"><b id="cd-h">--</b><span>HOURS</span></div>' +
-          '<div class="u has-snow"><b id="cd-m">--</b><span>MIN</span></div>' +
-          '<div class="u has-snow"><b id="cd-s">--</b><span>SEC</span></div></div>' ;
-      [].forEach.call(box.querySelectorAll(".u"), function (u) { var c = document.createElement("span"); c.className = "snowcap"; c.setAttribute("aria-hidden", "true"); u.appendChild(c); });
+          '<div class="u"><b id="cd-d">--</b><span>DAYS</span></div>' +
+          '<div class="u"><b id="cd-h">--</b><span>HOURS</span></div>' +
+          '<div class="u"><b id="cd-m">--</b><span>MIN</span></div>' +
+          '<div class="u"><b id="cd-s">--</b><span>SEC</span></div></div>' ;
       tag.parentNode.insertBefore(box, tag.nextSibling);
       var p2 = function (n) { return (n < 10 ? "0" : "") + n; };
       var cdTick = function () {
@@ -60,14 +51,14 @@ var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CE
     var g = cv.getContext("2d"), W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 1.5), flakes = [], wind = 0, windT = 0;
     function size() {
       W = innerWidth; H = innerHeight; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); g.setTransform(dpr, 0, 0, dpr, 0, 0);
-      var want = W < 700 ? 55 : W < 1200 ? 110 : 150;
+      var want = W < 700 ? 45 : W < 1200 ? 90 : 120;
       while (flakes.length < want) flakes.push(make(true));
       flakes.length = want;
     }
     function make(anywhere) {
       var z = Math.random(); /* 0 = far, 1 = near */
       return { x: Math.random() * W, y: anywhere ? Math.random() * H : -10, z: z,
-        r: .8 + z * z * 3.2, vy: 18 + z * 46, sw: 10 + Math.random() * 24, ph: Math.random() * 6.28, a: .35 + z * .55 };
+        r: .6 + z * z * 2.4, vy: 16 + z * 40, sw: 8 + Math.random() * 18, ph: Math.random() * 6.28, a: .25 + z * .5 };
     }
     var last = performance.now(), running = true;
     function frame(now) {
@@ -81,7 +72,7 @@ var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CE
         f.x += (wind * (.4 + f.z) + Math.sin(f.ph) * f.sw * .6) * dt;
         if (f.y > H + 10) { flakes[i] = make(false); continue; }
         if (f.x > W + 10) f.x = -10; else if (f.x < -10) f.x = W + 10;
-        if (f.z > .82) { /* soft, close flakes */
+        if (f.z > .9) { /* soft, close flakes */
           var gr = g.createRadialGradient(f.x, f.y, 0, f.x, f.y, f.r * 1.8);
           gr.addColorStop(0, "rgba(255,255,255," + f.a + ")"); gr.addColorStop(1, "rgba(220,235,255,0)");
           g.fillStyle = gr; g.beginPath(); g.arc(f.x, f.y, f.r * 1.8, 0, 6.283); g.fill();
