@@ -91,22 +91,40 @@ var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CE
     document.body.appendChild(cv);
     var gl = cv.getContext("webgl", { alpha: true, premultipliedAlpha: true, antialias: false }) || cv.getContext("experimental-webgl");
     if (!gl) { cv.remove(); return; }
-    var VS = "attribute vec4 a;uniform float t;uniform float wind;uniform float dpr;uniform float aspect;varying float va;varying float vsoft;" +
-      "void main(){float z=a.z;float speed=mix(.03,.15,z);float y=fract(a.y+t*speed);" +
-      "float sway=sin(t*(.5+z*.9)+a.w*6.2832)*mix(.003,.018,z);" +
-      "float x=fract(a.x+wind*mix(.25,1.,z)+sway);" +
-      "vec2 p=vec2(x*1.1-.05,1.04-y*1.08);gl_Position=vec4(p*2.-1.,0.,1.);" +
-      "float big=step(.975,z);gl_PointSize=(mix(1.6,4.6,z*z)+big*mix(6.,12.,a.w))*dpr;" +
-      "va=mix(.45,.95,z)*mix(1.,.32,big);vsoft=big;}";
-    var FS = "precision mediump float;varying float va;varying float vsoft;" +
-      "void main(){float d=length(gl_PointCoord-.5)*2.;float al=1.-smoothstep(mix(.45,0.,vsoft),1.,d);gl_FragColor=vec4(al*va);}";
+    /* Crystal snowflake drawn once into a texture: six arms with side branches */
+    var tc = document.createElement("canvas"); tc.width = tc.height = 128;
+    var x2 = tc.getContext("2d"); x2.translate(64, 64); x2.strokeStyle = "#fff"; x2.lineCap = "round";
+    x2.shadowColor = "rgba(255,255,255,.9)"; x2.shadowBlur = 6;
+    for (var k = 0; k < 6; k++) {
+      x2.save(); x2.rotate(k * Math.PI / 3);
+      x2.lineWidth = 6; x2.beginPath(); x2.moveTo(0, 0); x2.lineTo(0, -54); x2.stroke();
+      x2.lineWidth = 4.5;
+      [[-20, 15], [-34, 12], [-46, 8]].forEach(function (b) { x2.beginPath(); x2.moveTo(0, b[0]); x2.lineTo(-b[1], b[0] - b[1]); x2.moveTo(0, b[0]); x2.lineTo(b[1], b[0] - b[1]); x2.stroke(); });
+      x2.restore();
+    }
+    x2.beginPath(); x2.fillStyle = "#fff"; x2.arc(0, 0, 7, 0, 6.283); x2.fill();
+
+    var VS = "attribute vec4 a;uniform float t;uniform float wind;uniform float dpr;varying float va;varying float vrot;" +
+      "void main(){float z=a.z;float speed=mix(.035,.09,z);float y=fract(a.y+t*speed);" +
+      "float sway=sin(t*(.4+z*.6)+a.w*6.2832)*mix(.006,.02,z);" +
+      "float x=fract(a.x+wind*mix(.3,1.,z)+sway);" +
+      "vec2 p=vec2(x*1.1-.05,1.05-y*1.1);gl_Position=vec4(p*2.-1.,0.,1.);" +
+      "gl_PointSize=mix(9.,26.,z)*dpr;va=mix(.55,.95,z);vrot=a.w*6.2832+t*(a.w-.5)*1.6;}";
+    var FS = "precision mediump float;uniform sampler2D tex;varying float va;varying float vrot;" +
+      "void main(){vec2 c=gl_PointCoord-.5;float s=sin(vrot),co=cos(vrot);c=vec2(co*c.x-s*c.y,s*c.x+co*c.y);" +
+      "if(abs(c.x)>.5||abs(c.y)>.5)discard;gl_FragColor=texture2D(tex,c+.5)*va;}";
     function sh(type, src) { var s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
     var pr = gl.createProgram(); gl.attachShader(pr, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(pr, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(pr);
     if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) { cv.remove(); return; }
     gl.useProgram(pr);
-    var N = innerWidth < 700 ? 350 : innerWidth < 1200 ? 800 : 1200;
+    var tx = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tx);
+    gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, tc);
+    gl.generateMipmap(gl.TEXTURE_2D);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    var N = innerWidth < 700 ? 35 : innerWidth < 1200 ? 60 : 85;
     var data = new Float32Array(N * 4);
-    for (var i = 0; i < N; i++) { var z = Math.random(); data[i * 4] = Math.random(); data[i * 4 + 1] = Math.random(); data[i * 4 + 2] = z * z * .9 + Math.random() * .1; data[i * 4 + 3] = Math.random(); }
+    for (var i = 0; i < N; i++) { data[i * 4] = Math.random(); data[i * 4 + 1] = Math.random(); data[i * 4 + 2] = Math.random(); data[i * 4 + 3] = Math.random(); }
     var buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
     var la = gl.getAttribLocation(pr, "a"); gl.enableVertexAttribArray(la); gl.vertexAttribPointer(la, 4, gl.FLOAT, false, 0, 0);
     var uT = gl.getUniformLocation(pr, "t"), uW = gl.getUniformLocation(pr, "wind"), uD = gl.getUniformLocation(pr, "dpr");
