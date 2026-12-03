@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-03 15:24:42
+#GUNSIN-PATCHLIST 2026-12-03 16:36:44
 28b7219eedee3830d8e1890c549b1198|3128|2166|backup_medicine_ikone\item002.bmp
 fd42dd87c3d1c444128dae07b27e2771|3128|2304|backup_medicine_ikone\item095.bmp
 cb9b1ad758e6623b9c38fefc022e96a0|3128|2255|backup_medicine_ikone\item363.bmp
@@ -42,16 +42,16 @@ e5edcb0a175c624f92302810fac7f50d|3126|1288|data\HyperText\item8079.bmp
 a721c3d15f64ef8c843cfd1756e4576b|3128|2434|data\HyperText\item9873.bmp
 1dd6b33176241c4391b74f34e5ae65cf|3128|2291|data\HyperText\item9874.bmp
 6570979f61e3710533415c6e2a057bd2|3128|2106|data\HyperText\item9875.bmp
-87606fddab8155dabd1594cb2e6a6dee|6291584|5352137|data\HyperText\Loadbg0.gtx
-ed6a4c7d0e715743a06281890276611b|6291584|5244483|data\HyperText\Loadbg1.gtx
-f01dfea6463c1492e45dd3ee73e99932|6291584|5389398|data\HyperText\Loadbg2.gtx
-184cfc733f8e477c644c2ba04169f2bd|6291584|5242130|data\HyperText\Loadbg3.gtx
-5196f8ffe4cc2d8d2a333045ba69ac4f|6291584|5182411|data\HyperText\Loadbg4.gtx
-51538036c4f560e65bdfde9fb11ca67c|6291584|5240653|data\HyperText\Loadbg5.gtx
+19c2ad31d10b23f026fc0314af28dfac|6291584|0|data\HyperText\Loadbg0.GTX
+8a1124f666de80fcb3b45490385cec43|6291584|0|data\HyperText\Loadbg1.GTX
+798637b0d7a42013cc6be7f4bdbb5d2e|6291584|0|data\HyperText\Loadbg2.GTX
+798637b0d7a42013cc6be7f4bdbb5d2e|6291584|0|data\HyperText\Loadbg3.GTX
+eecf7eb42bc64037768f55ce3d2e7796|6291584|0|data\HyperText\Loadbg4.GTX
+c0583de5af80ce86645f51c626674c78|6291584|0|data\HyperText\Loadbg5.GTX
 3d3a4a8e869f6e6159ca2632c12a9d07|6291584|5172812|data\HyperText\Loadbg6.gtx
-4314400cdc6518d087827c3473b9009b|6291584|0|data\HyperText\Loadbg7.gtx
-361e7ae73bb216a75d212bcc0b668bea|6291584|5206585|data\HyperText\Loadbg8.gtx
-3dfbe0cf34559dea72b95eb40d04a885|6291584|5202682|data\HyperText\Loadbg9.gtx
+eecf7eb42bc64037768f55ce3d2e7796|6291584|0|data\HyperText\Loadbg7.GTX
+8a1124f666de80fcb3b45490385cec43|6291584|0|data\HyperText\Loadbg8.GTX
+d52116106cd11429d6956e87b9b07007|6291584|5602488|data\HyperText\Loadbg9.GTX
 844a1f15ec8a67eaeb52dc6089ccad1e|216054|21636|data\HyperText\logo-company.bmp
 25414e457c760fa43e16ff8334a65936|216054|20346|data\HyperText\logo-portal.bmp
 d5fb98d6bf16ab7c61af4cfe7befaabe|43832|133|data\HyperText\MiniMap\minimap_Dungeon_HL-ALL_000.gtx
@@ -810,7 +810,7 @@ df520f217fa6ec535506e6db6e83e3d1|808|0|data\profile\[1]GOB.sys
 b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IG_QUEST.sys
 dfde37832f3867360318706ab50cd0bd|808|0|data\profile\[1]Intense.sys
-dc69597e57b245f111e9242ba1eb1337|23044|1989|data\profile\[1]Intense_Inven.sys
+58d1b4e8e24fffa66c2be533b08b6000|23044|1986|data\profile\[1]Intense_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]IntenseARCH.sys
 622dd874d471d6a77afa2d36d9b9760d|808|0|data\profile\[1]Intensee.sys
@@ -886,7 +886,7 @@ e62bb1e35a3873ea18934b7ebf0a70bd|81436|1543|data\UI\action-image-focus.bmp
 26a029a0ef81bbe72fe8651fa0774614|222|0|data\UI\action-prograss-focus-C.bmp
 6165fd4fcad657711f74697f3c4d0b0f|222|0|data\UI\action-prograss-focus-L.bmp
 b3db5f788ce322c249d410448d981f89|222|0|data\UI\action-prograss-focus-R.bmp
-fc52b59e352636f346c561ff3c16da02|25165878|16668743|data\UI\background-image.bmp
+3785bbcfbfe2960c64043aa00ffbe18f|25165878|21070567|data\UI\background-image.bmp
 86129d0fc8dd28c51d032753b23f0935|1654|0|data\UI\CostumeIgnore_Empty.bmp
 dc7c778a77e677d2791450ecfceeb6f4|1654|0|data\UI\CostumeIgnore_OFF.bmp
 45c17e28319a40c862240749511fc74b|1654|0|data\UI\CostumeIgnore_ON.bmp
