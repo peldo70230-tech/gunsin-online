@@ -63,14 +63,6 @@ var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CE
         } else el.appendChild(c);
       });
     }
-    /* Snow on the menu words */
-    [].forEach.call(document.querySelectorAll(".menu a"), function (el) {
-      if (el.querySelector(":scope > .snowcap")) return;
-      if (getComputedStyle(el).position === "static") el.style.position = "relative";
-      var c = document.createElement("span"); c.className = "snowcap word v" + Math.floor(Math.random() * 4); c.setAttribute("aria-hidden", "true");
-      el.appendChild(c);
-    });
-
     /* Fit the menu snow to the width of each word */
     function fitWords() {
       [].forEach.call(document.querySelectorAll(".menu a > .snowcap.word"), function (c) {
