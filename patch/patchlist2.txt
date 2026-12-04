@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-04 03:45:00
+#GUNSIN-PATCHLIST 2026-12-04 03:59:19
 28b7219eedee3830d8e1890c549b1198|3128|2166|backup_medicine_ikone\item002.bmp
 fd42dd87c3d1c444128dae07b27e2771|3128|2304|backup_medicine_ikone\item095.bmp
 cb9b1ad758e6623b9c38fefc022e96a0|3128|2255|backup_medicine_ikone\item363.bmp
@@ -1096,7 +1096,7 @@ d17ca667f42addfccf9498bbb7a11bf8|308|0|uiset\new\data\UI\main-prograss-red-c.bmp
 50037a6468db4e7de309e67ca1f35748|74|0|uiset\new\data\UI\main-prograss-target mophp-r.bmp
 b9e44d0ed3f9e19e87d1154d858d0ce9|16438|5543|uiset\new\data\UI\stari-kompas.bmp
 5eba2b09a9a9a82ed98b83cdbc64373a|5709824|2330598|uiset\new\engine.exe
-aec5ab4709233a03a8e44a3672fcd8d9|2176139|0|uiset\old\data\HyperText\nui\script.pk
+80effc98cc969c54fb35d5486c5e5ce0|2175914|0|uiset\old\data\HyperText\nui\script.pk
 eeea15ad0983516869a4e8da980554c1|18596|3330|uiset\old\data\UI\700+_down.bmp
 9b482a579c523742d3a41fc903ac4c31|18596|3299|uiset\old\data\UI\700+_nor.bmp
 edd01c86577677d1bf5fa56e4ab41ddc|18596|2906|uiset\old\data\UI\700+_up.bmp
