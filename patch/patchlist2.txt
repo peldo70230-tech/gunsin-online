@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-04 05:31:39
+#GUNSIN-PATCHLIST 2026-12-04 21:27:40
 28b7219eedee3830d8e1890c549b1198|3128|2166|backup_medicine_ikone\item002.bmp
 fd42dd87c3d1c444128dae07b27e2771|3128|2304|backup_medicine_ikone\item095.bmp
 cb9b1ad758e6623b9c38fefc022e96a0|3128|2255|backup_medicine_ikone\item363.bmp
@@ -801,8 +801,8 @@ dd82855341e9ddd1cf6787744dbe8fb1|1924|0|data\profile\[1]eldar_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]eldar_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]esae.sys
 df520f217fa6ec535506e6db6e83e3d1|808|0|data\profile\[1]GOB.sys
-1e469b3162355624d5b6dc6c52c036bd|18820|1743|data\profile\[1]GOB_Inven.sys
-5307212e784903de70625a890b6130cc|12|0|data\profile\[1]GOB_QUEST.sys
+dc11e17934159ac24b0f4d72b76ed854|20868|1781|data\profile\[1]GOB_Inven.sys
+5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]GOB_QUEST.sys
 2cb12ff2a900b5453cb5a3c3f302410a|808|0|data\profile\[1]HERMIT.sys
 294918d9b49e03210ffa59c07cdb29ef|6532|680|data\profile\[1]HERMIT_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]HERMIT_QUEST.sys
@@ -810,7 +810,7 @@ df520f217fa6ec535506e6db6e83e3d1|808|0|data\profile\[1]GOB.sys
 b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IG_QUEST.sys
 dfde37832f3867360318706ab50cd0bd|808|0|data\profile\[1]Intense.sys
-51e92af6f6190fbd385724b23b819386|23044|1992|data\profile\[1]Intense_Inven.sys
+96ecd26553d6bdd3ea70d5791b3be109|23044|1984|data\profile\[1]Intense_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]IntenseARCH.sys
 622dd874d471d6a77afa2d36d9b9760d|808|0|data\profile\[1]Intensee.sys
@@ -900,6 +900,19 @@ dfc4f2f23fff26421ca4112055ad07b3|98790|5065|data\UI\gunsin-oi-gear_mirrortab.bmp
 0aab458c1e34b4980cb4977252b64dfd|98790|3450|data\UI\gunsin-oi-gear_pvptab.bmp
 509404d525aa55cf1ac866dc37cc7ad8|169102|9797|data\UI\gunsin-oi-gear_toptab.bmp
 eb36e5bb5f554b1a9962719f65b7ee76|169102|9213|data\UI\gunsin-oi-gear_toptab_costume.bmp
+3408160a7f3c58474248aa20ab3c647f|98790|5874|data\UI\gunsin-oi-gear3.bmp
+ec7ede00d07ec9b6600a5bad184b1566|98790|5548|data\UI\gunsin-oi-gear3_costume.bmp
+8ed0cc6730f2a85b16fe23644627cd5f|92806|1307|data\UI\gunsin-oi-gear4.bmp
+8ed0cc6730f2a85b16fe23644627cd5f|92806|1307|data\UI\gunsin-oi-gear4_costume.bmp
+50730fed0e580a47baae362bf6cf2e18|291870|1024|data\UI\gunsin-oi-inventory.bmp
+31c9c382373453d7215d97d292f7faa9|291870|946|data\UI\gunsin-oi-inventory2.bmp
+fc683ba60dfdd36576fd8adf07a2d06f|278262|933|data\UI\gunsin-oi-inventory3.bmp
+8ab724d6bc861b3fcbc05740e6ab865c|219294|727|data\UI\gunsin-oi-inventory4.bmp
+6888d9a0d4add4bfcd1e466e15bab747|8456|633|data\UI\gunsin-oi-tabd1.bmp
+a17c22b266a7ee73bdf1ade086699807|8456|1167|data\UI\gunsin-oi-tabd1-on.bmp
+9e45b50ec06e7525198a250b912288c4|8454|620|data\UI\gunsin-oi-tabd2.bmp
+f22e1526c14a58dad91e0fc60ad5c909|8454|1156|data\UI\gunsin-oi-tabd2-on.bmp
+0ac9cc8b09c01b4f0d03ee3e1ac876dd|3126|2255|data\UI\gunsin-oi-trash.bmp
 beb8af80233b1a38db7beca55b2c5b31|4086|519|data\UI\gunsin-tab-s.bmp
 d3f6809a190ffd10e5c5047e4b90c188|4086|865|data\UI\gunsin-tab-s-on.bmp
 f78aeb5cd992f098598ec9058e6b2aca|640510|5621|data\UI\info-character-image(old).bmp
@@ -1079,7 +1092,7 @@ d4a3f417aad25227bea9e60c360d0364|8456|314|data\UI\stari-tab1-on.bmp
 825a7bd39be861ce13266c78bd1d2a35|8454|321|data\UI\stari-tab2-on.bmp
 ab59a8d6c6f47b4b567e8a8cf2ee01e1|1134534|1170|data\UI\UI-boo-back.bmp
 a6335895ea1de4158063cfd1b908714e|1463768|42687|data\UI\UI-Login-popup-image.bmp
-7a0c28ff4d7276ca6e44214a6d52409c|2502656|0|Engine.dll
+cdfc4beb962ed4ac3fde70da20d73456|2496512|0|Engine.dll
 1c53b171dc6ccd4134bac36f87bbe119|158208|0|GunsinLauncher.exe
 1b9e1ac2a41bfc5a15af3e6e6be60db0|30890|13056|map\lib\stone01.gb
 bbc9e91a1f9de2e085e902eed352c624|2763319|0|uiset\new\data\HyperText\nui\script.pk
@@ -1103,7 +1116,7 @@ d17ca667f42addfccf9498bbb7a11bf8|308|0|uiset\new\data\UI\main-prograss-red-c.bmp
 50037a6468db4e7de309e67ca1f35748|74|0|uiset\new\data\UI\main-prograss-target mophp-r.bmp
 b9e44d0ed3f9e19e87d1154d858d0ce9|16438|5543|uiset\new\data\UI\stari-kompas.bmp
 5eba2b09a9a9a82ed98b83cdbc64373a|5709824|2330598|uiset\new\engine.exe
-000798bb89e91449e5839bea8fef92c4|2175436|0|uiset\old\data\HyperText\nui\script.pk
+24b47b380719bd5579e7b06acb5b1435|2175761|0|uiset\old\data\HyperText\nui\script.pk
 eeea15ad0983516869a4e8da980554c1|18596|3330|uiset\old\data\UI\700+_down.bmp
 9b482a579c523742d3a41fc903ac4c31|18596|3299|uiset\old\data\UI\700+_nor.bmp
 edd01c86577677d1bf5fa56e4ab41ddc|18596|2906|uiset\old\data\UI\700+_up.bmp
