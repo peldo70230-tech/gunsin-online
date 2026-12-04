@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-04 23:15:57
+#GUNSIN-PATCHLIST 2026-12-04 23:51:22
 28b7219eedee3830d8e1890c549b1198|3128|2166|backup_medicine_ikone\item002.bmp
 fd42dd87c3d1c444128dae07b27e2771|3128|2304|backup_medicine_ikone\item095.bmp
 cb9b1ad758e6623b9c38fefc022e96a0|3128|2255|backup_medicine_ikone\item363.bmp
@@ -801,9 +801,9 @@ dd82855341e9ddd1cf6787744dbe8fb1|1924|0|data\profile\[1]eldar_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]eldar_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]esae.sys
 df520f217fa6ec535506e6db6e83e3d1|808|0|data\profile\[1]GOB.sys
-5a9d1e918cb5e4ea641c33d034fb3a16|20868|1790|data\profile\[1]GOB_Inven.sys
+775c6d9e1f682073d456e7e03662f216|20868|1911|data\profile\[1]GOB_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]GOB_QUEST.sys
-2cb12ff2a900b5453cb5a3c3f302410a|808|0|data\profile\[1]HERMIT.sys
+a7d01f17eaaea93924eac5253f0136b3|808|0|data\profile\[1]HERMIT.sys
 294918d9b49e03210ffa59c07cdb29ef|6532|680|data\profile\[1]HERMIT_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]HERMIT_QUEST.sys
 3378dafabf202f32b7fafbca55ed8c4f|808|0|data\profile\[1]IG.sys
@@ -1092,7 +1092,7 @@ d4a3f417aad25227bea9e60c360d0364|8456|314|data\UI\stari-tab1-on.bmp
 825a7bd39be861ce13266c78bd1d2a35|8454|321|data\UI\stari-tab2-on.bmp
 ab59a8d6c6f47b4b567e8a8cf2ee01e1|1134534|1170|data\UI\UI-boo-back.bmp
 a6335895ea1de4158063cfd1b908714e|1463768|42687|data\UI\UI-Login-popup-image.bmp
-8a22a669890fc56faa21c0c0e8829a6a|2449408|0|Engine.dll
+d78134b93db947fc645c6026e896377e|2535424|0|Engine.dll
 1c53b171dc6ccd4134bac36f87bbe119|158208|0|GunsinLauncher.exe
 1b9e1ac2a41bfc5a15af3e6e6be60db0|30890|13056|map\lib\stone01.gb
 bbc9e91a1f9de2e085e902eed352c624|2763319|0|uiset\new\data\HyperText\nui\script.pk
