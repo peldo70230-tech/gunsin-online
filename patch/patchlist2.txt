@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-04 03:59:19
+#GUNSIN-PATCHLIST 2026-12-04 05:31:39
 28b7219eedee3830d8e1890c549b1198|3128|2166|backup_medicine_ikone\item002.bmp
 fd42dd87c3d1c444128dae07b27e2771|3128|2304|backup_medicine_ikone\item095.bmp
 cb9b1ad758e6623b9c38fefc022e96a0|3128|2255|backup_medicine_ikone\item363.bmp
@@ -895,6 +895,13 @@ e9157aa1cfd4238d613c5220bfdb46e0|35334|16390|data\UI\gunsin_f1.bmp
 874c1b18fa00a511a7491ff05dead57a|68262|1708|data\UI\gunsin_logo_login.bmp
 caf5bbcbd531f774eb2e00c79fbfb1e3|171174|2893|data\UI\gunsin_logo_sel.bmp
 fc20df58a245cebf5cbbfd2a2732c5a7|37350|17041|data\UI\gunsin_teleport.bmp
+720ca3a7c2c2308f8455123da791dd70|98790|5667|data\UI\gunsin-oi-gear_bnwtab.bmp
+dfc4f2f23fff26421ca4112055ad07b3|98790|5065|data\UI\gunsin-oi-gear_mirrortab.bmp
+0aab458c1e34b4980cb4977252b64dfd|98790|3450|data\UI\gunsin-oi-gear_pvptab.bmp
+509404d525aa55cf1ac866dc37cc7ad8|169102|9797|data\UI\gunsin-oi-gear_toptab.bmp
+eb36e5bb5f554b1a9962719f65b7ee76|169102|9213|data\UI\gunsin-oi-gear_toptab_costume.bmp
+beb8af80233b1a38db7beca55b2c5b31|4086|519|data\UI\gunsin-tab-s.bmp
+d3f6809a190ffd10e5c5047e4b90c188|4086|865|data\UI\gunsin-tab-s-on.bmp
 f78aeb5cd992f098598ec9058e6b2aca|640510|5621|data\UI\info-character-image(old).bmp
 4f538bedec276b15363db3c3b33f0c01|23768|4552|data\UI\info-skill-slot.bmp
 059073fbf66409e3e2102952d4ae2739|162454|3347|data\UI\kal-shop-item-back.bmp
@@ -1072,7 +1079,7 @@ d4a3f417aad25227bea9e60c360d0364|8456|314|data\UI\stari-tab1-on.bmp
 825a7bd39be861ce13266c78bd1d2a35|8454|321|data\UI\stari-tab2-on.bmp
 ab59a8d6c6f47b4b567e8a8cf2ee01e1|1134534|1170|data\UI\UI-boo-back.bmp
 a6335895ea1de4158063cfd1b908714e|1463768|42687|data\UI\UI-Login-popup-image.bmp
-1c1a1cf2aff61c1ebbc65bfcd2e03b6b|2483712|0|Engine.dll
+7a0c28ff4d7276ca6e44214a6d52409c|2502656|0|Engine.dll
 1c53b171dc6ccd4134bac36f87bbe119|158208|0|GunsinLauncher.exe
 1b9e1ac2a41bfc5a15af3e6e6be60db0|30890|13056|map\lib\stone01.gb
 bbc9e91a1f9de2e085e902eed352c624|2763319|0|uiset\new\data\HyperText\nui\script.pk
@@ -1096,7 +1103,7 @@ d17ca667f42addfccf9498bbb7a11bf8|308|0|uiset\new\data\UI\main-prograss-red-c.bmp
 50037a6468db4e7de309e67ca1f35748|74|0|uiset\new\data\UI\main-prograss-target mophp-r.bmp
 b9e44d0ed3f9e19e87d1154d858d0ce9|16438|5543|uiset\new\data\UI\stari-kompas.bmp
 5eba2b09a9a9a82ed98b83cdbc64373a|5709824|2330598|uiset\new\engine.exe
-80effc98cc969c54fb35d5486c5e5ce0|2175914|0|uiset\old\data\HyperText\nui\script.pk
+000798bb89e91449e5839bea8fef92c4|2175436|0|uiset\old\data\HyperText\nui\script.pk
 eeea15ad0983516869a4e8da980554c1|18596|3330|uiset\old\data\UI\700+_down.bmp
 9b482a579c523742d3a41fc903ac4c31|18596|3299|uiset\old\data\UI\700+_nor.bmp
 edd01c86577677d1bf5fa56e4ab41ddc|18596|2906|uiset\old\data\UI\700+_up.bmp
