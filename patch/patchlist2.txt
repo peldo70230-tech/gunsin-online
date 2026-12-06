@@ -1,9 +1,10 @@
-#GUNSIN-PATCHLIST 2026-12-06 13:50:36
+#GUNSIN-PATCHLIST 2026-12-06 14:12:48
 28b7219eedee3830d8e1890c549b1198|3128|2166|backup_medicine_ikone\item002.bmp
 fd42dd87c3d1c444128dae07b27e2771|3128|2304|backup_medicine_ikone\item095.bmp
 cb9b1ad758e6623b9c38fefc022e96a0|3128|2255|backup_medicine_ikone\item363.bmp
 b16a718bd9f989e37f2bcaca1c78c826|3128|2372|backup_medicine_ikone\item364.bmp
 50b20a279dc1f5c1f0bd7945717b2091|3128|2333|backup_medicine_ikone\item619.bmp
+4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
 7506ce302a82ad7a21f7e3ea2d2bfaad|1194291|0|data\Config\config.pk
 e15365175370a59270115e1117ecb505|6866|1915|data\Config\GunsinQuestMobs.txt
 532e7b73936b8983528bf46149e1c4bf|16512|4517|data\Effect\Tex\Gunma028_01.gtx
@@ -1096,6 +1097,9 @@ a6335895ea1de4158063cfd1b908714e|1463768|42687|data\UI\UI-Login-popup-image.bmp
 0f860cf0a836fb2ddf1099553f64f812|2525696|0|Engine.dll
 68bed69415625fa528a02964c313869a|159232|0|GunsinLauncher.exe
 1b9e1ac2a41bfc5a15af3e6e6be60db0|30890|13056|map\lib\stone01.gb
+00b198a5963b78f3741a47d3a0a3b1eb|618944|188425|MSVCP140.dll
+53a70fa1407570d6ea1c134c7e81f7d1|33728|17713|MSVCP140_1.dll
+cd4f26f651b1312e481780e49a7e0e6e|261056|96948|MSVCP140_2.dll
 bbc9e91a1f9de2e085e902eed352c624|2763319|0|uiset\new\data\HyperText\nui\script.pk
 e24e5e930b3791f926112d1a15fa91f9|224|0|uiset\new\data\UI\action-prograss-l.bmp
 07df9f7157d44fab4fe867ab44d236ea|224|0|uiset\new\data\UI\action-prograss-r.bmp
@@ -1594,3 +1598,4 @@ bcf3e17564a702293d98aa5eeadd078c|175448|18790|uiset\old\data\UI\ui-server select
 c7ab2c303c7f1ddfd9f351aeddec7de3|251734|988|uiset\old\data\UI\warehouse-image.bmp
 19d567683f1f81f1978b4a31bbcafed4|53334|15066|uiset\old\data\UI\yinyang_back.bmp
 477fd66279f6eed0385f758399fda259|5709824|2331272|uiset\old\engine.exe
+d1db57f77b5ace5876b20608312f0f4e|123328|61940|VCRUNTIME140.dll
