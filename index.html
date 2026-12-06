@@ -700,7 +700,7 @@ html.onepage .scroll-hint { display: none; }
         <div class="field pw-wrap"><label class="sr" for="reg-pass">Password</label><input id="reg-pass" name="pass" type="password" autocomplete="new-password" maxlength="16" placeholder="Password"><button type="button" class="pw-eye" id="reg-eye" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
         <div class="field"><label class="sr" for="reg-email">Email</label><input id="reg-email" name="email" type="email" maxlength="80" placeholder="Email"></div>
         <p class="field-help">Username and password: 4–16 letters or numbers. Your secret number (S/N) will be sent to your email. Never share it.</p>
-        <div class="field"><div class="cf-turnstile" id="reg-turnstile" data-sitekey="0x4AAAAAAGi1FJIKyPMkOpsK" data-theme="dark"></div></div>
+        <div class="field"><div id="reg-turnstile"></div></div>
         <div class="hp" aria-hidden="true"><label for="reg-web">Website</label><input id="reg-web" name="website" tabindex="-1" autocomplete="off"></div>
         <button class="btn primary login-btn" type="submit" id="reg-submit">Create account</button>
         <p class="status" id="reg-status" role="status"></p>
@@ -1287,8 +1287,20 @@ html.onepage .scroll-hint { display: none; }
       .then(function (j) { API = j && j.register ? String(j.register).replace(/\/+$/, "") : null; return API; }).catch(function () { return null; });
   }
   loadApi();
-  function cfToken() { try { return (window.turnstile && turnstile.getResponse(document.getElementById("reg-turnstile"))) || ""; } catch (e) { return ""; } }
-  function cfReset() { try { if (window.turnstile) turnstile.reset(document.getElementById("reg-turnstile")); } catch (e) {} }
+  var CF_WID = null;
+  function cfRender() {
+    if (CF_WID !== null || !window.turnstile) return;
+    var el = document.getElementById("reg-turnstile"); if (!el) return;
+    try { CF_WID = window.turnstile.render(el, { sitekey: "0x4AAAAAAGi1FJIKyPMkOpsK", theme: "dark" }); } catch (e) {}
+  }
+  function cfArm() {
+    if (location.hash !== "#register") return;
+    var n = 0, iv = setInterval(function () { n++; if (window.turnstile) { cfRender(); clearInterval(iv); } else if (n > 60) { clearInterval(iv); } }, 150);
+  }
+  window.addEventListener("hashchange", cfArm);
+  cfArm();
+  function cfToken() { try { return (window.turnstile && CF_WID !== null && turnstile.getResponse(CF_WID)) || ""; } catch (e) { return ""; } }
+  function cfReset() { try { if (window.turnstile && CF_WID !== null) turnstile.reset(CF_WID); } catch (e) {} }
   f.addEventListener("submit", function (e) {
     e.preventDefault();
     var u = val("reg-user"), p = document.getElementById("reg-pass").value, m = val("reg-email");
