@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-07 16:35:20
+#GUNSIN-PATCHLIST 2026-12-07 16:42:41
 28b7219eedee3830d8e1890c549b1198|3128|2166|backup_medicine_ikone\item002.bmp
 fd42dd87c3d1c444128dae07b27e2771|3128|2304|backup_medicine_ikone\item095.bmp
 cb9b1ad758e6623b9c38fefc022e96a0|3128|2255|backup_medicine_ikone\item363.bmp
@@ -1098,7 +1098,7 @@ d4a3f417aad25227bea9e60c360d0364|8456|314|data\UI\stari-tab1-on.bmp
 ab59a8d6c6f47b4b567e8a8cf2ee01e1|1134534|1170|data\UI\UI-boo-back.bmp
 a6335895ea1de4158063cfd1b908714e|1463768|42687|data\UI\UI-Login-popup-image.bmp
 f8b0e066ace874f39a2402d4573e776b|2521600|0|Engine.dll
-68bed69415625fa528a02964c313869a|159232|0|GunsinLauncher.exe
+dcffaf1fa983e4f94bf207b49d7e3a5b|159744|0|GunsinLauncher.exe
 1b9e1ac2a41bfc5a15af3e6e6be60db0|30890|13056|map\lib\stone01.gb
 00b198a5963b78f3741a47d3a0a3b1eb|618944|188425|MSVCP140.dll
 53a70fa1407570d6ea1c134c7e81f7d1|33728|17713|MSVCP140_1.dll
