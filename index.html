@@ -667,17 +667,10 @@ html.onepage .scroll-hint { display: none; }
     <div class="body">
       <div class="dlbox">
         <span class="dl-new">NEW <b id="dl-date">12 Nov 2026</b></span>
-        <div class="dl-tabs" role="tablist" aria-label="Download type">
-          <button type="button" role="tab" class="dl-tab" data-dl="client" aria-selected="true">Game client</button>
-          <button type="button" role="tab" class="dl-tab" data-dl="update" aria-selected="false">Manual update</button>
-        </div>
         <div class="dl-pane" data-pane="client">
-          <div class="dl-col"><h3>MEGA</h3><a class="btn primary dl-btn" id="download-link" href="#community" aria-disabled="true">Download</a></div>
-          <div class="dl-col" id="mirror-row"><h3>Google Drive</h3><a class="btn primary dl-btn" id="download-mirror" href="#community" aria-disabled="true">Download</a></div>
-        </div>
-        <div class="dl-pane" data-pane="update" hidden>
-          <p class="dl-note">Already have the client? The launcher updates the game automatically. If the update fails, download the patch and unzip it into your game folder (replace all files).</p>
-          <div class="dl-col dl-one"><h3>Patch</h3><a class="btn primary dl-btn" id="download-patch" href="#community" aria-disabled="true">Download</a></div>
+          <div class="dl-col"><h3>Game client</h3><a class="btn primary dl-btn" id="download-link" href="#community" aria-disabled="true">Download</a></div>
+          <div class="dl-col"><h3>Patch</h3><a class="btn primary dl-btn" id="download-patch" href="#community" aria-disabled="true">Download</a></div>
+          <p class="dl-note" style="margin:16px 18px 18px">Download links are hosted on MEGA. Already have the client? The launcher updates the game automatically. If the update fails, download the patch and unzip it into your game folder (replace all files).</p>
         </div>
       </div>
       <ol class="steps">
@@ -918,8 +911,8 @@ html.onepage .scroll-hint { display: none; }
   setLink("discord-float", LINKS.discord); setLink("nav-discord", LINKS.discord); setLink("reg-discord-btn", LINKS.discord);
   setLink("download-link", LINKS.download); setLink("download-mirror", LINKS.mirror); setLink("download-patch", LINKS.patch);
   ["download-link", "download-mirror", "download-patch"].forEach(function (id) { var a = document.getElementById(id); if (a && a.getAttribute("aria-disabled") === "true") { a.textContent = "Coming soon"; a.classList.add("soon"); } });
-  document.querySelectorAll(".dl-tab").forEach(function (t) { t.addEventListener("click", function () { var k = t.getAttribute("data-dl");
-    document.querySelectorAll(".dl-tab").forEach(function (x) { x.setAttribute("aria-selected", x === t ? "true" : "false"); });
+  document.querySelectorAll(".dl-tab[data-dl]").forEach(function (t) { t.addEventListener("click", function () { var k = t.getAttribute("data-dl");
+    document.querySelectorAll(".dl-tab[data-dl]").forEach(function (x) { x.setAttribute("aria-selected", x === t ? "true" : "false"); });
     document.querySelectorAll(".dl-pane").forEach(function (p) { p.hidden = p.getAttribute("data-pane") !== k; }); }); });
   document.querySelectorAll('[aria-disabled="true"]').forEach(function (a) { a.addEventListener("click", function (e) { e.preventDefault(); }); a.title = "Link coming soon"; });
 
