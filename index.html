@@ -1088,6 +1088,7 @@ html.onepage .scroll-hint { display: none; }
     setTimeout(function () { [].forEach.call(ps, function (p) { p.classList.add("in"); }); }, 40);
     if (GL) GL.place(act);
     try { window.dispatchEvent(new Event("resize")); } catch (e) {}
+    try { window.dispatchEvent(new CustomEvent("scenechange", { detail: act.id })); } catch (e) {}
   }
   document.addEventListener("click", function (e) {
     var a = e.target.closest ? e.target.closest('a[href^="#"]') : null; if (!a) return;
@@ -1286,11 +1287,13 @@ html.onepage .scroll-hint { display: none; }
     var el = document.getElementById("reg-turnstile"); if (!el) return;
     try { CF_WID = window.turnstile.render(el, { sitekey: "0x4AAAAAAGi1FJIKyPMkOpsK", theme: "dark" }); } catch (e) {}
   }
-  function cfArm() {
-    if (location.hash !== "#register") return;
+  function cfArm(ev) {
+    var id = ev && ev.detail ? ev.detail : location.hash.slice(1);
+    if (id !== "register" || CF_WID !== null) return;
     var n = 0, iv = setInterval(function () { n++; if (window.turnstile) { cfRender(); clearInterval(iv); } else if (n > 60) { clearInterval(iv); } }, 150);
   }
   window.addEventListener("hashchange", cfArm);
+  window.addEventListener("scenechange", cfArm);
   cfArm();
   function cfToken() { try { return (window.turnstile && CF_WID !== null && turnstile.getResponse(CF_WID)) || ""; } catch (e) { return ""; } }
   function cfReset() { try { if (window.turnstile && CF_WID !== null) turnstile.reset(CF_WID); } catch (e) {} }
