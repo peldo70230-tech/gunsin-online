@@ -645,6 +645,10 @@ html.onepage .scroll-hint { display: none; }
         <li><time datetime="2026-11-01">01 Nov 2026</time><div><span class="tag">Update</span><h3>Gunsin Online 1.0</h3><p>Battlefield arena, Duel Tournament, 3rd job and the first season are live.</p></div></li>
         <li><time datetime="2026-10-28">28 Oct 2026</time><div><span class="tag">Event</span><h3>Daily events</h3><p>Duel Tournament every day at 16:00, Battlefield at 20:00.</p></div></li>
       </ul>
+      <div class="uivid trailer">
+        <iframe src="https://www.youtube-nocookie.com/embed/p9itb8Kwbw0" title="Gunsin Online - Official Trailer" style="display:block;width:100%;aspect-ratio:16/9;border:0;background:#000" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <p class="cap">Official trailer &mdash; Grand opening 25.12.2026</p>
+      </div>
       <div class="uivid">
         <div class="dl-tabs" role="tablist" aria-label="Interface">
           <button type="button" role="tab" class="dl-tab ui-tab" data-ui="old" aria-selected="true">Old UI</button>
@@ -1672,5 +1676,52 @@ html.onepage .scroll-hint { display: none; }
 })();
 </script>
 
+<!-- Gunsin: trailer popup na pocetku stranice (jednom u 24h po pregledniku) -->
+<style>
+#gtr { position: fixed; inset: 0; z-index: 9999; display: none; align-items: center; justify-content: center; background: rgba(5,3,3,.82); backdrop-filter: blur(3px); padding: 20px; }
+#gtr.open { display: flex; animation: gtrIn .5s ease both; }
+@keyframes gtrIn { from { opacity: 0 } to { opacity: 1 } }
+#gtr .box { position: relative; width: min(960px, 100%); background: rgba(10,6,5,.95); border: 1px solid var(--line); box-shadow: 0 20px 80px rgba(0,0,0,.8); }
+#gtr .head { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; font: 18px/1.2 var(--f-display); letter-spacing: .18em; color: var(--brass); }
+#gtr .x { background: none; border: 1px solid var(--line); color: #e6dfd3; font-size: 20px; line-height: 1; width: 36px; height: 36px; cursor: pointer; }
+#gtr .x:hover { color: #f2c94c; border-color: var(--brass); }
+#gtr .vid { aspect-ratio: 16/9; background: #000; }
+#gtr .vid iframe { display: block; width: 100%; height: 100%; border: 0; }
+#gtr .foot { padding: 10px 14px 12px; font-size: 14px; color: #e6dfd3; text-align: center; }
+</style>
+<div id="gtr" role="dialog" aria-modal="true" aria-label="Gunsin Online official trailer">
+  <div class="box">
+    <div class="head"><span>OFFICIAL TRAILER</span><button class="x" type="button" aria-label="Close trailer">&times;</button></div>
+    <div class="vid"></div>
+    <div class="foot">Grand opening 25 December 2026 &mdash; see you in Temporary Fort!</div>
+  </div>
+</div>
+<script>
+(function () {
+  var KEY = "gunsin_trailer_seen", DAY = 86400000, el = document.getElementById("gtr");
+  var seen = 0; try { seen = +localStorage.getItem(KEY) || 0; } catch (e) {}
+  if (Date.now() - seen < DAY) return;
+  function close() { el.classList.remove("open"); el.querySelector(".vid").innerHTML = ""; document.removeEventListener("keydown", onKey); }
+  function onKey(e) { if (e.key === "Escape") close(); }
+  setTimeout(function () {
+    el.querySelector(".vid").innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/p9itb8Kwbw0?autoplay=1&mute=1&rel=0&enablejsapi=1&origin=' + encodeURIComponent(location.origin) + '" title="Gunsin Online - Official Trailer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+    el.classList.add("open");
+    try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
+    document.addEventListener("keydown", onKey);
+  }, 1200);
+  el.querySelector(".x").addEventListener("click", close);
+  // kad trailer zavrsi, prozor se sam skloni
+  window.addEventListener("message", function (e) {
+    if (!/youtube(-nocookie)?\.com$/.test((e.origin || "").replace(/^https?:\/\/(www\.)?/, ""))) return;
+    var d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (x) { return; }
+    var st = d && (d.event === "onStateChange" ? d.info : d.info && d.info.playerState);
+    if (st === 0 && el.classList.contains("open")) close();
+  });
+  el.addEventListener("load", function (e) {
+    if (e.target.tagName === "IFRAME") e.target.contentWindow.postMessage(JSON.stringify({ event: "listening", id: "gtr" }), "*");
+  }, true);
+  el.addEventListener("click", function (e) { if (e.target === el) close(); });
+})();
+</script>
 </body>
 </html>
