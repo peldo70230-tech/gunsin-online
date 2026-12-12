@@ -1,11 +1,11 @@
-#GUNSIN-PATCHLIST 2026-12-11 13:43:54
+#GUNSIN-PATCHLIST 2026-12-12 10:25:14
 28b7219eedee3830d8e1890c549b1198|3128|2166|backup_medicine_ikone\item002.bmp
 fd42dd87c3d1c444128dae07b27e2771|3128|2304|backup_medicine_ikone\item095.bmp
 cb9b1ad758e6623b9c38fefc022e96a0|3128|2255|backup_medicine_ikone\item363.bmp
 b16a718bd9f989e37f2bcaca1c78c826|3128|2372|backup_medicine_ikone\item364.bmp
 50b20a279dc1f5c1f0bd7945717b2091|3128|2333|backup_medicine_ikone\item619.bmp
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
-2275c53707ce229339890e50f4590e36|1193697|0|data\Config\config.pk
+211d0d6f2e20fb060f2545cb9131aab3|1193457|0|data\Config\config.pk
 e15365175370a59270115e1117ecb505|6866|1915|data\Config\GunsinQuestMobs.txt
 532e7b73936b8983528bf46149e1c4bf|16512|4517|data\Effect\Tex\Gunma028_01.gtx
 e144d9f670c0379e64471dd630ae450c|3126|0|data\HyperText\bof8005.bmp
@@ -813,8 +813,8 @@ a7d01f17eaaea93924eac5253f0136b3|808|0|data\profile\[1]HERMIT.sys
 3378dafabf202f32b7fafbca55ed8c4f|808|0|data\profile\[1]IG.sys
 b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IG_QUEST.sys
-dfde37832f3867360318706ab50cd0bd|808|0|data\profile\[1]Intense.sys
-5eee1711d6abdb2763873550304bc256|17924|1590|data\profile\[1]Intense_Inven.sys
+b17a29183d6cc583517457f20203683f|808|0|data\profile\[1]Intense.sys
+d828b95c764df2cde0880d6289a47e19|18052|1605|data\profile\[1]Intense_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]IntenseARCH.sys
 622dd874d471d6a77afa2d36d9b9760d|808|0|data\profile\[1]Intensee.sys
@@ -857,7 +857,7 @@ d7128f9ab768ad507c010ce1f0770080|808|0|data\profile\[1]sss.sys
 45d6defa7694d36d20b860cfa4b11b19|2564|354|data\profile\[1]sss_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]sss_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]THIEF.sys
-e4ab6a4d598c0c90b183f56778d23b64|3588|474|data\profile\[1]THIEF_Inven.sys
+4583b51bf7b2666a77085e800552a0c5|516|0|data\profile\[1]THIEF_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]THIEF_QUEST.sys
 b41cf4a048d984b37311ca1279495889|808|0|data\profile\[1]THIEF1.sys
 704a260b19519ad27fea10ad021e5a82|1156|0|data\profile\[1]THIEF1_Inven.sys
