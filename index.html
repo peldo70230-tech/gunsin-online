@@ -830,7 +830,7 @@ html.onepage #classes:not(.on){display:none}
             <p class="shop-bonus" id="shop-bonus-tiers">Bonus coins: 25 € +10% · 50 € +15% · 100 € +25%</p>
             <div id="pp-buttons" class="pp-buttons"></div>
             <button class="btn" id="shop-buy" type="button" disabled>Order by bank transfer</button>
-            <p class="acc-sub center" id="shop-status">Online payments are not enabled yet.</p>
+            <p class="acc-sub center" id="shop-status">Donations open on 1 January.</p>
             <div class="payinfo" id="payinfo" hidden></div>
           </section>
           <section class="dcard d-act">
@@ -1474,7 +1474,7 @@ html.onepage #classes:not(.on){display:none}
         document.getElementById("coin-hint").textContent = CPE + " Donation Coins = 1 € · from " + fmtNum(CMIN) + " to " + fmtNum(CMAX) + " (minimum " + (CMIN / CPE) + " €)"; packLabels(); }
       shopUpd();
       document.getElementById("shop-buy").disabled = !shopOn;
-      document.getElementById("shop-status").textContent = (shopOn || j.paypal) ? "" : "Online payments are not enabled yet.";
+      document.getElementById("shop-status").textContent = (shopOn || j.paypal) ? "" : "Donations open on 1 January.";
       document.getElementById("shop-buy").hidden = !shopOn;
     }).catch(function () {});
   }
