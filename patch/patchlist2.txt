@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-17 00:22:50
+#GUNSIN-PATCHLIST 2026-12-17 00:39:22
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
 db99a73ca9036e7710d2c2bb5c23fb04|1192062|0|data\Config\config.pk
@@ -57,6 +57,8 @@ d5fb98d6bf16ab7c61af4cfe7befaabe|43832|133|data\HyperText\MiniMap\minimap_Dungeo
 d5fb98d6bf16ab7c61af4cfe7befaabe|43832|133|data\HyperText\MiniMap\minimap_Dungeon_HL-ALL_003.gtx
 d18b26fe6b91e8ab50c9135e10c8240b|1956163|0|data\HyperText\nui\script_dva_prozora.pk
 733b8f8a09ef823a3b44990f2c2c5a10|1956148|0|data\HyperText\nui\script_jedan_prozor_v1.pk
+c2a9e508da4a079559c948545b2aed3f|2763123|0|data\HyperText\nui\script_pokvaren_novi_u_starom_klijent.pk.txt
+c2a9e508da4a079559c948545b2aed3f|2763123|0|data\HyperText\nui\script_pokvaren_novi_u_starom_uiset_old.pk.txt
 c61c0b59ec013f96affff18d03d90214|1956147|0|data\HyperText\nui\script_spojeno_s_okvirima.pk
 811683f91ac9da86c24a000a6a40e131|1955964|0|data\HyperText\nui\script_stari_inventar_radi.pk
 11e69dbf955dbfce402e2bce202b3cb7|6937|3848|data\Item\Flag\Clothes\Eflag_08.gb
@@ -809,8 +811,8 @@ a7d01f17eaaea93924eac5253f0136b3|808|0|data\profile\[1]HERMIT.sys
 3378dafabf202f32b7fafbca55ed8c4f|808|0|data\profile\[1]IG.sys
 b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IG_QUEST.sys
-dfde37832f3867360318706ab50cd0bd|808|0|data\profile\[1]Intense.sys
-e25b0b4451354cc573ffb1663e4a8f92|19460|1693|data\profile\[1]Intense_Inven.sys
+f6eeb24b588c20d964f1f1e5f7805386|808|0|data\profile\[1]Intense.sys
+2342c2a5763811cc7b3cefa9101ddf13|19588|1710|data\profile\[1]Intense_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]IntenseARCH.sys
 622dd874d471d6a77afa2d36d9b9760d|808|0|data\profile\[1]Intensee.sys
@@ -1120,7 +1122,7 @@ d17ca667f42addfccf9498bbb7a11bf8|308|0|uiset\new\data\UI\main-prograss-red-c.bmp
 50037a6468db4e7de309e67ca1f35748|74|0|uiset\new\data\UI\main-prograss-target mophp-r.bmp
 b9e44d0ed3f9e19e87d1154d858d0ce9|16438|5543|uiset\new\data\UI\stari-kompas.bmp
 1377b6aae6a02c184d9a58387af0e5c6|5709824|2330600|uiset\new\engine.exe
-c2a9e508da4a079559c948545b2aed3f|2763123|0|uiset\old\data\HyperText\nui\script.pk
+44105c90c42549b2002dee4f577b2bae|2175516|0|uiset\old\data\HyperText\nui\script.pk
 eeea15ad0983516869a4e8da980554c1|18596|3330|uiset\old\data\UI\700+_down.bmp
 9b482a579c523742d3a41fc903ac4c31|18596|3299|uiset\old\data\UI\700+_nor.bmp
 edd01c86577677d1bf5fa56e4ab41ddc|18596|2906|uiset\old\data\UI\700+_up.bmp
