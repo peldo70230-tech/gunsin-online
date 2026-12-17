@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-17 02:26:29
+#GUNSIN-PATCHLIST 2026-12-17 02:42:31
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
 7f2a707de001d99b8d4afbe3be6e835d|1192088|0|data\Config\config.pk
@@ -800,7 +800,7 @@ dd82855341e9ddd1cf6787744dbe8fb1|1924|0|data\profile\[1]eldar_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]eldar_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]esae.sys
 46269f95de35a7f47d9c9712cc8ff2fc|808|0|data\profile\[1]GOB.sys
-55c72ec4738c9ebb8c958111702c1b80|20356|1715|data\profile\[1]GOB_Inven.sys
+a24a78a13f6815550188678f75f7e2b8|20356|1708|data\profile\[1]GOB_Inven.sys
 5307212e784903de70625a890b6130cc|12|0|data\profile\[1]GOB_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]Gunsin.sys
 0c6d9314576500a46e5b019c0e25f04b|260|0|data\profile\[1]Gunsin_Inven.sys
@@ -831,7 +831,7 @@ f6eeb24b588c20d964f1f1e5f7805386|808|0|data\profile\[1]Intense.sys
 abad7cda0e692400fe78f085abfc471f|772|0|data\profile\[1]kjjj_Inven.sys
 b9e24ba654cc4b15369c6b5ae95a068a|12|0|data\profile\[1]kjjj_QUEST.sys
 3946621175e26184de10240005acfdf6|808|0|data\profile\[1]mage1.sys
-c3f6f4c1f8f3252ebe6b41717965949f|4868|514|data\profile\[1]mage1_Inven.sys
+ce815a9605e74c9b5b1f1b98dadb6b83|4868|509|data\profile\[1]mage1_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]mage1_QUEST.sys
 2e01c9e31f1c87c01cd08e83ae4a04bd|808|0|data\profile\[1]quest.sys
 2f97cde38660a86affffa6f6491e193b|9220|783|data\profile\[1]quest_Inven.sys
