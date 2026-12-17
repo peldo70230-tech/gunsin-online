@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-17 02:42:31
+#GUNSIN-PATCHLIST 2026-12-17 03:21:16
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
 7f2a707de001d99b8d4afbe3be6e835d|1192088|0|data\Config\config.pk
@@ -1098,13 +1098,13 @@ d4a3f417aad25227bea9e60c360d0364|8456|314|data\UI\stari-tab1-on.bmp
 825a7bd39be861ce13266c78bd1d2a35|8454|321|data\UI\stari-tab2-on.bmp
 ab59a8d6c6f47b4b567e8a8cf2ee01e1|1134534|1170|data\UI\UI-boo-back.bmp
 a6335895ea1de4158063cfd1b908714e|1463768|42687|data\UI\UI-Login-popup-image.bmp
-ad9ed72d8a0b1f6283fd4a02f3ad7747|2501120|0|Engine.dll
+4868eb7b6292430448706fc090e4c101|2543616|0|Engine.dll
 dcffaf1fa983e4f94bf207b49d7e3a5b|159744|0|GunsinLauncher.exe
 1b9e1ac2a41bfc5a15af3e6e6be60db0|30890|13056|map\lib\stone01.gb
 00b198a5963b78f3741a47d3a0a3b1eb|618944|188425|MSVCP140.dll
 53a70fa1407570d6ea1c134c7e81f7d1|33728|17713|MSVCP140_1.dll
 cd4f26f651b1312e481780e49a7e0e6e|261056|96948|MSVCP140_2.dll
-0a1fdebab703d8036c012be6ad6427e3|2763123|0|uiset\new\data\HyperText\nui\script.pk
+f4e238d70814e2b9209c12bdd89a3541|2756245|0|uiset\new\data\HyperText\nui\script.pk
 e24e5e930b3791f926112d1a15fa91f9|224|0|uiset\new\data\UI\action-prograss-l.bmp
 07df9f7157d44fab4fe867ab44d236ea|224|0|uiset\new\data\UI\action-prograss-r.bmp
 61c26164f9a324275c85e29cfb684d91|408714|2383|uiset\new\data\UI\info-inventory-image_dva_prozora.bmp
@@ -1125,7 +1125,7 @@ d17ca667f42addfccf9498bbb7a11bf8|308|0|uiset\new\data\UI\main-prograss-red-c.bmp
 50037a6468db4e7de309e67ca1f35748|74|0|uiset\new\data\UI\main-prograss-target mophp-r.bmp
 b9e44d0ed3f9e19e87d1154d858d0ce9|16438|5543|uiset\new\data\UI\stari-kompas.bmp
 1377b6aae6a02c184d9a58387af0e5c6|5709824|2330600|uiset\new\engine.exe
-44105c90c42549b2002dee4f577b2bae|2175516|0|uiset\old\data\HyperText\nui\script.pk
+a562bbebf3d05d6c5ac4f531eb2487c8|2756245|0|uiset\old\data\HyperText\nui\script.pk
 eeea15ad0983516869a4e8da980554c1|18596|3330|uiset\old\data\UI\700+_down.bmp
 9b482a579c523742d3a41fc903ac4c31|18596|3299|uiset\old\data\UI\700+_nor.bmp
 edd01c86577677d1bf5fa56e4ab41ddc|18596|2906|uiset\old\data\UI\700+_up.bmp
