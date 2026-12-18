@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-18 04:08:43
+#GUNSIN-PATCHLIST 2026-12-18 06:17:07
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
 7f2a707de001d99b8d4afbe3be6e835d|1192088|0|data\Config\config.pk
@@ -765,8 +765,8 @@ b42490f8e88bb71eb1ec6f93a9500107|12|0|data\profile\[1]arc_QUEST.sys
 e7c3cd1fbfa616fd12968138c2445ab0|808|0|data\profile\[1]CJB.sys
 c282ca45c0b1a4f2453cc4bef1d286dc|2948|384|data\profile\[1]CJB_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]CJB_QUEST.sys
-326a6b63932a041cd51c8df8d3274043|808|0|data\profile\[1]COMMA.sys
-342e94ee0efbd52fbd33d44ff24dc4c7|3204|418|data\profile\[1]COMMA_Inven.sys
+ef41586a7f35bbff46f8ba9ac22b1f7c|808|0|data\profile\[1]COMMA.sys
+315520d8bde7d8784e0fbeac68ae666c|3332|410|data\profile\[1]COMMA_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]COMMA_QUEST.sys
 e5f2fbbc7d84d0e9aef5c6c7098d2080|808|0|data\profile\[1]ddd.sys
 3824504a3b8124297a7e2e3ac6402ba0|3844|467|data\profile\[1]ddd_Inven.sys
@@ -800,8 +800,8 @@ dd82855341e9ddd1cf6787744dbe8fb1|1924|0|data\profile\[1]eldar_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]eldar_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]esae.sys
 46269f95de35a7f47d9c9712cc8ff2fc|808|0|data\profile\[1]GOB.sys
-331218e6e22cfd6b768e18df68dfaf37|20356|1691|data\profile\[1]GOB_Inven.sys
-5307212e784903de70625a890b6130cc|12|0|data\profile\[1]GOB_QUEST.sys
+a9307b0599e28240843f6460612dbc8d|21252|1828|data\profile\[1]GOB_Inven.sys
+f8e22efd8c4ca24a98844f03b8ad6588|12|0|data\profile\[1]GOB_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]Gunsin.sys
 0c6d9314576500a46e5b019c0e25f04b|260|0|data\profile\[1]Gunsin_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Gunsin_QUEST.sys
@@ -815,7 +815,7 @@ fdb5586c05bf8e8b5cd5db89f8193169|2948|391|data\profile\[1]IC_Inven.sys
 b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IG_QUEST.sys
 a90cca6d0c8fda68c756f05642eb29b2|808|0|data\profile\[1]Intense.sys
-eae0b8f7ca708ac24fd3e1e99c01c0c6|19716|1727|data\profile\[1]Intense_Inven.sys
+ef63f2fb29e5db33a481779b8e2a0463|19716|1719|data\profile\[1]Intense_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]IntenseARCH.sys
 622dd874d471d6a77afa2d36d9b9760d|808|0|data\profile\[1]Intensee.sys
@@ -1125,7 +1125,7 @@ d17ca667f42addfccf9498bbb7a11bf8|308|0|uiset\new\data\UI\main-prograss-red-c.bmp
 50037a6468db4e7de309e67ca1f35748|74|0|uiset\new\data\UI\main-prograss-target mophp-r.bmp
 b9e44d0ed3f9e19e87d1154d858d0ce9|16438|5543|uiset\new\data\UI\stari-kompas.bmp
 1377b6aae6a02c184d9a58387af0e5c6|5709824|2330600|uiset\new\engine.exe
-a562bbebf3d05d6c5ac4f531eb2487c8|2756245|0|uiset\old\data\HyperText\nui\script.pk
+0c9910346dc5db6f82dd7b5a769dbc46|2173772|0|uiset\old\data\HyperText\nui\script.pk
 eeea15ad0983516869a4e8da980554c1|18596|3330|uiset\old\data\UI\700+_down.bmp
 9b482a579c523742d3a41fc903ac4c31|18596|3299|uiset\old\data\UI\700+_nor.bmp
 edd01c86577677d1bf5fa56e4ab41ddc|18596|2906|uiset\old\data\UI\700+_up.bmp
