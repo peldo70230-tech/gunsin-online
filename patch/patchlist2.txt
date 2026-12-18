@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-17 03:21:16
+#GUNSIN-PATCHLIST 2026-12-18 02:45:42
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
 7f2a707de001d99b8d4afbe3be6e835d|1192088|0|data\Config\config.pk
@@ -799,8 +799,8 @@ b1861eb2c943a9081a23ef31d4635d80|808|0|data\profile\[1]dss.sys
 dd82855341e9ddd1cf6787744dbe8fb1|1924|0|data\profile\[1]eldar_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]eldar_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]esae.sys
-46269f95de35a7f47d9c9712cc8ff2fc|808|0|data\profile\[1]GOB.sys
-a24a78a13f6815550188678f75f7e2b8|20356|1708|data\profile\[1]GOB_Inven.sys
+d04ee78f584418f5f7ab81009249345c|808|0|data\profile\[1]GOB.sys
+affa372729a2625af5c25cbfb42be07b|20228|1693|data\profile\[1]GOB_Inven.sys
 5307212e784903de70625a890b6130cc|12|0|data\profile\[1]GOB_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]Gunsin.sys
 0c6d9314576500a46e5b019c0e25f04b|260|0|data\profile\[1]Gunsin_Inven.sys
@@ -814,8 +814,8 @@ fdb5586c05bf8e8b5cd5db89f8193169|2948|391|data\profile\[1]IC_Inven.sys
 3378dafabf202f32b7fafbca55ed8c4f|808|0|data\profile\[1]IG.sys
 b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IG_QUEST.sys
-f6eeb24b588c20d964f1f1e5f7805386|808|0|data\profile\[1]Intense.sys
-2342c2a5763811cc7b3cefa9101ddf13|19588|1710|data\profile\[1]Intense_Inven.sys
+a90cca6d0c8fda68c756f05642eb29b2|808|0|data\profile\[1]Intense.sys
+c00e484600e9b9e57a45200022d9dc6e|19716|1732|data\profile\[1]Intense_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]IntenseARCH.sys
 622dd874d471d6a77afa2d36d9b9760d|808|0|data\profile\[1]Intensee.sys
@@ -831,7 +831,7 @@ f6eeb24b588c20d964f1f1e5f7805386|808|0|data\profile\[1]Intense.sys
 abad7cda0e692400fe78f085abfc471f|772|0|data\profile\[1]kjjj_Inven.sys
 b9e24ba654cc4b15369c6b5ae95a068a|12|0|data\profile\[1]kjjj_QUEST.sys
 3946621175e26184de10240005acfdf6|808|0|data\profile\[1]mage1.sys
-ce815a9605e74c9b5b1f1b98dadb6b83|4868|509|data\profile\[1]mage1_Inven.sys
+55570494d59e076441e94b8ac40a6345|4868|510|data\profile\[1]mage1_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]mage1_QUEST.sys
 2e01c9e31f1c87c01cd08e83ae4a04bd|808|0|data\profile\[1]quest.sys
 2f97cde38660a86affffa6f6491e193b|9220|783|data\profile\[1]quest_Inven.sys
@@ -1098,7 +1098,7 @@ d4a3f417aad25227bea9e60c360d0364|8456|314|data\UI\stari-tab1-on.bmp
 825a7bd39be861ce13266c78bd1d2a35|8454|321|data\UI\stari-tab2-on.bmp
 ab59a8d6c6f47b4b567e8a8cf2ee01e1|1134534|1170|data\UI\UI-boo-back.bmp
 a6335895ea1de4158063cfd1b908714e|1463768|42687|data\UI\UI-Login-popup-image.bmp
-4868eb7b6292430448706fc090e4c101|2543616|0|Engine.dll
+f2dd66c2f64be25f59e40e7cbe0821e4|302080|134820|Engine.dll
 dcffaf1fa983e4f94bf207b49d7e3a5b|159744|0|GunsinLauncher.exe
 1b9e1ac2a41bfc5a15af3e6e6be60db0|30890|13056|map\lib\stone01.gb
 00b198a5963b78f3741a47d3a0a3b1eb|618944|188425|MSVCP140.dll
