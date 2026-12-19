@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-19 20:47:05
+#GUNSIN-PATCHLIST 2026-12-19 23:44:26
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
 11308e3494a88f6211d43efb6160ab19|1191180|0|data\Config\config.pk
@@ -772,6 +772,9 @@ b42490f8e88bb71eb1ec6f93a9500107|12|0|data\profile\[1]arc_QUEST.sys
 004e036c9706ee36b1dfeac6301def38|808|0|data\profile\[1]asd.sys
 100a10f39f7a5d43008ff2d0991f137e|132|0|data\profile\[1]asd_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]asd_QUEST.sys
+970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]ccx.sys
+b8c3561badbbbaaf9b96df57367e2976|132|0|data\profile\[1]ccx_Inven.sys
+5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]ccx_QUEST.sys
 e7c3cd1fbfa616fd12968138c2445ab0|808|0|data\profile\[1]CJB.sys
 c282ca45c0b1a4f2453cc4bef1d286dc|2948|384|data\profile\[1]CJB_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]CJB_QUEST.sys
