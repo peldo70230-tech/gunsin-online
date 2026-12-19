@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-19 20:34:23
+#GUNSIN-PATCHLIST 2026-12-19 20:47:05
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
 11308e3494a88f6211d43efb6160ab19|1191180|0|data\Config\config.pk
@@ -886,6 +886,9 @@ f2117f0947c88dde205b2dd6492e712c|1284|0|data\profile\[1]THIEFIS_Inven.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]we.sys
 c07db2390aaccb6cf4b4e1b1f692f705|1028|0|data\profile\[1]we_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]we_QUEST.sys
+b0775343efb397d33e4bfd498b832221|808|0|data\profile\[1]xx.sys
+cbb86ef119065a24fc874fc97943189c|132|0|data\profile\[1]xx_Inven.sys
+5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]xx_QUEST.sys
 9821159f372b44ad0e0da1ef6bd5b83a|349680|121538|data\Ride\Clothes\Tex\A028_b1.gtx
 75d06ba56fe828788f53d9eb7dd2f4a3|87536|35769|data\Ride\Clothes\Tex\A028_b2.gtx
 f6224fab6192395537e4ebb56d4baa42|349680|155258|data\Ride\Clothes\Tex\A028_b3.gtx
