@@ -1,7 +1,7 @@
 /* Gunsin Online: winter theme (WebGL snowfall, snow on buttons, frost line, opening countdown).
    Settings: */
 var WINTER_UNTIL = "2027-01-15T00:00:00+01:00";  /* the theme switches itself off after this date */
-var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CET); set the exact hour here */
+var OPEN_AT      = "2026-12-25T20:00:00+01:00";  /* opening countdown target (CET); set the exact hour here */
 
 (function () {
   if (Date.now() > Date.parse(WINTER_UNTIL)) return;
@@ -20,7 +20,7 @@ var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CE
     var openAt = Date.parse(OPEN_AT), dayEnd = openAt + 86400000;
     if (tag && Date.now() < dayEnd) {
       var box = document.createElement("div"); box.className = "opening";
-      box.innerHTML = '<div class="ok" id="open-label">GRAND OPENING · 25 DECEMBER 2026</div>' +
+      box.innerHTML = '<div class="ok" id="open-label">GRAND OPENING · 25 DECEMBER 2026 · 20:00 CET</div>' +
         '<div class="cd" id="open-cd">' +
           '<div class="u"><b id="cd-d">--</b><span>DAYS</span></div>' +
           '<div class="u"><b id="cd-h">--</b><span>HOURS</span></div>' +
@@ -32,7 +32,7 @@ var OPEN_AT      = "2026-12-25T00:00:00+01:00";  /* opening countdown target (CE
         var left = Math.floor((openAt - Date.now()) / 1000);
         if (left <= 0) {
           document.getElementById("open-cd").hidden = true;
-          document.getElementById("open-label").textContent = "WE ARE OPENING TODAY · SEE YOU IN GAME";
+          document.getElementById("open-label").textContent = "WE ARE OPEN · SEE YOU IN GAME";
           if (Date.now() >= dayEnd) box.remove();
           return;
         }
