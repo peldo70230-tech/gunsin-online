@@ -345,6 +345,12 @@ input, textarea { cursor: text; }
 .coin-in input { flex: 1 1 auto; min-width: 0; background: rgba(0,0,0,.45); border: 1px solid var(--line); color: #f2c94c; font: 500 20px/1.2 var(--f-mono); padding: 8px 10px; text-align: right; }
 .coin-in input:focus { outline: none; border-color: var(--brass); }
 .coin-in input[aria-invalid="true"] { border-color: #d0614f; }
+.terms { display: flex; gap: 9px; align-items: flex-start; text-align: left; font-size: 13px; line-height: 1.45; color: var(--ash); background: rgba(0,0,0,.3); border: 1px solid var(--line); padding: 10px 12px; margin: 12px 0 10px; cursor: pointer; }
+.terms input { margin-top: 3px; flex: 0 0 auto; accent-color: var(--brass); }
+.terms a { color: var(--brass); }
+.dterms { margin-top: 16px; padding: 12px 14px; border: 1px solid rgba(209,171,99,.3); background: rgba(0,0,0,.35); color: #e6dfd3; font-size: 14px; line-height: 1.5; }
+.dterms h3 { margin: 0 0 6px; font-size: 15px; letter-spacing: .08em; color: var(--brass); }
+.dterms ul { margin: 0; padding-left: 18px; }
 .coin-hint { color: var(--ash); font-size: 13px; text-align: center; margin-top: 6px; }
 .pack[aria-pressed="true"] { border-color: var(--brass); background: rgba(209,171,99,.14); box-shadow: inset 0 0 0 1px var(--brass); }
 .pp-buttons { margin-bottom: 8px; min-height: 0; }
@@ -828,6 +834,7 @@ html.onepage #classes:not(.on){display:none}
             <div class="shop-gold" id="shop-gold">100 Donation Coins = 10.00 €</div>
             <p class="coin-hint" id="coin-hint">10 Donation Coins = 1 € · from 100 to 10,000 (minimum 10 €)</p>
             <p class="shop-bonus" id="shop-bonus-tiers">Bonus coins: 25 € +10% · 50 € +15% · 100 € +25%</p>
+            <label class="terms" for="shop-terms"><input type="checkbox" id="shop-terms"><span>I have read and accept the <a href="#rules">donation terms</a>: Donation Coins are virtual items delivered to my character right after payment, so all donations are <b>final and non-refundable</b>. A payment dispute or chargeback leads to removal of the coins and items and a ban of the account.</span></label>
             <div id="pp-buttons" class="pp-buttons"></div>
             <button class="btn" id="shop-buy" type="button" disabled>Order by bank transfer</button>
             <p class="acc-sub center" id="shop-status">Donations open on 1 January.</p>
@@ -938,6 +945,16 @@ html.onepage #classes:not(.on){display:none}
         <li><b>No advertising</b> of other servers.</li>
         <li><b>Administrators</b> have the final word.</li>
       </ol>
+      <div class="dterms" id="donation-terms">
+        <h3>DONATION TERMS</h3>
+        <ul>
+          <li>Donations are voluntary and support the running costs of the server. Donation Coins are virtual in-game items with no real-money value.</li>
+          <li>Coins are delivered to the chosen character automatically after payment. Because the delivery is immediate, <b>all donations are final and non-refundable</b>.</li>
+          <li>Opening a payment dispute or chargeback after the coins were delivered leads to removal of the coins and everything bought with them, and to a permanent ban of the account.</li>
+          <li>A ban for breaking the rules, a server wipe or the end of the server does not give a right to a refund.</li>
+          <li>Problem with a payment? Write to gunsinonline@gmail.com or open a ticket on Discord first. We answer and fix real mistakes.</li>
+        </ul>
+      </div>
     </div>
   </div>
   <footer>
@@ -1540,6 +1557,7 @@ html.onepage #classes:not(.on){display:none}
     }
   });
   var ppLoaded = false;
+  function termsOk() { var t = document.getElementById("shop-terms"); if (t && t.checked) return true; stat("shop-status", "Please accept the donation terms first (tick the box above the payment buttons).", true); return false; }
   function loadPayPal(cid) {
     if (ppLoaded || !/^[A-Za-z0-9_-]{20,100}$/.test(cid)) return; ppLoaded = true;
     var sc = document.createElement("script");
@@ -1550,10 +1568,10 @@ html.onepage #classes:not(.on){display:none}
       var ppOpts = function (fs, style) { return {
         fundingSource: fs,
         style: style,
-        onClick: function (data, actions) { if (!curChar()) { stat("shop-status", "Choose a character first.", true); return actions.reject(); } if (!coinsOk()) { stat("shop-status", "Enter between " + CMIN + " and " + CMAX + " Donation Coins.", true); return actions.reject(); } stat("shop-status", ""); return actions.resolve(); },
+        onClick: function (data, actions) { if (!curChar()) { stat("shop-status", "Choose a character first.", true); return actions.reject(); } if (!coinsOk()) { stat("shop-status", "Enter between " + CMIN + " and " + CMAX + " Donation Coins.", true); return actions.reject(); } if (!termsOk()) return actions.reject(); stat("shop-status", ""); return actions.resolve(); },
         createOrder: function () {
           var c = curChar();
-          return apiCall("/pp/create", { token: TOKEN, pid: c.pid, coins: shopCoins }).then(function (j) {
+          return apiCall("/pp/create", { token: TOKEN, pid: c.pid, coins: shopCoins, terms: 1 }).then(function (j) {
             if (needRelogin(j)) throw new Error("relogin"); if (!j.ok) { stat("shop-status", j.error || "Error.", true); throw new Error(j.error); } return j.id; });
         },
         onApprove: function (data) {
@@ -1583,8 +1601,9 @@ html.onepage #classes:not(.on){display:none}
   document.getElementById("shop-buy").addEventListener("click", function () {
     var c = curChar(); if (!c) return stat("shop-status", "Choose a character first.", true);
     if (!coinsOk()) return stat("shop-status", "Enter between " + CMIN + " and " + CMAX + " Donation Coins.", true);
+    if (!termsOk()) return;
     var b = this; b.disabled = true; stat("shop-status", "Creating your order…");
-    apiCall("/order", { token: TOKEN, pid: c.pid, coins: shopCoins }).then(function (j) {
+    apiCall("/order", { token: TOKEN, pid: c.pid, coins: shopCoins, terms: 1 }).then(function (j) {
       if (needRelogin(j)) return;
       if (!j.ok) return stat("shop-status", j.error || "Error.", true);
       stat("shop-status", "");
