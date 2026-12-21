@@ -1,7 +1,7 @@
-#GUNSIN-PATCHLIST 2026-12-19 23:52:05
+#GUNSIN-PATCHLIST 2026-12-21 17:26:28
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
-11308e3494a88f6211d43efb6160ab19|1191180|0|data\Config\config.pk
+0ebf4279d70ca9bb3b8d783aa4ed7c64|1191413|0|data\Config\config.pk
 e15365175370a59270115e1117ecb505|6866|1915|data\Config\GunsinQuestMobs.txt
 532e7b73936b8983528bf46149e1c4bf|16512|4517|data\Effect\Tex\Gunma028_01.gtx
 e144d9f670c0379e64471dd630ae450c|3126|0|data\HyperText\bof8005.bmp
@@ -58,6 +58,7 @@ d5fb98d6bf16ab7c61af4cfe7befaabe|43832|133|data\HyperText\MiniMap\minimap_Dungeo
 d5fb98d6bf16ab7c61af4cfe7befaabe|43832|133|data\HyperText\MiniMap\minimap_Dungeon_HL-ALL_003.gtx
 d18b26fe6b91e8ab50c9135e10c8240b|1956163|0|data\HyperText\nui\script_dva_prozora.pk
 733b8f8a09ef823a3b44990f2c2c5a10|1956148|0|data\HyperText\nui\script_jedan_prozor_v1.pk
+afab291f8440e04bb7bdf772cc661384|2700624|0|data\HyperText\nui\script_pokvaren_novi_u_starom_21_12.pk.txt
 c2a9e508da4a079559c948545b2aed3f|2763123|0|data\HyperText\nui\script_pokvaren_novi_u_starom_klijent.pk.txt
 c2a9e508da4a079559c948545b2aed3f|2763123|0|data\HyperText\nui\script_pokvaren_novi_u_starom_uiset_old.pk.txt
 c61c0b59ec013f96affff18d03d90214|1956147|0|data\HyperText\nui\script_spojeno_s_okvirima.pk
@@ -334,7 +335,17 @@ e45b6b3d00352057e38044bef3d17963|131200|94291|data\MAPS\Tex\Season_fall_03.gtx
 fe7cc2f74c9bd660489fdf46dba65301|131200|91575|data\MAPS\Tex\wild_grass_ground.gtx
 3e7c67f2a4d2381a2b3f09b127796de3|131200|93604|data\MAPS\Tex\wild_ground_mud_01.gtx
 c658bdaf94b0644f7d065da7168d4d98|131200|92293|data\MAPS\Tex\wild_ground_mud_02.gtx
+1409ce8f004738674ca568ffd0f5ef41|58904|26742|data\Model\Motion\Ti_12_01.gb
+271884f2c0b3d28036d1058e50efce20|7926|3558|data\Model\Motion\Ti_12_02.gb
+2e6fca3c7ef394d10e80359fc6bf96d7|209918|93446|data\Model\Motion\Tm_12_01.gb
+02cdea5b7804e1e51871c679bb11103d|106118|41325|data\Model\Motion\Tm_12_02.gb
 aa3afb3d6ca76f76017a736e47c210b2|50899|21221|data\Model\Motion\Tm_5_A_01.gb
+6410a63815aac7b77b13799efbec6693|222140|99509|data\Model\Motion\Tr_12_01.gb
+0032cc65195ff2d417e7330234d13426|160044|63826|data\Model\Motion\Tr_12_02.gb
+7238f2b067c8bede32af033504ce586d|463642|213911|data\Model\Motion\Tw_12_01.gb
+a35df3349e9f55ae5994234f1632c301|19602|7890|data\Model\Motion\Tw_12_02.gb
+7238f2b067c8bede32af033504ce586d|463642|213911|data\Model\Motion\Tw_12_B_01.gb
+a35df3349e9f55ae5994234f1632c301|19602|7890|data\Model\Motion\Tw_12_B_02.gb
 171602194b9c018bcb253e320a1745aa|120478|73323|data\Npc\Clothes\N169_b1.gb
 957600cfa0ddb390d3ea8390f3b42a96|120478|73323|data\Npc\Clothes\N200_b1.gb
 966aa24bf764de71d828d99a71053ea4|21992|18747|data\Npc\Clothes\Tex\m571_b1.gtx
@@ -778,8 +789,8 @@ b8c3561badbbbaaf9b96df57367e2976|132|0|data\profile\[1]ccx_Inven.sys
 e7c3cd1fbfa616fd12968138c2445ab0|808|0|data\profile\[1]CJB.sys
 c282ca45c0b1a4f2453cc4bef1d286dc|2948|384|data\profile\[1]CJB_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]CJB_QUEST.sys
-ef41586a7f35bbff46f8ba9ac22b1f7c|808|0|data\profile\[1]COMMA.sys
-fc89324e70dbd286703b4f3b760b4910|4100|490|data\profile\[1]COMMA_Inven.sys
+2f43607d0228eb71aad0c415a47a0ddd|808|0|data\profile\[1]COMMA.sys
+5925c25f4c44f63ca9919031f0fa9774|4228|491|data\profile\[1]COMMA_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]COMMA_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]dd.sys
 e5f2fbbc7d84d0e9aef5c6c7098d2080|808|0|data\profile\[1]ddd.sys
@@ -806,6 +817,9 @@ f364f239fe62fd5de7b1331265a3e45f|1796|0|data\profile\[1]dsad_Inven.sys
 b1861eb2c943a9081a23ef31d4635d80|808|0|data\profile\[1]dss.sys
 8177669e785161f13dba68128c6f4182|2052|300|data\profile\[1]dss_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]dss_QUEST.sys
+970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]DSSD.sys
+92424e2ef233d726fe131dc99132dcda|132|0|data\profile\[1]DSSD_Inven.sys
+5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]DSSD_QUEST.sys
 79cc8a5c7879a5a65931776f75b844a4|808|0|data\profile\[1]dssds.sys
 1aba39d55d3b52bfabb6b1665c8c7433|4228|485|data\profile\[1]dssds_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]dssds_QUEST.sys
@@ -813,9 +827,9 @@ b1861eb2c943a9081a23ef31d4635d80|808|0|data\profile\[1]dss.sys
 dd82855341e9ddd1cf6787744dbe8fb1|1924|0|data\profile\[1]eldar_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]eldar_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]esae.sys
-0b3a53566d0003e7507f938d1a259cde|808|0|data\profile\[1]GOB.sys
-b0082a091a2309fc6f7b00d66c5dc278|22020|1862|data\profile\[1]GOB_Inven.sys
-f8e22efd8c4ca24a98844f03b8ad6588|12|0|data\profile\[1]GOB_QUEST.sys
+3f5fb4230de8eb7a36c304c4945efe1b|808|0|data\profile\[1]GOB.sys
+5544d126499a1908c4cfeff837367957|23044|1927|data\profile\[1]GOB_Inven.sys
+5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]GOB_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]Gunsin.sys
 83f771da98d5b167d52f78ea8df5149b|900|0|data\profile\[1]Gunsin_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Gunsin_QUEST.sys
@@ -828,8 +842,8 @@ ffb06626832ca6c7e902ee11c31c9fc6|3460|429|data\profile\[1]IC_Inven.sys
 3378dafabf202f32b7fafbca55ed8c4f|808|0|data\profile\[1]IG.sys
 b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IG_QUEST.sys
-55dd67bc549570b5c4fdb47ca8586a52|808|0|data\profile\[1]Intense.sys
-f56d0bb9c40c4c05ca27aae15b00fce6|17156|1556|data\profile\[1]Intense_Inven.sys
+ecf34bbcadde083736728f06a0791dae|808|0|data\profile\[1]Intense.sys
+882dbbc2d37aef393b1a616ecc40842f|18308|1656|data\profile\[1]Intense_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]IntenseARCH.sys
 622dd874d471d6a77afa2d36d9b9760d|808|0|data\profile\[1]Intensee.sys
@@ -844,8 +858,8 @@ f56d0bb9c40c4c05ca27aae15b00fce6|17156|1556|data\profile\[1]Intense_Inven.sys
 1be329ba33113a6e9b8b6d3dbc37a234|808|0|data\profile\[1]kjjj.sys
 abad7cda0e692400fe78f085abfc471f|772|0|data\profile\[1]kjjj_Inven.sys
 b9e24ba654cc4b15369c6b5ae95a068a|12|0|data\profile\[1]kjjj_QUEST.sys
-3946621175e26184de10240005acfdf6|808|0|data\profile\[1]mage1.sys
-2880bb42d0af0c879d527eea5a189131|4868|500|data\profile\[1]mage1_Inven.sys
+ead6d089d100354bd8debccb7b649441|808|0|data\profile\[1]mage1.sys
+aba34d2f7299f3fe538eb4b1433b6c94|7428|721|data\profile\[1]mage1_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]mage1_QUEST.sys
 2e01c9e31f1c87c01cd08e83ae4a04bd|808|0|data\profile\[1]quest.sys
 2f97cde38660a86affffa6f6491e193b|9220|783|data\profile\[1]quest_Inven.sys
@@ -912,6 +926,7 @@ e62bb1e35a3873ea18934b7ebf0a70bd|81436|1543|data\UI\action-image-focus.bmp
 6165fd4fcad657711f74697f3c4d0b0f|222|0|data\UI\action-prograss-focus-L.bmp
 b3db5f788ce322c249d410448d981f89|222|0|data\UI\action-prograss-focus-R.bmp
 3785bbcfbfe2960c64043aa00ffbe18f|25165878|21070567|data\UI\background-image.bmp
+1c8f18db26ff84ea1c03893f7dec22d9|3494|99|data\UI\B-mini-clear-default.bmp
 86129d0fc8dd28c51d032753b23f0935|1654|0|data\UI\CostumeIgnore_Empty.bmp
 dc7c778a77e677d2791450ecfceeb6f4|1654|0|data\UI\CostumeIgnore_OFF.bmp
 45c17e28319a40c862240749511fc74b|1654|0|data\UI\CostumeIgnore_ON.bmp
@@ -941,7 +956,7 @@ f22e1526c14a58dad91e0fc60ad5c909|8454|1156|data\UI\gunsin-oi-tabd2-on.bmp
 836f6e39ec68c8d71c8f21dc0d76cfa3|213494|4340|data\UI\gunsin-skill-image.bmp
 beb8af80233b1a38db7beca55b2c5b31|4086|519|data\UI\gunsin-tab-s.bmp
 d3f6809a190ffd10e5c5047e4b90c188|4086|865|data\UI\gunsin-tab-s-on.bmp
-f78aeb5cd992f098598ec9058e6b2aca|640510|5621|data\UI\info-character-image(old).bmp
+8a3719b23f37e5878555e5f5d010fe40|640510|5818|data\UI\info-character-image(old).bmp
 4f538bedec276b15363db3c3b33f0c01|23768|4552|data\UI\info-skill-slot.bmp
 059073fbf66409e3e2102952d4ae2739|162454|3347|data\UI\kal-shop-item-back.bmp
 642da6da44be57990065dc335839c6e0|8454|1585|data\UI\kal-shop-kalgold-tab.bmp
@@ -1122,13 +1137,13 @@ d4a3f417aad25227bea9e60c360d0364|8456|314|data\UI\stari-tab1-on.bmp
 825a7bd39be861ce13266c78bd1d2a35|8454|321|data\UI\stari-tab2-on.bmp
 ab59a8d6c6f47b4b567e8a8cf2ee01e1|1134534|1170|data\UI\UI-boo-back.bmp
 a6335895ea1de4158063cfd1b908714e|1463768|42687|data\UI\UI-Login-popup-image.bmp
-94d1d0a72a2cabaca670b758d31ede3f|323072|145733|Engine.dll
+4ad3a17fb28733b5c292dd3ea6fb2a09|323584|146065|Engine.dll
 dcffaf1fa983e4f94bf207b49d7e3a5b|159744|0|GunsinLauncher.exe
 1b9e1ac2a41bfc5a15af3e6e6be60db0|30890|13056|map\lib\stone01.gb
 00b198a5963b78f3741a47d3a0a3b1eb|618944|188425|MSVCP140.dll
 53a70fa1407570d6ea1c134c7e81f7d1|33728|17713|MSVCP140_1.dll
 cd4f26f651b1312e481780e49a7e0e6e|261056|96948|MSVCP140_2.dll
-d8a46503bc107f8095a6fa6565da82cf|2700635|0|uiset\new\data\HyperText\nui\script.pk
+2f9f8fb3d93a45443482bec7f895f24e|2711360|0|uiset\new\data\HyperText\nui\script.pk
 e24e5e930b3791f926112d1a15fa91f9|224|0|uiset\new\data\UI\action-prograss-l.bmp
 07df9f7157d44fab4fe867ab44d236ea|224|0|uiset\new\data\UI\action-prograss-r.bmp
 61c26164f9a324275c85e29cfb684d91|408714|2383|uiset\new\data\UI\info-inventory-image_dva_prozora.bmp
@@ -1149,7 +1164,7 @@ d17ca667f42addfccf9498bbb7a11bf8|308|0|uiset\new\data\UI\main-prograss-red-c.bmp
 50037a6468db4e7de309e67ca1f35748|74|0|uiset\new\data\UI\main-prograss-target mophp-r.bmp
 b9e44d0ed3f9e19e87d1154d858d0ce9|16438|5543|uiset\new\data\UI\stari-kompas.bmp
 64fc821badaad973f5f10b86f8486ba2|5709824|2330628|uiset\new\engine.exe
-f4fb57bdb12c65e062fc2338a06c4d76|2123832|1911148|uiset\old\data\HyperText\nui\script.pk
+00968eb2742f248f14bd65c02a53586e|2134818|0|uiset\old\data\HyperText\nui\script.pk
 eeea15ad0983516869a4e8da980554c1|18596|3330|uiset\old\data\UI\700+_down.bmp
 9b482a579c523742d3a41fc903ac4c31|18596|3299|uiset\old\data\UI\700+_nor.bmp
 edd01c86577677d1bf5fa56e4ab41ddc|18596|2906|uiset\old\data\UI\700+_up.bmp
@@ -1158,7 +1173,7 @@ adf36d850629503a0829afff636cf423|81436|8170|uiset\old\data\UI\action-image_notx.
 11cfda6d3e96fb2aad279ad02b3919e6|224|0|uiset\old\data\UI\action-prograss-c.bmp
 e24e5e930b3791f926112d1a15fa91f9|224|0|uiset\old\data\UI\action-prograss-l.bmp
 07df9f7157d44fab4fe867ab44d236ea|224|0|uiset\old\data\UI\action-prograss-r.bmp
-904fe27abec484c0d8ffb583f2688523|318496|66471|uiset\old\data\UI\area info-image.bmp
+d3bf2bfab8af71342ee6fb7b3b418c86|318496|60931|uiset\old\data\UI\area info-image.bmp
 e5b3d4663154b8914a4f3c1d44253164|177214|3290|uiset\old\data\UI\auction(register)-image.bmp
 dd268414f2d90a52da44a06722a42096|67848|12461|uiset\old\data\UI\auction(slot)-image.bmp
 77eebf1a3915c9e7f6d5c302557708c7|1570870|17549|uiset\old\data\UI\auction-image.bmp
@@ -1242,13 +1257,13 @@ ec28aec604c542059d9c0502492d005d|1278|0|uiset\old\data\UI\b-mini-over2.bmp
 0b8d8414fedb43ffcd1d2347ad09de76|5256|3069|uiset\old\data\UI\bs401.bmp
 798f774f53f8a365195dca5596859d51|5256|3040|uiset\old\data\UI\bs402.bmp
 a3ac19d92282ef9830cff337deda38e5|5256|2935|uiset\old\data\UI\bs403.bmp
-51f19973d1c8e891b703dfa2dd51ead4|349832|15365|uiset\old\data\UI\bu logo-image.bmp
-e24f072f09f53170805dbd6b02611b18|678244|278979|uiset\old\data\UI\bulletin-image.bmp
+a89ae3c6f0fcbefd3a0ae5283b8cf588|349832|8033|uiset\old\data\UI\bu logo-image.bmp
+3bb3d06520127b102435efca5df06de0|678244|273447|uiset\old\data\UI\bulletin-image.bmp
 1a1b5f84d07a3b66cfe146fc55ed1e32|1956|0|uiset\old\data\UI\bulletin-kill.bmp
 85d7f5113869a0265c5e321047b7cb1a|91962|1117|uiset\old\data\UI\calculator-image.bmp
 0a40affdf6b288db9f1ac4818608b4e3|182924|43767|uiset\old\data\UI\cash_instant_move-image.bmp
 26c8f778a0ee52291c51a94de284d543|14720|1737|uiset\old\data\UI\cashcarge_table1.bmp
-0cb8813e345735ef5f617cff2ce2bf93|318496|48862|uiset\old\data\UI\castle_info-image.bmp
+275f124ff0000b1fafc5bfdf77bb85f7|318496|43121|uiset\old\data\UI\castle_info-image.bmp
 204af8475e806b5a044106a7d5c40534|824|0|uiset\old\data\UI\cha-delete-b(exit-over).bmp
 a3aaaf7ab2f0de3d2ae4b5fb9ad9e0d2|2096|140|uiset\old\data\UI\cha-delete-frame-barl.bmp
 869b98c4ed1eb4459eca8e4b839c192a|2096|136|uiset\old\data\UI\cha-delete-frame-barr.bmp
@@ -1258,16 +1273,16 @@ a3aaaf7ab2f0de3d2ae4b5fb9ad9e0d2|2096|140|uiset\old\data\UI\cha-delete-frame-bar
 8ce40733631a64f7eb8c33ace9c51e3e|13376|6561|uiset\old\data\UI\charge_down.bmp
 368c12d2bb80ffdfd907f105c8ab4b34|13376|7194|uiset\old\data\UI\charge_nor.bmp
 a60c138bc8421be7dfa492f4b0226bab|13376|6078|uiset\old\data\UI\charge_up.bmp
-8681a7e6a8ccdbb512c5bac3e6af7081|544176|110245|uiset\old\data\UI\chatting_macro-image.bmp
-f0c17c0dbb913393c42d894a775d4ee4|784438|15009|uiset\old\data\UI\chatting_option1-image.bmp
-c0b10e02dd66f7d8f7de40ed4087da37|784438|11305|uiset\old\data\UI\chatting_option2-image.bmp
+9997936f325c60db083b5f63af074cf7|544176|104685|uiset\old\data\UI\chatting_macro-image.bmp
+367ccc89cf856f3158aa872a49236f0d|784438|10698|uiset\old\data\UI\chatting_option1-image.bmp
+ed03de1d36f6e6d86fc78cd38878c2a1|784438|7038|uiset\old\data\UI\chatting_option2-image.bmp
 2c63e0fc626105bf25b29d417309eda8|3114|90|uiset\old\data\UI\chatting-box-bottom.bmp
 837a688e8c260b61dffc71745222894c|246|0|uiset\old\data\UI\chatting-box-left.bmp
 4afd96566cebba61ed1c2183102f3b09|246|0|uiset\old\data\UI\chatting-box-right.bmp
 1bb5a9137b47f594df545ac24a799d33|3114|90|uiset\old\data\UI\chatting-box-top.bmp
 e4d99990a56d379b486342e4fc1c8143|824|0|uiset\old\data\UI\check-off.bmp
 7a51ff4941154afa62b3b124eacb1574|824|0|uiset\old\data\UI\check-on.bmp
-c60d91ded5f156ec9338cda7586a232b|154232|35502|uiset\old\data\UI\cosmetic.bmp
+b7091fb47c8685e325fafaf5be5da347|154232|29204|uiset\old\data\UI\cosmetic.bmp
 a09df173fa136ef6a091890930b44b79|18008|3945|uiset\old\data\UI\credit_cards_down.bmp
 b231e2f356def53249a8b464f08a0f74|18008|3955|uiset\old\data\UI\credit_cards_nor.bmp
 8f4b1271ab4b7d71d7e65a3f5931c666|18008|3584|uiset\old\data\UI\credit_cards_up.bmp
@@ -1276,12 +1291,12 @@ ddaaf22f9ec43215d53a3b347a26e600|204146|5492|uiset\old\data\UI\dragonball_back.b
 5f16af77c8c67fb4fb728c7153b3c3fd|139972|1972|uiset\old\data\UI\element restore list-image.bmp
 b3e9017973ce9369e9055b010dd41fd4|126726|28180|uiset\old\data\UI\event_ranking_christmas.bmp
 911321ccf0f96ac3ce4f84fb2b2b0d85|143576|31342|uiset\old\data\UI\event_ranking_list.bmp
-dc22270ce7168ed1614afba07c5f2f06|318496|50721|uiset\old\data\UI\event-image.bmp
-fcff629d17503cacfa88b2eddc9e7d9d|428712|93320|uiset\old\data\UI\event-ranking.bmp
+cecc0890e2979cdd1b0a6bf80ae3b0f6|318496|45438|uiset\old\data\UI\event-image.bmp
+45ed6a30875299afdec38c76c35faae2|428712|85437|uiset\old\data\UI\event-ranking.bmp
 4c7677d8252338b3db1ee54a16999523|19796|3933|uiset\old\data\UI\eximbay_down.bmp
 27753884f135edce00edb144211cdc35|19796|3916|uiset\old\data\UI\eximbay_nor.bmp
 93e1a6e54d5956bfaa496d13983dfb37|19796|3555|uiset\old\data\UI\eximbay_up.bmp
-7712780ce1601bc82db1cf2338429088|318496|50541|uiset\old\data\UI\fish_list-image.bmp
+72a4746781e22b6d637a00f88082e532|318496|45021|uiset\old\data\UI\fish_list-image.bmp
 c968ebe1d102f5c662c713cf07c71c3e|20792|493|uiset\old\data\UI\gage_grade.bmp
 4fe3de233605974af01681da430d0b43|161406|7666|uiset\old\data\UI\gear_bnwtab.bmp
 e91401943735088c2d163aa318a86994|416382|19136|uiset\old\data\UI\gear_center.bmp
@@ -1302,7 +1317,7 @@ e3f565b59451aaf03b2fb74e7ec16907|18596|3651|uiset\old\data\UI\gocash_up.bmp
 91dc4ffebdeff0c5882377b8e96a0001|1894|0|uiset\old\data\UI\i-mini-on.bmp
 68fbe70f90f62e8e7b25ee81353e6c6d|1894|0|uiset\old\data\UI\i-mini-over.bmp
 75692b7c19ff2584ebcdcde0e28e0ed4|320412|160753|uiset\old\data\UI\inchant(~ing)-image.bmp
-3139ff9c724daea744c524b528635c11|321548|265689|uiset\old\data\UI\inchant-image.bmp
+795d0e5e2370c2b906e5de8acf01d9df|321546|258146|uiset\old\data\UI\inchant-image.bmp
 8e7c29168e4a9b54868dded06918c43f|10808|102|uiset\old\data\UI\info-bottom center.bmp
 976188506bdf097a0c5e00065f3f8113|7448|117|uiset\old\data\UI\info-bottom left.bmp
 c7658bdedc2f2cf4fad46267e8034119|29932|220|uiset\old\data\UI\info-bottom right.bmp
@@ -1310,7 +1325,7 @@ dc30ef7b27f7d1c3d8486e0de786376d|7448|2037|uiset\old\data\UI\info-bottom right_2
 8377d95be4b176aed7ec5cf36cd5b2d0|7448|123|uiset\old\data\UI\info-bottom right2.bmp
 5269f5dcfaa7ee4aa8e901bfa22f7add|824|0|uiset\old\data\UI\info-character-b-(plus).bmp
 647bf19c7aa7366947a5c96ed0e92f57|407734|146481|uiset\old\data\UI\info-character-image(addmi).bmp
-d397ea4dc8f47f10bf6b9cbc105325cd|306232|140481|uiset\old\data\UI\info-character-image.bmp
+a93737b7e2356470ae1f1bc226c8d415|306230|131837|uiset\old\data\UI\info-character-image.bmp
 20a57df94d558b21cad5975934ccc218|2648|673|uiset\old\data\UI\info-character-tab1.bmp
 52ce9b0f3ceba95c45b92f5a3298b573|2648|1022|uiset\old\data\UI\info-character-tab1-on.bmp
 bae50a631b9d58e3aed19d8240993959|2648|874|uiset\old\data\UI\info-character-tab2.bmp
@@ -1352,7 +1367,7 @@ d1f17590784b81ee51e0af7f4345713e|45320|1218|uiset\old\data\UI\info-menu-box(2row
 fbe0906103c278ae4b39d1018e7f7adf|11186|526|uiset\old\data\UI\info-menu-box(calculator).bmp
 204af8475e806b5a044106a7d5c40534|824|0|uiset\old\data\UI\info-menu-exit.bmp
 2e0b759c732c8859290c04fbcda45ecf|94662|376|uiset\old\data\UI\info-menu-image(confirm).bmp
-068448c3279b884573c6063eae1868b8|177216|35503|uiset\old\data\UI\info-menu-image(honor).bmp
+947b3e9a94e560f3ed6f84fa262c783c|177216|2673|uiset\old\data\UI\info-menu-image(honor).bmp
 b3dc199fa10a8485245ccc85aed280d6|177216|33873|uiset\old\data\UI\info-menu-image(shin su).bmp
 15bb540e65c1a4bd1df8c94219920d60|2216|82|uiset\old\data\UI\info-menu-left.bmp
 633f754f56dad467fc8b86bd43eb26b6|2216|82|uiset\old\data\UI\info-menu-right.bmp
@@ -1374,7 +1389,7 @@ e2b86d0b4a8ac24921994d7af121474f|992|0|uiset\old\data\UI\info-system-combo box-b
 01e1864eb42e045ba21fb941fe27b60b|248|0|uiset\old\data\UI\info-system-combo box-left.bmp
 4ad11dda72cf973c200bd15ca6e50981|248|0|uiset\old\data\UI\info-system-combo box-right.bmp
 111fb3d7b29536aeb55353e923aff62c|992|0|uiset\old\data\UI\info-system-combo box-top.bmp
-75c78b4214f84a10870460da9299b3fe|157404|49556|uiset\old\data\UI\info-system-image munu.bmp
+13615d05f59e07781381a0bd1bc71545|157404|629|uiset\old\data\UI\info-system-image munu.bmp
 5d856bf67c7f77fcdabe9d3e00e69170|335862|3652|uiset\old\data\UI\info-system-image(game).bmp
 5b48568dcb4581ad4e23a59e0ff37c46|243514|3081|uiset\old\data\UI\info-system-image(graphic).bmp
 f9109265f3a121c44ab46c8c4cee4d6c|243514|2116|uiset\old\data\UI\info-system-image(sound).bmp
@@ -1402,7 +1417,7 @@ dcc4f5ef2fa20f13c69c748f76c7666f|8456|1180|uiset\old\data\UI\info-tab3-on.bmp
 15c90b91dd8b743e6fc991fd8089df1c|24920|2906|uiset\old\data\UI\info-top left(trigram).bmp
 35f6171d087b9615681422d6c2cc4c76|16520|2465|uiset\old\data\UI\info-top right.bmp
 b0ff2712d28aa304546501e4b9117e80|327174|3935|uiset\old\data\UI\item inchant-image.bmp
-305507e2bbc45451cbc6dea28f1360fc|211464|50693|uiset\old\data\UI\item repair-image.bmp
+c263324c5ec14c46bae0148b99ee5b5c|211464|42990|uiset\old\data\UI\item repair-image.bmp
 364336595bbfdacc580ef11fe32b9037|181094|6327|uiset\old\data\UI\item_change_confirm-image.bmp
 a1ccf21c2470a94ec5c135f649fa4f5b|252056|60423|uiset\old\data\UI\item_change-image_fix.bmp
 fbb0b0cf629aa461d1e30ac574d4279d|378054|33868|uiset\old\data\UI\item_change-image_fix_2.bmp
@@ -1421,7 +1436,7 @@ c921540e80cd3b4b140116b919601285|162456|2780|uiset\old\data\UI\kan14.bmp
 d4c8fdc10450bcff452b553376e014f8|79094|554|uiset\old\data\UI\letter-menu image.bmp
 dc604feb6849c25d310b7ee9f4f2dc6a|277454|4573|uiset\old\data\UI\letter-open image.bmp
 38efff94418e53eb87f8423cd200945d|239454|3485|uiset\old\data\UI\letter-send image.bmp
-1458167fe88b2469e27ced0e1b8fe710|349832|67440|uiset\old\data\UI\location_save-image.bmp
+e06d5b6e1e8ec5c5d9211309855a493c|349832|61001|uiset\old\data\UI\location_save-image.bmp
 8a9b38814278e4f786bff5047e5515bf|49874|15325|uiset\old\data\UI\main-character.bmp
 936c61a33a928a1c9c713f8909052f44|153654|2650|uiset\old\data\UI\main-menu bar.bmp
 db16128e9d90f6890bbfff65459ab258|536|0|uiset\old\data\UI\main-menu bar-b01(down)-default.bmp
@@ -1478,14 +1493,14 @@ d03eebe1aae9568bd3818b9f3ad09a70|378|0|uiset\old\data\UI\main-skill arrow(down).
 f0060cfbc370fc9e4a7f2f3e2ac71ea6|89822|6616|uiset\old\data\UI\main-skill.bmp
 5e3cfb5b09b9a28150b2b6067eceb256|26214|6203|uiset\old\data\UI\main-target-mop.bmp
 5e3cfb5b09b9a28150b2b6067eceb256|26214|6203|uiset\old\data\UI\main-target-user.bmp
-c0147c268c3b901914eb0bd6904a887a|678244|117476|uiset\old\data\UI\make(cook_drug)-image.bmp
-1be82bde6a6b9bb445f4708b7290543e|428712|22708|uiset\old\data\UI\make(cooking)-image.bmp
-ca8b75012357433741f4120f2e57567b|428712|22726|uiset\old\data\UI\make(drug)-image.bmp
-65a2196c1a1c24a6b6ec82d9ad21bd29|510066|109594|uiset\old\data\UI\make(item)-image.bmp
+ba32be305298e9665e26c4d531f96735|678244|109187|uiset\old\data\UI\make(cook_drug)-image.bmp
+918660c7dce38cb54b58a11e460e269c|428712|15623|uiset\old\data\UI\make(cooking)-image.bmp
+a8cf28c9c699b12a0dd6b8e24f6332b8|428712|15636|uiset\old\data\UI\make(drug)-image.bmp
+3176ac6efc22135243f12ed69d695d24|510066|100998|uiset\old\data\UI\make(item)-image.bmp
 b4401a51aa4c8c2811b4588065a132e8|354782|63728|uiset\old\data\UI\make(mineral)-image(fixed).bmp
-22189e5e12d77e71ba01ab5dd9a64105|464310|95161|uiset\old\data\UI\make(mineral)-image.bmp
-f3569a167cbd8bc80e7ea645e6053e76|321546|20216|uiset\old\data\UI\make(pet)-image.bmp
-143c680aab84ab8a5460a88bdb84324d|510066|111465|uiset\old\data\UI\make_ex(cook_drug)-image.bmp
+440143bfcfae2fb93b462a6e7a2f3ccb|464310|87037|uiset\old\data\UI\make(mineral)-image.bmp
+ef3f4cff5fc346874cfdc729ce652a4a|321546|13472|uiset\old\data\UI\make(pet)-image.bmp
+4d59c965b0429e6660bca66fa526aaba|510066|102845|uiset\old\data\UI\make_ex(cook_drug)-image.bmp
 5e699d2b658545483101d86d022e9769|36456|13088|uiset\old\data\UI\mapsub-menu.bmp
 df7b84bf9155149196a64776b22c5654|62096|12862|uiset\old\data\UI\mark5.bmp
 4cbff9593c99f839b9fc9051cabd8748|62096|11984|uiset\old\data\UI\mark9.bmp
@@ -1510,9 +1525,9 @@ f9abe4beb52bd3053d5aed06282a4f38|171440|35683|uiset\old\data\UI\password(second)
 1b99adfc2d3ef6118f2ae8e328902aba|18416|2330|uiset\old\data\UI\paypal_nor.bmp
 8b918a15f3351c6ec022cbf61fd11ea2|18416|2136|uiset\old\data\UI\paypal_up.bmp
 02fcc368c17dcafa718dde5a405f1edf|4736|693|uiset\old\data\UI\popup-frame-line.bmp
-df8e3e5c8e91aafa28109949c8cae3a9|340818|15462|uiset\old\data\UI\pvp(apply)-image(292-389).bmp
-edc8065be9b4ec8d3501658c617bf0cd|516310|13086|uiset\old\data\UI\pvp(apply)-image.bmp
-da888af68fa7adfbffbc8945c69b5172|405352|14814|uiset\old\data\UI\pvp(choice)-image.bmp
+07be22a4ad84911037cd3084a4ccb76a|340818|7914|uiset\old\data\UI\pvp(apply)-image(292-389).bmp
+062d77484c54a1800015d655a3a83876|516310|5821|uiset\old\data\UI\pvp(apply)-image.bmp
+4631eab1daa43c0defb6dbb9b65c59f2|405352|7699|uiset\old\data\UI\pvp(choice)-image.bmp
 5dd96212d64ba91b573be41ec0f44d4f|209972|40928|uiset\old\data\UI\pvp_popup_main.bmp
 7bf2717e16536d2333dabb844f91419f|182924|40438|uiset\old\data\UI\pvp_popup-image.bmp
 7948b7ad7fe31300be957fa9b876d460|454406|2655|uiset\old\data\UI\pvp-image.bmp
@@ -1521,7 +1536,7 @@ f176015fe4efe0317c8c4e6d6a486a15|565796|254059|uiset\old\data\UI\riding-center_u
 adefa0da586c581814bcfa12abb44e41|18524|881|uiset\old\data\UI\ridinginventory_gage_outline.bmp
 641b203663b10471623b2d31635266af|18524|953|uiset\old\data\UI\ridinginventory_gage_outline_disable.bmp
 1edc10797a82cd295728475c23bd7d96|239454|64215|uiset\old\data\UI\riding-union.bmp
-c484f23a2f323865ec55ec86d62624d2|318496|59568|uiset\old\data\UI\rvr result-image.bmp
+8ef3aa5c30bd9064ad1c856236240316|318496|53921|uiset\old\data\UI\rvr result-image.bmp
 c303db722a93ac32921a11725b460a71|584|0|uiset\old\data\UI\scroll_mini-b(down).bmp
 5cf3e3e6177066af0fb3317c3a767247|584|0|uiset\old\data\UI\scroll_mini-b(up).bmp
 92ed33b5446a05d92a25c2d296117152|1024|0|uiset\old\data\UI\scroll_mini-dragbutton.bmp
@@ -1537,15 +1552,15 @@ f81bb4ee83ce3b8943096f9cc80cff9d|164|0|uiset\old\data\UI\scroll_mini-line(center
 5f6f5c2bf925a1cd338c07abb709b6ad|1592|0|uiset\old\data\UI\scroll-line(center).bmp
 45cfa1039af3aaa6f64f6729a570dd88|536|0|uiset\old\data\UI\scroll-line(top).bmp
 db0e246450bd1cae5342eadb350abced|349830|5914|uiset\old\data\UI\shop-image.bmp
-d65cea5029dde77c04ae0934ad21d847|328554|77229|uiset\old\data\UI\skill list(re)-image.bmp
+f0b0cc9f6d6d802eeac5a67949342b06|328554|71067|uiset\old\data\UI\skill list(re)-image.bmp
 399bb1be8d04298daf4d55733a644365|667854|1678|uiset\old\data\UI\skill list(re)-image2.bmp
-8946f237d440db595c81b31189770a63|287552|20604|uiset\old\data\UI\skill list-image.bmp
+c8bd675b7d14e53568b1e47c2c5baf11|287552|14186|uiset\old\data\UI\skill list-image.bmp
 5660a7097632d84137c740bc6fc8b4f4|18596|3521|uiset\old\data\UI\skrill_down.bmp
 17f6bb267581481eb4201ad58a87db95|18596|3520|uiset\old\data\UI\skrill_nor.bmp
 41d6408078a561d1fde3b191f2a06cc8|18596|2876|uiset\old\data\UI\skrill_up.bmp
 e95be18c02a3f35b7d8a0c3d486b41b6|5432|1153|uiset\old\data\UI\slot.bmp
 e635c2a4f8eab7457429030f826eda8b|16438|2834|uiset\old\data\UI\stari-kompas.bmp
-c7bb7d8c72081761cd9eda99e296cfe7|251736|15141|uiset\old\data\UI\store(buy)-image.bmp
+59f3acebb94eb19b93ca633621d30b1c|251736|8100|uiset\old\data\UI\store(buy)-image.bmp
 d80fa62ac2d643f6951daa99cc2ae69e|287550|4023|uiset\old\data\UI\store(sell)-image.bmp
 73d73e260e5d9fa3c44539a6f133127e|2934|2551|uiset\old\data\UI\sub-menu map-normal.bmp
 b513e03770523dee45dc53e4f79549f5|211462|2643|uiset\old\data\UI\talk-cha-import-image.bmp
@@ -1557,10 +1572,10 @@ b513e03770523dee45dc53e4f79549f5|211462|2643|uiset\old\data\UI\talk-cha-import-i
 4c50a60bf3b5654f5938b2b4bca548cc|764|0|uiset\old\data\UI\tooltip-top center.bmp
 c24208686900f957b4b4ea8f2dfb6b08|200|0|uiset\old\data\UI\tooltip-top left.bmp
 37ad0ac7ef98718ddf70e47f7b357427|200|0|uiset\old\data\UI\tooltip-top right.bmp
-ad3b000fa001dc3d07112ec85b140915|405352|36582|uiset\old\data\UI\trade-image.bmp
-77190b7ef6c47b6f6724f0703f27af26|678244|112975|uiset\old\data\UI\training camp-image.bmp
-b0f024d4de07dccfdd33b9de85899bdc|678244|113726|uiset\old\data\UI\training_join-image.bmp
-60161f4539e3b42f22894cb84f86921b|211464|44836|uiset\old\data\UI\training_leader_join-image.bmp
+82b6acff53f95b8c3e464ca06847e33c|405352|29883|uiset\old\data\UI\trade-image.bmp
+75e43ba43f8f608033bf74bc3e0dba33|678244|98379|uiset\old\data\UI\training camp-image.bmp
+26a6d8b8efd08286c731976ce07b2388|678244|105940|uiset\old\data\UI\training_join-image.bmp
+bd09d2d76c72e81b6c4ad8c0bda48ed4|211464|37278|uiset\old\data\UI\training_leader_join-image.bmp
 9fc3321930217aa6344cd12ee402286e|921656|262752|uiset\old\data\UI\trickguide1.bmp
 fca7bce26d441e791292d4c9996a0d32|921656|282915|uiset\old\data\UI\trickguide2.bmp
 837a26be3af561e4fc75cccc58d4554f|921656|700875|uiset\old\data\UI\trickstercutscene.bmp
@@ -1605,8 +1620,8 @@ e3ef0e35c6d2ed08c4debd8e5deb57d7|1820|0|uiset\old\data\UI\ui-character-create-co
 1d162d531126ec6164b00452fa02102f|54980|2616|uiset\old\data\UI\ui-character-select-box(over).bmp
 1d162d531126ec6164b00452fa02102f|54980|2616|uiset\old\data\UI\ui-character-select-box.bmp
 ecc35a0d671bba7bf8de48cc7864f8d4|153062|1760|uiset\old\data\UI\ui-cha-select(restore)-image.bmp
-c553484e183e5f762a4de864ff70bb53|486456|59130|uiset\old\data\UI\ui-hell gate(result)-global.bmp
-48d80513f7236f2b120831bf10f92965|308614|52720|uiset\old\data\UI\ui-hell gate(result)-sura.bmp
+1f7ae936a5b35d091ce47316b2b28d9d|486456|53614|uiset\old\data\UI\ui-hell gate(result)-global.bmp
+2bd121cec0411a8f8a41770bee5fd750|308614|47929|uiset\old\data\UI\ui-hell gate(result)-sura.bmp
 b86e9f50fcb9a5c905dd6123278842dc|23256|1848|uiset\old\data\UI\ui-login-box.bmp
 50aed226c83b4ca46c603a58df933401|3096|654|uiset\old\data\UI\ui-login-id font(e).bmp
 50aed226c83b4ca46c603a58df933401|3096|654|uiset\old\data\UI\ui-login-id font.bmp
