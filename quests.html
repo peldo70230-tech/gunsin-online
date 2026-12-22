@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quest Guide - Gunsin Online</title>
 <meta name="description" content="Gunsin Online quest guide. Every main quest from level 1 to 60: where to start, what to do and what you get.">
-<meta name="theme-color" content="#120808">
+<meta name="theme-color" content="#0b1222">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <meta property="og:title" content="Quest Guide - Gunsin Online">
@@ -15,42 +15,42 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@700;800&family=Marcellus+SC&family=Alegreya+Sans:wght@400;500;700&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
-:root{--ink:#120808;--lacquer:#1f0d0d;--panel:#170a0a;--oxblood:#7a221e;--brass:#d1ab63;--ivory:#f3e9d6;--ash:#c2b19a;--line:rgba(209,171,99,.3);--good:#93c87e;--gold:#f2c94c;
+:root{--ink:#0b1222;--lacquer:#121d33;--panel:#0d1528;--oxblood:#7a221e;--brass:#d1ab63;--ivory:#f3e9d6;--ash:#c2b19a;--line:rgba(209,171,99,.3);--good:#93c87e;--gold:#f2c94c;
 --f-han:"Nanum Myeongjo","Batang",serif;--f-display:"Marcellus SC","Trajan Pro",Georgia,serif;--f-body:"Alegreya Sans","Segoe UI",system-ui,sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;color-scheme:dark}
 *{box-sizing:border-box}[hidden]{display:none!important}
-body{margin:0;background:var(--ink) radial-gradient(1200px 500px at 50% -120px,rgba(122,34,30,.45),transparent 70%) no-repeat;color:var(--ivory);font:17px/1.5 var(--f-body);min-height:100vh}
+body{margin:0;background:var(--ink) radial-gradient(1200px 500px at 50% -120px,rgba(40,70,125,.45),transparent 70%) no-repeat;color:var(--ivory);font:17px/1.5 var(--f-body);min-height:100vh}
 a{color:var(--brass)}
-.nav{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:14px;padding:10px 18px;background:linear-gradient(rgba(10,4,4,.95),rgba(10,4,4,.8));border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:14px;padding:10px 18px;background:linear-gradient(rgba(6,9,19,.95),rgba(6,9,19,.8));border-bottom:1px solid var(--line)}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ivory)}.logo svg{width:38px;height:38px}
 .logo .han{font:800 22px/1 var(--f-han);color:var(--brass)}.logo .lat{font:15px/1 var(--f-display);letter-spacing:.3em}
-.nav .back{margin-left:auto;font:14px/1 var(--f-display);letter-spacing:.14em;text-decoration:none;color:var(--ivory);border:1px solid var(--brass);padding:10px 14px;background:rgba(20,8,8,.5)}
+.nav .back{margin-left:auto;font:14px/1 var(--f-display);letter-spacing:.14em;text-decoration:none;color:var(--ivory);border:1px solid var(--brass);padding:10px 14px;background:rgba(12,19,36,.5)}
 .nav .back:hover{background:rgba(209,171,99,.16)}
 .wrap{max-width:1000px;margin:0 auto;padding:34px 16px 60px}
 header{text-align:center;margin-bottom:22px}
 h1{font:400 clamp(30px,6vw,46px)/1.1 var(--f-display);letter-spacing:.08em;margin:0}
 .sub{color:var(--ash);margin:8px auto 0;max-width:60ch}
-.box{border:1px solid var(--line);background:rgba(23,10,10,.85)}
+.box{border:1px solid var(--line);background:rgba(13,21,38,.85)}
 .ctl{display:flex;flex-wrap:wrap;gap:10px;padding:14px;border-bottom:1px solid var(--line)}
-.ctl input,.ctl select{font:15px/1.2 var(--f-body);color:var(--ivory);background:rgba(10,4,4,.8);border:1px solid var(--line);padding:10px 12px;border-radius:0}
+.ctl input,.ctl select{font:15px/1.2 var(--f-body);color:var(--ivory);background:rgba(6,9,19,.8);border:1px solid var(--line);padding:10px 12px;border-radius:0}
 .ctl input{flex:1 1 260px;min-width:0}.ctl input::placeholder{color:#8f8170}
 .ctl select{cursor:pointer}
 .ctl :focus-visible,.pg button:focus-visible,.ic:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 .info{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);font:13px/1 var(--f-display);letter-spacing:.14em;color:var(--ash)}
 .info b{color:var(--brass);font-weight:400}
 .pg{margin-left:auto;display:flex;align-items:center;gap:4px}
-.pg button{font:13px/1 var(--f-mono);min-width:30px;height:30px;color:var(--ivory);background:rgba(10,4,4,.6);border:1px solid var(--line);cursor:pointer}
+.pg button{font:13px/1 var(--f-mono);min-width:30px;height:30px;color:var(--ivory);background:rgba(6,9,19,.6);border:1px solid var(--line);cursor:pointer}
 .pg button[aria-current="page"]{background:var(--oxblood);border-color:var(--brass)}
 .pg button:disabled{opacity:.35;cursor:default}
 .pg span{font:13px/1 var(--f-mono);padding:0 6px}
 
 .qs{padding:16px 16px 18px;border-bottom:1px solid rgba(209,171,99,.16)}
 .qtop{display:grid;grid-template-columns:96px 1fr;gap:4px 16px;align-items:start}
-.np{width:96px;height:96px;border:1px solid var(--line);background:#1c0b0b center/cover no-repeat;display:flex;align-items:center;justify-content:center;font:800 30px/1 var(--f-han);color:rgba(209,171,99,.35)}
-.sn{display:inline-flex;align-items:center;gap:8px}.sn i{width:30px;height:30px;border:1px solid var(--line);background:#1c0b0b center/cover no-repeat;display:inline-block}
+.np{width:96px;height:96px;border:1px solid var(--line);background:#101a2e center/cover no-repeat;display:flex;align-items:center;justify-content:center;font:800 30px/1 var(--f-han);color:rgba(209,171,99,.35)}
+.sn{display:inline-flex;align-items:center;gap:8px}.sn i{width:30px;height:30px;border:1px solid var(--line);background:#101a2e center/cover no-repeat;display:inline-block}
 .loc{display:inline-block;margin-left:12px;color:var(--brass);font-size:14px}.loc.sm{font-size:13px}
 .mobs{display:flex;flex-wrap:wrap;gap:8px;margin-top:7px}
-.mb{display:flex;align-items:center;gap:8px;border:1px solid rgba(209,171,99,.22);background:#0d0505;padding:3px 10px 3px 3px;font-size:14px}
-.mb i{width:46px;height:46px;background:#1c0b0b center/cover no-repeat;display:block}
+.mb{display:flex;align-items:center;gap:8px;border:1px solid rgba(209,171,99,.22);background:#070b16;padding:3px 10px 3px 3px;font-size:14px}
+.mb i{width:46px;height:46px;background:#101a2e center/cover no-repeat;display:block}
 .mb small{display:block;color:#8f8170;font:11px/1 var(--f-display);letter-spacing:.12em;margin-bottom:3px}
 @media (max-width:560px){.qtop{grid-template-columns:64px 1fr}.np{width:64px;height:64px}}
 .qh{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
@@ -63,12 +63,12 @@ h1{font:400 clamp(30px,6vw,46px)/1.1 var(--f-display);letter-spacing:.08em;margi
 .st li{counter-increment:s;position:relative;padding:8px 0 8px 40px;border-top:1px dashed rgba(209,171,99,.14);font-size:15.5px}
 .st li:before{content:counter(s);position:absolute;left:0;top:8px;width:26px;height:26px;border:1px solid var(--line);color:var(--brass);font:500 13px/24px var(--f-mono);text-align:center}
 .to{display:block;color:var(--ash);font-size:14px;margin-top:3px}
-.need{display:inline-flex;align-items:center;gap:6px;margin-top:5px;font-size:14px;color:var(--ivory);border:1px solid rgba(209,171,99,.22);background:#0d0505;padding:3px 8px 3px 3px}
+.need{display:inline-flex;align-items:center;gap:6px;margin-top:5px;font-size:14px;color:var(--ivory);border:1px solid rgba(209,171,99,.22);background:#070b16;padding:3px 8px 3px 3px}
 .need img,.rw img{width:24px;height:24px}
 .need.noi{padding-left:8px}
 .rl{font:11px/1 var(--f-display);letter-spacing:.16em;color:#8f8170;margin:12px 0 7px}
 .rw{display:flex;flex-wrap:wrap;gap:6px}
-.ch{display:inline-flex;align-items:center;gap:6px;font-size:14px;border:1px solid rgba(209,171,99,.28);background:#0d0505;padding:4px 9px}
+.ch{display:inline-flex;align-items:center;gap:6px;font-size:14px;border:1px solid rgba(209,171,99,.28);background:#070b16;padding:4px 9px}
 .ch.img{padding:3px 9px 3px 3px}
 .ch.exp{color:var(--good);font-family:var(--f-mono);font-size:13px}.ch.geon{color:var(--gold)}
 .gr{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:start;margin-top:6px}
@@ -79,7 +79,7 @@ h1{font:400 clamp(30px,6vw,46px)/1.1 var(--f-display);letter-spacing:.08em;margi
 .foot{display:flex;justify-content:center;padding:12px}
 .note{color:var(--ash);font-size:.9rem;max-width:70ch;margin:16px auto 0;text-align:center}
 footer{color:#8f8170;font-size:.85rem;text-align:center;padding:0 16px 30px}
-.tips{border:1px solid var(--line);background:rgba(23,10,10,.85);padding:14px 18px;margin:0 0 18px;font-size:15.5px;color:#d9ccb6}
+.tips{border:1px solid var(--line);background:rgba(13,21,38,.85);padding:14px 18px;margin:0 0 18px;font-size:15.5px;color:#d9ccb6}
 .tips b{color:var(--brass);font-weight:500}.tips ul{margin:6px 0 0;padding-left:20px}
 @media (max-width:560px){.logo .lat{display:none}.pg{margin-left:0}.gr{grid-template-columns:1fr}}
 </style>
@@ -89,7 +89,7 @@ footer{color:#8f8170;font-size:.85rem;text-align:center;padding:0 16px 30px}
 <body>
 <nav class="nav" aria-label="Main">
   <a class="logo" href="index.html" aria-label="Gunsin Online, home">
-    <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#f3e9d6" stroke="#d1ab63" stroke-width="3"/><path d="M50 2a48 48 0 0 1 0 96a24 24 0 0 1 0-48a24 24 0 0 0 0-48z" fill="#120808"/><circle cx="50" cy="26" r="8" fill="#120808"/><circle cx="50" cy="74" r="8" fill="#f3e9d6"/></svg>
+    <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#f3e9d6" stroke="#d1ab63" stroke-width="3"/><path d="M50 2a48 48 0 0 1 0 96a24 24 0 0 1 0-48a24 24 0 0 0 0-48z" fill="#0b1222"/><circle cx="50" cy="26" r="8" fill="#0b1222"/><circle cx="50" cy="74" r="8" fill="#f3e9d6"/></svg>
     <span class="han">군신</span><span class="lat">GUNSIN</span>
   </a>
   <a class="back" href="index.html">Back to site</a>
