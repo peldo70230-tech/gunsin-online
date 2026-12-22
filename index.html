@@ -1771,7 +1771,7 @@ window.gunsinThree = function () {
 <script>
 /* Gunsin 22.12.: animirani 3D likovi u sekcijama (idle u petlji, napad na klik), plava podloga */
 (function () {
-  var LIST = [["home", "archer", "r"], ["news", "knight", "l"], ["download", "thief", "r"], ["register", "mage", "l"]];
+  var LIST = [["home", "archer", "r", 43], ["news", "knight", "l", 52], ["download", "thief", "r", 43], ["register", "mage", "l", 43]];  // zadnji broj = udaljenost kamere (vece = manji lik)
   if (!window.gunsinThree || !("IntersectionObserver" in window)) return;
   LIST.forEach(function (it) {
     var sec = document.getElementById(it[0]); if (!sec) return;
@@ -1780,10 +1780,10 @@ window.gunsinThree = function () {
     var started = false, vis = false;
     new IntersectionObserver(function (e) {
       vis = e[0].isIntersecting;
-      if (vis && !started && getComputedStyle(box).display !== "none") { started = true; start(box, it[1], it[2], function () { return vis; }); }
+      if (vis && !started && getComputedStyle(box).display !== "none") { started = true; start(box, it[1], it[2], function () { return vis; }, it[3]); }
     }, { rootMargin: "200px" }).observe(sec);
   });
-  function start(box, k, side, isVis) {
+  function start(box, k, side, isVis, dist) {
     window.gunsinThree().then(function () {
       var T = window.THREE;
       var R = new T.WebGLRenderer({ antialias: true, alpha: true }); R.setPixelRatio(Math.min(devicePixelRatio, 2)); R.outputEncoding = T.sRGBEncoding;
@@ -1802,7 +1802,7 @@ window.gunsinThree = function () {
       var O = new T.OrbitControls(C, R.domElement); O.enableZoom = false; O.enablePan = false; O.enableDamping = true;
       O.minPolarAngle = O.maxPolarAngle = Math.PI / 2 - 0.12;
       // lik je okrenut ka tekstu: okrece se kamera, ne lik (rotacija skinovanog lika bi se u three.js primijenila dvaput)
-      var az = (side === "r" ? 1 : -1) * 0.35; C.position.set(43 * Math.sin(az), 10, 43 * Math.cos(az)); O.target.set(0, 9, 0); O.update();
+      var az = (side === "r" ? 1 : -1) * 0.35; dist = dist || 43; C.position.set(dist * Math.sin(az), 10, dist * Math.cos(az)); O.target.set(0, 9, 0); O.update();
       var mix = null, A = {}, model = null, clk = new T.Clock();
       new T.GLTFLoader().load("assets/models/" + k + ".glb", function (gl) {
         model = gl.scene;
