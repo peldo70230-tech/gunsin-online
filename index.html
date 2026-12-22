@@ -581,6 +581,31 @@ html.onepage .scroll-hint { display: none; }
 <link rel="stylesheet" href="assets/winter.css?v=8">
 <script src="assets/winter.js?v=9"></script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<style>
+/* Gunsin 22.12.: Home, News, Download, Register - plava podloga kao na zimskom banneru + animirani 3D lik */
+#home, #news, #download, #register { background: radial-gradient(ellipse 70% 75% at var(--hx, 72%) 52%, #1f3456 0%, #111d33 45%, #080c17 100%); }
+#home .stage .bgimg, #news .stage .bgimg, #download .stage .bgimg, #register .stage .bgimg { display: none; }
+#home .stage::after, #news .stage::after, #download .stage::after, #register .stage::after { display: none; }
+#home::before, #news::before, #download::before, #register::before { background: linear-gradient(180deg, rgba(4,8,16,.25), rgba(4,8,16,0) 35%, rgba(4,8,16,.55)); }
+#home, #download { --hx: 72%; } #news, #register { --hx: 28%; }
+#home .stage .fog, #news .stage .fog, #download .stage .fog, #register .stage .fog { --fog: rgba(120,160,220,.35) !important; }
+.hero3d { position: absolute; top: calc(var(--nav-h) + 10px); bottom: 34px; width: min(40vw, 620px); z-index: 0; }
+.hero3d.r { right: 3vw; } .hero3d.l { left: 3vw; }
+.hero3d canvas { display: block; width: 100%; height: 100%; cursor: pointer; touch-action: pan-y; }
+.hero3d .hint { position: absolute; bottom: 0; left: 0; right: 0; text-align: center; font-size: 13px; color: rgba(190,205,225,.75); letter-spacing: .04em; pointer-events: none; }
+.scene .panel, .scene .home { position: relative; z-index: 1; }
+@media (max-width: 1000px) { .hero3d { display: none; } }
+</style>
+<script>
+/* zajednicko ucitavanje three.js (za Classes i za likove u sekcijama) */
+window.gunsinThree = function () {
+  if (window._g3) return window._g3;
+  var V = "https://cdn.jsdelivr.net/npm/three@0.147.0/";
+  function load(src) { return new Promise(function (ok, no) { var s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); }
+  window._g3 = load(V + "build/three.min.js").then(function () { return Promise.all([load(V + "examples/js/controls/OrbitControls.js"), load(V + "examples/js/loaders/GLTFLoader.js")]); });
+  return window._g3;
+};
+</script>
 </head>
 <body>
 
@@ -1812,7 +1837,7 @@ html.onepage #classes:not(.on){display:none}
   function start() {
     if (started) return; started = true;
     var V = "https://cdn.jsdelivr.net/npm/three@0.147.0/";
-    load(V + "build/three.min.js").then(function () { return Promise.all([load(V + "examples/js/controls/OrbitControls.js"), load(V + "examples/js/loaders/GLTFLoader.js")]); }).then(function () {
+    window.gunsinThree().then(function () {
       var el = $("cls-stage"), T = window.THREE;
       var R = new T.WebGLRenderer({ antialias: true, alpha: true }); R.setPixelRatio(Math.min(devicePixelRatio, 2)); R.outputEncoding = T.sRGBEncoding; R.shadowMap.enabled = true; el.insertBefore(R.domElement, el.firstChild);
       var S = new T.Scene(), C = new T.PerspectiveCamera(30, 1, 0.1, 500);
@@ -1859,6 +1884,71 @@ html.onepage #classes:not(.on){display:none}
   function rs() { cv.width = cv.clientWidth; cv.height = cv.clientHeight; fl = []; for (var i = 0; i < 90; i++) fl.push({ x: Math.random() * cv.width, y: Math.random() * cv.height, r: Math.random() * 2 + 0.6, v: Math.random() * 0.6 + 0.3 }); }
   rs(); window.addEventListener("resize", rs);
   if (!matchMedia("(prefers-reduced-motion: reduce)").matches) (function sn() { cx.clearRect(0, 0, cv.width, cv.height); cx.fillStyle = "rgba(255,255,255,.7)"; fl.forEach(function (f) { f.y += f.v; f.x += Math.sin(f.y / 40) * 0.3; if (f.y > cv.height) { f.y = -4; f.x = Math.random() * cv.width; } cx.beginPath(); cx.arc(f.x, f.y, f.r, 0, 7); cx.fill(); }); requestAnimationFrame(sn); })();
+})();
+</script>
+<script>
+/* Gunsin 22.12.: animirani 3D likovi u sekcijama (idle u petlji, napad na klik), plava podloga */
+(function () {
+  var LIST = [["home", "archer", "r"], ["news", "knight", "l"], ["download", "thief", "r"], ["register", "mage", "l"]];
+  if (!window.gunsinThree || !("IntersectionObserver" in window)) return;
+  LIST.forEach(function (it) {
+    var sec = document.getElementById(it[0]); if (!sec) return;
+    var box = document.createElement("div"); box.className = "hero3d " + it[2];
+    box.innerHTML = '<div class="hint">Click the hero to attack</div>'; sec.appendChild(box);
+    var started = false, vis = false;
+    new IntersectionObserver(function (e) {
+      vis = e[0].isIntersecting;
+      if (vis && !started && getComputedStyle(box).display !== "none") { started = true; start(box, it[1], it[2], function () { return vis; }); }
+    }, { rootMargin: "200px" }).observe(sec);
+  });
+  function start(box, k, side, isVis) {
+    window.gunsinThree().then(function () {
+      var T = window.THREE;
+      var R = new T.WebGLRenderer({ antialias: true, alpha: true }); R.setPixelRatio(Math.min(devicePixelRatio, 2)); R.outputEncoding = T.sRGBEncoding;
+      box.insertBefore(R.domElement, box.firstChild);
+      var S = new T.Scene(), C = new T.PerspectiveCamera(28, 1, 0.1, 500);
+      S.add(new T.HemisphereLight(0xdfeaff, 0x101a30, 0.85));
+      var key = new T.DirectionalLight(0xffffff, 1.15); key.position.set(side === "r" ? -14 : 14, 28, 24); S.add(key);
+      var rim = new T.DirectionalLight(0x7fb0ff, 0.9); rim.position.set(side === "r" ? 18 : -18, 14, -20); S.add(rim);
+      // svjetleci krug na podu
+      var cv = document.createElement("canvas"); cv.width = cv.height = 256; var g = cv.getContext("2d");
+      var gr = g.createRadialGradient(128, 128, 0, 128, 128, 128); gr.addColorStop(0, "rgba(130,180,255,.55)"); gr.addColorStop(.6, "rgba(90,140,230,.18)"); gr.addColorStop(1, "rgba(60,100,200,0)");
+      g.fillStyle = gr; g.fillRect(0, 0, 256, 256);
+      var glow = new T.Mesh(new T.PlaneGeometry(26, 26), new T.MeshBasicMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthWrite: false, blending: T.AdditiveBlending }));
+      glow.rotation.x = -Math.PI / 2; glow.position.y = 0.02; S.add(glow);
+      var ring = new T.Mesh(new T.TorusGeometry(9, 0.07, 8, 128), new T.MeshBasicMaterial({ color: 0xaecbf5, transparent: true, opacity: 0.8 })); ring.rotation.x = Math.PI / 2; ring.position.y = 0.05; S.add(ring);
+      var O = new T.OrbitControls(C, R.domElement); O.enableZoom = false; O.enablePan = false; O.enableDamping = true;
+      O.minPolarAngle = O.maxPolarAngle = Math.PI / 2 - 0.12;
+      // lik je okrenut ka tekstu: okrece se kamera, ne lik (rotacija skinovanog lika bi se u three.js primijenila dvaput)
+      var az = (side === "r" ? 1 : -1) * 0.35; C.position.set(58 * Math.sin(az), 12, 58 * Math.cos(az)); O.target.set(0, 10.5, 0); O.update();
+      var mix = null, A = {}, model = null, clk = new T.Clock();
+      new T.GLTFLoader().load("assets/models/" + k + ".glb", function (gl) {
+        model = gl.scene;
+        model.traverse(function (o) { if (o.isMesh) { o.frustumCulled = false; if (o.material.map) o.material.map.encoding = T.sRGBEncoding; } });
+        S.add(model);
+        if (gl.animations && gl.animations.length) {
+          mix = new T.AnimationMixer(model);
+          gl.animations.forEach(function (c) { A[c.name] = mix.clipAction(c); });
+          if (A.idle) A.idle.play();
+          if (A.attack) { A.attack.setLoop(T.LoopOnce); A.attack.clampWhenFinished = true; }
+          mix.addEventListener("finished", function (e) { if (e.action === A.attack && A.idle) { A.idle.reset().fadeIn(0.25).play(); A.attack.fadeOut(0.25); } });
+        }
+      });
+      var down = null;
+      R.domElement.addEventListener("pointerdown", function (e) { down = [e.clientX, e.clientY]; });
+      R.domElement.addEventListener("pointerup", function (e) {
+        if (down && Math.abs(e.clientX - down[0]) + Math.abs(e.clientY - down[1]) < 6 && A.attack) { A.attack.reset().fadeIn(0.15).play(); if (A.idle) A.idle.fadeOut(0.15); }
+        down = null;
+      });
+      function size() { var w = box.clientWidth, h = box.clientHeight; if (!w || !h) return; R.setSize(w, h, false); C.aspect = w / h; C.updateProjectionMatrix(); }
+      new ResizeObserver(size).observe(box); size();
+      (function loop() {
+        var dt = clk.getDelta();
+        if (isVis() && box.clientWidth) { if (mix) mix.update(dt); O.update(); R.render(S, C); }
+        requestAnimationFrame(loop);
+      })();
+    }).catch(function () { box.style.display = "none"; });
+  }
 })();
 </script>
 </body>
