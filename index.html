@@ -587,10 +587,10 @@ html.onepage .scroll-hint { display: none; }
 #home .stage .bgimg, #news .stage .bgimg, #download .stage .bgimg, #register .stage .bgimg { display: none; }
 #home .stage::after, #news .stage::after, #download .stage::after, #register .stage::after { display: none; }
 #home::before, #news::before, #download::before, #register::before { background: linear-gradient(180deg, rgba(4,8,16,.25), rgba(4,8,16,0) 35%, rgba(4,8,16,.55)); }
-#home, #download { --hx: 72%; } #news, #register { --hx: 28%; }
+#home, #register { --hx: 72%; } #news, #download { --hx: 28%; }
 #home .stage .fog, #news .stage .fog, #download .stage .fog, #register .stage .fog { --fog: rgba(120,160,220,.35) !important; }
-.hero3d { position: absolute; top: calc(var(--nav-h) + 10px); bottom: 34px; width: min(40vw, 620px); z-index: 0; }
-.hero3d.r { right: 3vw; } .hero3d.l { left: 3vw; }
+.hero3d { position: absolute; top: calc(var(--nav-h) + 2px); bottom: 22px; width: 58vw; z-index: 0; }
+.hero3d.r { right: 1vw; } .hero3d.l { left: 1vw; }
 .hero3d canvas { display: block; width: 100%; height: 100%; cursor: pointer; touch-action: pan-y; }
 .hero3d .hint { position: absolute; bottom: 0; left: 0; right: 0; text-align: center; font-size: 13px; color: rgba(190,205,225,.75); letter-spacing: .04em; pointer-events: none; }
 .scene .panel, .scene .home { position: relative; z-index: 1; }
@@ -618,7 +618,6 @@ window.gunsinThree = function () {
   <ul class="menu" id="main-menu">
     <li><a href="#home">Home</a></li>
     <li><a href="#news">News</a></li>
-    <li><a href="#classes">Classes</a></li>
     <li><a href="#download">Download</a></li>
     <li><a href="#register">Register</a></li>
     <li><a href="#account">Account</a></li>
@@ -632,7 +631,6 @@ window.gunsinThree = function () {
 <ul class="dots" aria-label="Sections">
   <li><a href="#home"><span>Home</span><i></i></a></li>
   <li><a href="#news"><span>News</span><i></i></a></li>
-  <li><a href="#classes"><span>Classes</span><i></i></a></li>
   <li><a href="#download"><span>Download</span><i></i></a></li>
   <li><a href="#register"><span>Create account</span><i></i></a></li>
   <li><a href="#account"><span>Account</span><i></i></a></li>
@@ -698,47 +696,8 @@ window.gunsinThree = function () {
   </div>
 </section>
 
-<!-- Gunsin: Classes - 3D figure klasa (modeli u assets/models, ucitavaju se tek kad se dodje do sekcije) -->
-<section class="scene" id="classes">
-<style>
-html.onepage #classes:not(.on){display:none}
-#classes{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(16px,3vw,48px);align-items:center;padding:calc(var(--nav-h) + 20px) clamp(20px,4vw,56px) 40px;
- background:radial-gradient(ellipse at 35% 60%,#3a1210 0%,#1d0909 45%,#120808 75%)}
-#cls-snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-#cls-stage{position:relative;height:min(74vh,700px);min-height:400px}
-#cls-stage canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
-#cls-stage .hint{position:absolute;bottom:8px;left:0;right:0;text-align:center;font-size:14px;color:var(--ash)}
-#cls-info{position:relative;max-width:560px}
-#cls-info .han{font:800 22px var(--f-han);color:var(--brass);margin:0}
-#cls-info h2{margin:2px 0 18px;font:400 clamp(34px,5vw,52px)/1.05 var(--f-display);letter-spacing:.12em}
-#cls-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:22px}
-#cls-tabs button{min-height:44px;padding:0 18px;background:rgba(28,12,12,.85);border:1px solid var(--line);color:var(--ivory);font:16px var(--f-display);letter-spacing:.06em;cursor:pointer}
-#cls-tabs button[aria-selected=true]{background:var(--oxblood);border-color:var(--brass);color:#fff}
-#cls-name{margin:0;font:400 30px var(--f-display);color:var(--brass)}
-#cls-role{margin:2px 0 12px;color:var(--ash)}
-#cls-desc{margin:0 0 18px;font-size:18px}
-#cls-info dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:0;padding:14px 16px;border:1px solid var(--line);background:rgba(28,12,12,.7)}
-#cls-info dt{color:var(--ash)}#cls-info dd{margin:0}
-#cls-bars{margin-top:16px;display:grid;gap:8px}
-#cls-bars .bar{display:grid;grid-template-columns:7em 1fr;align-items:center;gap:10px;font-size:15px}
-#cls-bars i{display:block;height:8px;background:rgba(209,171,99,.15)}#cls-bars b{display:block;height:100%;background:linear-gradient(90deg,var(--oxblood),var(--brass));transition:width .5s}
-@media (max-width:820px){#classes{grid-template-columns:1fr}#cls-stage{height:62vh;min-height:340px;order:2}#cls-info{order:1}}
-</style>
-<div class="stage" data-scene="duel" aria-hidden="true"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas></div>
-<canvas id="cls-snow" aria-hidden="true"></canvas>
-<div id="cls-stage"><div class="hint">Click the hero to attack &middot; drag to turn &middot; scroll to zoom</div></div>
-<div id="cls-info">
-<p class="han">직업</p><h2>CLASSES</h2>
-<div id="cls-tabs" role="tablist">
-<button role="tab" data-k="knight" aria-selected="true">Knight</button><button role="tab" data-k="mage" aria-selected="false">Mage</button><button role="tab" data-k="archer" aria-selected="false">Archer</button><button role="tab" data-k="thief" aria-selected="false">Thief</button>
-</div>
-<p id="cls-name">Knight</p><p id="cls-role">Front line warrior</p><p id="cls-desc">Heavy armor and a big blade. The Knight takes the hits for the party and answers with crushing sword skills.</p>
-<dl><dt>Weapon</dt><dd id="cls-wep">One-handed or two-handed sword</dd><dt>Shown</dt><dd id="cls-gear">G50 set, G56 two-handed sword</dd></dl>
-<div id="cls-bars"></div>
-</div>
-</section>
 
-<section class="scene side-r" id="download">
+<section class="scene side-l" id="download">
   <div class="stage" data-scene="dragon" style="--fog:rgba(255,215,150,.45)" aria-hidden="true"><img class="bgimg dlimg" data-d="0.15" src="assets/dl_thief.jpg?v=2" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
   <div class="panel">
     <h2>DOWNLOAD<br>GAME CLIENT</h2>
@@ -761,7 +720,7 @@ html.onepage #classes:not(.on){display:none}
   </div>
 </section>
 
-<section class="scene side-l" id="register">
+<section class="scene side-r" id="register">
   <div class="stage" data-scene="temple" style="--fog:rgba(200,235,215,.4)" aria-hidden="true"><img class="bgimg regimg" data-d="0.15" src="assets/reg_mage.jpg?v=2" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
   <div class="panel narrow">
     <h2>CREATE ACCOUNT</h2>
@@ -1809,87 +1768,10 @@ html.onepage #classes:not(.on){display:none}
   el.addEventListener("click", function (e) { if (e.target === el) close(); });
 })();
 </script>
-<!-- Gunsin: Classes 3D -->
-<script>
-(function () {
-  var CL = {
-    knight: { role: "Front line warrior", desc: "Heavy armor and a big blade. The Knight takes the hits for the party and answers with crushing sword skills.", wep: "One-handed or two-handed sword", gear: "G50 set, G56 two-handed sword", s: { Attack: 85, Defense: 95, Range: 20, Speed: 45 } },
-    mage: { role: "Master of the elements", desc: "Fire, ice and lightning from a safe distance. The Mage clears groups of monsters and turns fights from behind the line.", wep: "Staff", gear: "G50 set, G56 staff", s: { Attack: 95, Defense: 40, Range: 80, Speed: 50 } },
-    archer: { role: "Ranged hunter", desc: "Steady damage from afar with a bow. The Archer picks targets apart before they ever get close.", wep: "Bow", gear: "G50 set, G56 bow", s: { Attack: 80, Defense: 55, Range: 95, Speed: 65 } },
-    thief: { role: "Fast assassin", desc: "Two daggers, quick hands and a bad temper. The Thief strikes first, strikes often and is gone before you turn around.", wep: "Daggers, one in each hand", gear: "G50 set, two G56 daggers", s: { Attack: 90, Defense: 45, Range: 20, Speed: 95 } }
-  };
-  var sec = document.getElementById("classes"); if (!sec) return;
-  var $ = function (id) { return document.getElementById(id); };
-  var showFn = null;
-  function info(k) {
-    var c = CL[k];
-    $("cls-name").textContent = k.charAt(0).toUpperCase() + k.slice(1); $("cls-role").textContent = c.role; $("cls-desc").textContent = c.desc;
-    $("cls-wep").textContent = c.wep; $("cls-gear").textContent = c.gear;
-    $("cls-bars").innerHTML = Object.keys(c.s).map(function (n) { return '<div class="bar"><span>' + n + '</span><i><b style="width:' + c.s[n] + '%"></b></i></div>'; }).join("");
-    Array.prototype.forEach.call(document.querySelectorAll("#cls-tabs button"), function (b) { b.setAttribute("aria-selected", b.dataset.k === k); });
-  }
-  info("knight");
-  Array.prototype.forEach.call(document.querySelectorAll("#cls-tabs button"), function (b) {
-    b.addEventListener("click", function () { info(b.dataset.k); if (showFn) showFn(b.dataset.k); else want = b.dataset.k; });
-  });
-  var want = "knight", started = false;
-  function load(src) { return new Promise(function (ok, no) { var s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); }); }
-  function start() {
-    if (started) return; started = true;
-    var V = "https://cdn.jsdelivr.net/npm/three@0.147.0/";
-    window.gunsinThree().then(function () {
-      var el = $("cls-stage"), T = window.THREE;
-      var R = new T.WebGLRenderer({ antialias: true, alpha: true }); R.setPixelRatio(Math.min(devicePixelRatio, 2)); R.outputEncoding = T.sRGBEncoding; R.shadowMap.enabled = true; el.insertBefore(R.domElement, el.firstChild);
-      var S = new T.Scene(), C = new T.PerspectiveCamera(30, 1, 0.1, 500);
-      var O = new T.OrbitControls(C, R.domElement); O.enableDamping = true; O.autoRotate = true; O.autoRotateSpeed = 1.1; O.enablePan = false; O.minDistance = 18; O.maxDistance = 70;
-      S.add(new T.HemisphereLight(0xffe7cf, 0x3a1510, 0.75));
-      var key = new T.DirectionalLight(0xffffff, 1.2); key.position.set(14, 30, 22); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
-      key.shadow.camera.left = -20; key.shadow.camera.right = 20; key.shadow.camera.top = 30; key.shadow.camera.bottom = -5; S.add(key);
-      var rim = new T.DirectionalLight(0xd1ab63, 0.7); rim.position.set(-18, 14, -20); S.add(rim);
-      var disc = new T.Mesh(new T.CylinderGeometry(8.5, 9.4, 1.4, 64), new T.MeshStandardMaterial({ color: 0x2a0f0d, roughness: 0.5, metalness: 0.35 })); disc.position.y = -0.7; disc.receiveShadow = true; S.add(disc);
-      var ring = new T.Mesh(new T.TorusGeometry(8.6, 0.12, 8, 96), new T.MeshStandardMaterial({ color: 0xd1ab63, metalness: 0.8, roughness: 0.3 })); ring.rotation.x = Math.PI / 2; S.add(ring);
-      var cache = {}, cur = null, loader = new T.GLTFLoader(), clk = new T.Clock();
-      // Gunsin 22.12.: animacije iz igre - "idle" u petlji, "attack" na klik pa nazad na idle
-      function anims(m, clips) {
-        if (!clips || !clips.length) return;
-        var mx = new T.AnimationMixer(m), A = {};
-        clips.forEach(function (c) { A[c.name] = mx.clipAction(c); });
-        if (A.idle) A.idle.play();
-        if (A.attack) { A.attack.setLoop(T.LoopOnce); A.attack.clampWhenFinished = true; }
-        mx.addEventListener("finished", function (e) { if (e.action === A.attack && A.idle) { A.idle.reset().fadeIn(0.25).play(); A.attack.fadeOut(0.25); } });
-        m.userData.mix = mx; m.userData.A = A;
-      }
-      function attack() {
-        var A = cur && cur.userData.A; if (!A || !A.attack) return;
-        A.attack.reset().setEffectiveWeight(1).fadeIn(0.15).play(); if (A.idle) A.idle.fadeOut(0.15);
-      }
-      var down = null;
-      R.domElement.addEventListener("pointerdown", function (e) { down = [e.clientX, e.clientY]; });
-      R.domElement.addEventListener("pointerup", function (e) { if (down && Math.abs(e.clientX - down[0]) + Math.abs(e.clientY - down[1]) < 6) attack(); down = null; });
-      function put(m) { if (cur) S.remove(cur); cur = m; S.add(m); var b = new T.Box3().setFromObject(m); O.target.set(0, b.getCenter(new T.Vector3()).y, 0); O.update(); }
-      showFn = function (k) {
-        if (cache[k]) return put(cache[k]);
-        loader.load("assets/models/" + k + ".glb", function (g) { var m = g.scene; m.traverse(function (o) { if (o.isMesh) { o.castShadow = true; o.frustumCulled = false; if (o.material.map) o.material.map.encoding = T.sRGBEncoding; } }); anims(m, g.animations); cache[k] = m; if ($("cls-name").textContent.toLowerCase() === k) put(m); });
-      };
-      function size() { var w = el.clientWidth, h = el.clientHeight; R.setSize(w, h, false); C.aspect = w / h; C.updateProjectionMatrix(); }
-      new ResizeObserver(size).observe(el); size(); C.position.set(0, 13, 46);
-      var vis = true; new IntersectionObserver(function (e) { vis = e[0].isIntersecting; }).observe(sec);
-      (function loop() { var dt = clk.getDelta(); if (vis) { if (cur && cur.userData.mix) cur.userData.mix.update(dt); O.update(); R.render(S, C); } requestAnimationFrame(loop); })();
-      showFn(want);
-    }).catch(function () { el.querySelector(".hint").textContent = "3D is not available in this browser."; });
-  }
-  if ("IntersectionObserver" in window) new IntersectionObserver(function (e, o) { if (e[0].isIntersecting) { start(); o.disconnect(); } }, { rootMargin: "300px" }).observe(sec); else start();
-  // snijeg
-  var cv = $("cls-snow"), cx = cv.getContext("2d"), fl = [];
-  function rs() { cv.width = cv.clientWidth; cv.height = cv.clientHeight; fl = []; for (var i = 0; i < 90; i++) fl.push({ x: Math.random() * cv.width, y: Math.random() * cv.height, r: Math.random() * 2 + 0.6, v: Math.random() * 0.6 + 0.3 }); }
-  rs(); window.addEventListener("resize", rs);
-  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) (function sn() { cx.clearRect(0, 0, cv.width, cv.height); cx.fillStyle = "rgba(255,255,255,.7)"; fl.forEach(function (f) { f.y += f.v; f.x += Math.sin(f.y / 40) * 0.3; if (f.y > cv.height) { f.y = -4; f.x = Math.random() * cv.width; } cx.beginPath(); cx.arc(f.x, f.y, f.r, 0, 7); cx.fill(); }); requestAnimationFrame(sn); })();
-})();
-</script>
 <script>
 /* Gunsin 22.12.: animirani 3D likovi u sekcijama (idle u petlji, napad na klik), plava podloga */
 (function () {
-  var LIST = [["home", "archer", "r"], ["news", "knight", "l"], ["download", "thief", "r"], ["register", "mage", "l"]];
+  var LIST = [["home", "archer", "r"], ["news", "knight", "l"], ["download", "thief", "l"], ["register", "mage", "r"]];
   if (!window.gunsinThree || !("IntersectionObserver" in window)) return;
   LIST.forEach(function (it) {
     var sec = document.getElementById(it[0]); if (!sec) return;
@@ -1912,15 +1794,15 @@ html.onepage #classes:not(.on){display:none}
       var rim = new T.DirectionalLight(0x7fb0ff, 0.9); rim.position.set(side === "r" ? 18 : -18, 14, -20); S.add(rim);
       // svjetleci krug na podu
       var cv = document.createElement("canvas"); cv.width = cv.height = 256; var g = cv.getContext("2d");
-      var gr = g.createRadialGradient(128, 128, 0, 128, 128, 128); gr.addColorStop(0, "rgba(130,180,255,.55)"); gr.addColorStop(.6, "rgba(90,140,230,.18)"); gr.addColorStop(1, "rgba(60,100,200,0)");
+      var gr = g.createRadialGradient(128, 128, 0, 128, 128, 128); gr.addColorStop(0, "rgba(130,180,255,.45)"); gr.addColorStop(.55, "rgba(90,140,230,.14)"); gr.addColorStop(.95, "rgba(60,100,200,0)"); gr.addColorStop(1, "rgba(60,100,200,0)");
       g.fillStyle = gr; g.fillRect(0, 0, 256, 256);
-      var glow = new T.Mesh(new T.PlaneGeometry(26, 26), new T.MeshBasicMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthWrite: false, blending: T.AdditiveBlending }));
+      var glow = new T.Mesh(new T.PlaneGeometry(22, 22), new T.MeshBasicMaterial({ map: new T.CanvasTexture(cv), transparent: true, depthWrite: false }));
       glow.rotation.x = -Math.PI / 2; glow.position.y = 0.02; S.add(glow);
-      var ring = new T.Mesh(new T.TorusGeometry(9, 0.07, 8, 128), new T.MeshBasicMaterial({ color: 0xaecbf5, transparent: true, opacity: 0.8 })); ring.rotation.x = Math.PI / 2; ring.position.y = 0.05; S.add(ring);
+      var ring = new T.Mesh(new T.TorusGeometry(8.5, 0.07, 8, 128), new T.MeshBasicMaterial({ color: 0xaecbf5, transparent: true, opacity: 0.8 })); ring.rotation.x = Math.PI / 2; ring.position.y = 0.05; S.add(ring);
       var O = new T.OrbitControls(C, R.domElement); O.enableZoom = false; O.enablePan = false; O.enableDamping = true;
       O.minPolarAngle = O.maxPolarAngle = Math.PI / 2 - 0.12;
       // lik je okrenut ka tekstu: okrece se kamera, ne lik (rotacija skinovanog lika bi se u three.js primijenila dvaput)
-      var az = (side === "r" ? 1 : -1) * 0.35; C.position.set(58 * Math.sin(az), 12, 58 * Math.cos(az)); O.target.set(0, 10.5, 0); O.update();
+      var az = (side === "r" ? 1 : -1) * 0.35; C.position.set(43 * Math.sin(az), 11.5, 43 * Math.cos(az)); O.target.set(0, 11, 0); O.update();
       var mix = null, A = {}, model = null, clk = new T.Clock();
       new T.GLTFLoader().load("assets/models/" + k + ".glb", function (gl) {
         model = gl.scene;
@@ -1931,13 +1813,18 @@ html.onepage #classes:not(.on){display:none}
           gl.animations.forEach(function (c) { A[c.name] = mix.clipAction(c); });
           if (A.idle) A.idle.play();
           if (A.attack) { A.attack.setLoop(T.LoopOnce); A.attack.clampWhenFinished = true; }
-          mix.addEventListener("finished", function (e) { if (e.action === A.attack && A.idle) { A.idle.reset().fadeIn(0.25).play(); A.attack.fadeOut(0.25); } });
+          mix.addEventListener("finished", function (e) { if (e.action === A.attack && A.idle) { A.idle.reset().fadeIn(0.25).play(); A.attack.fadeOut(0.25); } plan(1300); });
+          plan(900);
         }
       });
+      // napad se sam ponavlja: napad, kratak predah u stavu, pa opet
+      var tm = null;
+      function plan(ms) { clearTimeout(tm); tm = setTimeout(hit, ms); }
+      function hit() { if (!A.attack) return; if (!isVis()) return plan(1000); A.attack.reset().fadeIn(0.15).play(); if (A.idle) A.idle.fadeOut(0.15); }
       var down = null;
       R.domElement.addEventListener("pointerdown", function (e) { down = [e.clientX, e.clientY]; });
       R.domElement.addEventListener("pointerup", function (e) {
-        if (down && Math.abs(e.clientX - down[0]) + Math.abs(e.clientY - down[1]) < 6 && A.attack) { A.attack.reset().fadeIn(0.15).play(); if (A.idle) A.idle.fadeOut(0.15); }
+        if (down && Math.abs(e.clientX - down[0]) + Math.abs(e.clientY - down[1]) < 6 && A.attack) { clearTimeout(tm); hit(); }
         down = null;
       });
       function size() { var w = box.clientWidth, h = box.clientHeight; if (!w || !h) return; R.setSize(w, h, false); C.aspect = w / h; C.updateProjectionMatrix(); }
