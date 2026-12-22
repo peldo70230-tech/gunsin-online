@@ -589,12 +589,14 @@ html.onepage .scroll-hint { display: none; }
 .scene::before { background: linear-gradient(180deg, rgba(4,8,16,.25), rgba(4,8,16,0) 35%, rgba(4,8,16,.55)); }
 .scene { --hx: 50%; } #home, #download { --hx: 72%; } #news, #register { --hx: 28%; }
 .scene .stage .fog { --fog: rgba(120,160,220,.35) !important; }
-.hero3d { position: absolute; top: calc(var(--nav-h) + 2px); bottom: 22px; width: 58vw; z-index: 0; }
+.hero3d { position: absolute; top: calc(var(--nav-h) + 2px); height: calc(100vh - var(--nav-h) - 24px); height: calc(100svh - var(--nav-h) - 24px); max-height: calc(100% - var(--nav-h) - 24px); width: 58vw; z-index: 0; }
 .hero3d.r { right: 1vw; } .hero3d.l { left: 1vw; }
 .hero3d canvas { display: block; width: 100%; height: 100%; cursor: pointer; touch-action: pan-y; }
 .hero3d .hint { position: absolute; bottom: 0; left: 0; right: 0; text-align: center; font-size: 13px; color: rgba(190,205,225,.75); letter-spacing: .04em; pointer-events: none; }
 .scene .panel, .scene .home { position: relative; z-index: 1; }
 @media (max-width: 1000px) { .hero3d { display: none; } }
+/* Home: naslov, odbrojavanje i podaci 20% veci (sirina ogranicena da ne ulazi u lika) */
+@media (min-width: 1001px) { #home .home { zoom: 1.2; max-width: min(680px, 46vw); } }
 </style>
 <script>
 /* zajednicko ucitavanje three.js (za Classes i za likove u sekcijama) */
@@ -1813,7 +1815,7 @@ window.gunsinThree = function () {
           gl.animations.forEach(function (c) { A[c.name] = mix.clipAction(c); });
           // stajanje: jedan krug najmanje 2.2 s (kratke animacije iz igre se inace trzaju)
           if (A.idle) { var d = A.idle.getClip().duration; A.idle.timeScale = d > 0 ? Math.min(1, d / 2.2) : 1; A.idle.setLoop(T.LoopPingPong); A.idle.play(); }
-          if (A.attack) { A.attack.setLoop(T.LoopOnce); A.attack.clampWhenFinished = true; A.attack.timeScale = k === "knight" ? 0.7 : 1; }  // knight napada sporije
+          if (A.attack) { A.attack.setLoop(T.LoopOnce); A.attack.clampWhenFinished = true; A.attack.timeScale = ({ knight: 0.5, mage: 0.6, thief: 0.6 })[k] || 1; }  // knight napada sporije
           mix.addEventListener("finished", function (e) { if (e.action === A.attack && A.idle) { A.idle.reset().fadeIn(0.25).play(); A.attack.fadeOut(0.25); } plan(1300); });
           plan(900);
         }
