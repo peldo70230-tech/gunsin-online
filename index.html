@@ -595,6 +595,7 @@ html.onepage .scroll-hint { display: none; }
 .hero3d .hint { position: absolute; bottom: 0; left: 0; right: 0; text-align: center; font-size: 13px; color: rgba(190,205,225,.75); letter-spacing: .04em; pointer-events: none; }
 .scene .panel, .scene .home { position: relative; z-index: 1; }
 @media (max-width: 1000px) { .hero3d { display: none; } }
+.avatar.has-img { padding: 0; overflow: hidden; } .avatar.has-img img { width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; display: block; }
 /* Home: naslov, odbrojavanje i podaci 20% veci (sirina ogranicena da ne ulazi u lika) */
 @media (min-width: 1001px) { #home .home { zoom: 1.2; max-width: min(680px, 46vw); } }
 </style>
@@ -1398,7 +1399,13 @@ window.gunsinThree = function () {
   var ME = null;
   function fmtNum(n) { return (n == null || n === "") ? "–" : String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
   function showChar(c) {
-    document.getElementById("ch-avatar").textContent = c ? c.cls.charAt(0) : "?";
+    // Gunsin 22.12.: portret klase (assets/classes/<klasa>.png) umjesto prvog slova
+    (function () {
+      var av = document.getElementById("ch-avatar"), k = c ? String(c.cls).toLowerCase() : "";
+      var key = /knight|warrior/.test(k) ? "knight" : /archer/.test(k) ? "archer" : /mage|magician/.test(k) ? "mage" : /thief|assassin/.test(k) ? "thief" : "";
+      if (key) { av.textContent = ""; av.innerHTML = '<img src="assets/classes/' + key + '.png" alt="">'; av.classList.add("has-img"); }
+      else { av.classList.remove("has-img"); av.textContent = c ? c.cls.charAt(0) : "?"; }
+    })();
     document.getElementById("ch-lv").textContent = "Lv. " + (c ? c.level : "–");
     document.getElementById("ch-name").textContent = c ? c.name : "–";
     document.getElementById("ch-class").textContent = c ? c.cls : "–";
@@ -1773,7 +1780,7 @@ window.gunsinThree = function () {
 <script>
 /* Gunsin 22.12.: animirani 3D likovi u sekcijama (idle u petlji, napad na klik), plava podloga */
 (function () {
-  var LIST = [["home", "archer", "r", 43], ["news", "knight", "l", 88, 11.5], ["download", "thief", "r", 43], ["register", "mage", "l", 43]];  // brojevi: udaljenost kamere (vece = manji lik), visina pogleda
+  var LIST = [["home", "archer", "r", 43], ["news", "knight", "l", 56, 11], ["download", "thief", "r", 43], ["register", "mage", "l", 43]];  // brojevi: udaljenost kamere (vece = manji lik), visina pogleda
   if (!window.gunsinThree || !("IntersectionObserver" in window)) return;
   LIST.forEach(function (it) {
     var sec = document.getElementById(it[0]); if (!sec) return;
