@@ -2,6 +2,12 @@
 # Najnoviji update pisi NA VRH. Redovi koji pocinju sa # se ne prikazuju.
 # Poslije izmjene pokreni OBJAVI_UPDATE.bat
 
+Update 22.12.2026
+- NEW: optional HD textures! Sharper world, characters, monsters and skills. Turn them on in the launcher: Settings > HD textures (2.1 GB download)
+- You can turn HD textures off at any time, the normal textures come back without a new download
+- New explosion effects for Arrow Explosion and Lightning Arrow
+- Old UI: fixed mixed text in the Guild window
+
 Update 30.11.2026
 - Christmas music! Jingle Bells now plays in the game for the holidays
 - You can turn it off in the launcher: Settings > Christmas music
