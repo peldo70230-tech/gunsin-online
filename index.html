@@ -1822,7 +1822,7 @@ window.gunsinThree = function () {
           gl.animations.forEach(function (c) { A[c.name] = mix.clipAction(c); });
           // stajanje: jedan krug najmanje 2.2 s (kratke animacije iz igre se inace trzaju)
           if (A.idle) { var d = A.idle.getClip().duration; A.idle.timeScale = d > 0 ? Math.min(1, d / 2.2) : 1; A.idle.setLoop(T.LoopPingPong); A.idle.play(); }
-          if (A.attack) { A.attack.setLoop(T.LoopOnce); A.attack.clampWhenFinished = true; A.attack.timeScale = ({ knight: 0.5, mage: 0.6, thief: 0.6 })[k] || 1; }  // knight napada sporije
+          if (A.attack) { A.attack.setLoop(T.LoopOnce); A.attack.clampWhenFinished = true; A.attack.timeScale = ({ knight: 0.35, mage: 0.6, thief: 0.6 })[k] || 1; }  // knight napada sporije
           mix.addEventListener("finished", function (e) { if (e.action === A.attack && A.idle) { A.idle.reset().fadeIn(0.25).play(); A.attack.fadeOut(0.25); } plan(1300); });
           plan(900);
         }
