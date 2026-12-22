@@ -587,7 +587,7 @@ html.onepage .scroll-hint { display: none; }
 #home .stage .bgimg, #news .stage .bgimg, #download .stage .bgimg, #register .stage .bgimg { display: none; }
 #home .stage::after, #news .stage::after, #download .stage::after, #register .stage::after { display: none; }
 #home::before, #news::before, #download::before, #register::before { background: linear-gradient(180deg, rgba(4,8,16,.25), rgba(4,8,16,0) 35%, rgba(4,8,16,.55)); }
-#home, #register { --hx: 72%; } #news, #download { --hx: 28%; }
+#home, #download { --hx: 72%; } #news, #register { --hx: 28%; }
 #home .stage .fog, #news .stage .fog, #download .stage .fog, #register .stage .fog { --fog: rgba(120,160,220,.35) !important; }
 .hero3d { position: absolute; top: calc(var(--nav-h) + 2px); bottom: 22px; width: 58vw; z-index: 0; }
 .hero3d.r { right: 1vw; } .hero3d.l { left: 1vw; }
@@ -697,7 +697,7 @@ window.gunsinThree = function () {
 </section>
 
 
-<section class="scene side-l" id="download">
+<section class="scene side-r" id="download">
   <div class="stage" data-scene="dragon" style="--fog:rgba(255,215,150,.45)" aria-hidden="true"><img class="bgimg dlimg" data-d="0.15" src="assets/dl_thief.jpg?v=2" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
   <div class="panel">
     <h2>DOWNLOAD<br>GAME CLIENT</h2>
@@ -720,7 +720,7 @@ window.gunsinThree = function () {
   </div>
 </section>
 
-<section class="scene side-r" id="register">
+<section class="scene side-l" id="register">
   <div class="stage" data-scene="temple" style="--fog:rgba(200,235,215,.4)" aria-hidden="true"><img class="bgimg regimg" data-d="0.15" src="assets/reg_mage.jpg?v=2" alt="" decoding="async"><div class="fog" data-d="0.4"></div><canvas class="fx" data-d="0.85"></canvas><div class="fog f2" data-d="0.9"></div></div><div class="vign"></div>
   <div class="panel narrow">
     <h2>CREATE ACCOUNT</h2>
@@ -1771,7 +1771,7 @@ window.gunsinThree = function () {
 <script>
 /* Gunsin 22.12.: animirani 3D likovi u sekcijama (idle u petlji, napad na klik), plava podloga */
 (function () {
-  var LIST = [["home", "archer", "r"], ["news", "knight", "l"], ["download", "thief", "l"], ["register", "mage", "r"]];
+  var LIST = [["home", "archer", "r"], ["news", "knight", "l"], ["download", "thief", "r"], ["register", "mage", "l"]];
   if (!window.gunsinThree || !("IntersectionObserver" in window)) return;
   LIST.forEach(function (it) {
     var sec = document.getElementById(it[0]); if (!sec) return;
@@ -1802,7 +1802,7 @@ window.gunsinThree = function () {
       var O = new T.OrbitControls(C, R.domElement); O.enableZoom = false; O.enablePan = false; O.enableDamping = true;
       O.minPolarAngle = O.maxPolarAngle = Math.PI / 2 - 0.12;
       // lik je okrenut ka tekstu: okrece se kamera, ne lik (rotacija skinovanog lika bi se u three.js primijenila dvaput)
-      var az = (side === "r" ? 1 : -1) * 0.35; C.position.set(43 * Math.sin(az), 11.5, 43 * Math.cos(az)); O.target.set(0, 11, 0); O.update();
+      var az = (side === "r" ? 1 : -1) * 0.35; C.position.set(43 * Math.sin(az), 10, 43 * Math.cos(az)); O.target.set(0, 9, 0); O.update();
       var mix = null, A = {}, model = null, clk = new T.Clock();
       new T.GLTFLoader().load("assets/models/" + k + ".glb", function (gl) {
         model = gl.scene;
@@ -1811,7 +1811,8 @@ window.gunsinThree = function () {
         if (gl.animations && gl.animations.length) {
           mix = new T.AnimationMixer(model);
           gl.animations.forEach(function (c) { A[c.name] = mix.clipAction(c); });
-          if (A.idle) A.idle.play();
+          // stajanje: jedan krug najmanje 2.2 s (kratke animacije iz igre se inace trzaju)
+          if (A.idle) { var d = A.idle.getClip().duration; A.idle.timeScale = d > 0 ? Math.min(1, d / 2.2) : 1; A.idle.setLoop(T.LoopPingPong); A.idle.play(); }
           if (A.attack) { A.attack.setLoop(T.LoopOnce); A.attack.clampWhenFinished = true; }
           mix.addEventListener("finished", function (e) { if (e.action === A.attack && A.idle) { A.idle.reset().fadeIn(0.25).play(); A.attack.fadeOut(0.25); } plan(1300); });
           plan(900);
