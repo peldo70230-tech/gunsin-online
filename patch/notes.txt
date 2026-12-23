@@ -2,6 +2,13 @@
 # Najnoviji update pisi NA VRH. Redovi koji pocinju sa # se ne prikazuju.
 # Poslije izmjene pokreni OBJAVI_UPDATE.bat
 
+Update 23.12.2026
+- Honor Shop: accessories, skill books, Honor Talismans and Guardian weapons, with prices shown in the item description
+- Honor Talismans now work on Hermit's Ring and Necklace (+5 or +7)
+- Battlefield and Duel Tournament: new rewards, shown at the NPC
+- New look for the item bag dropped on the ground
+- Brightness setting now works in window mode
+
 Update 22.12.2026
 - NEW: optional HD textures! Sharper world, characters, monsters and skills. Turn them on in the launcher: Settings > HD textures (2.1 GB download)
 - You can turn HD textures off at any time, the normal textures come back without a new download

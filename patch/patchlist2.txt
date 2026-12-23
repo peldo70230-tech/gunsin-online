@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-23 01:15:57
+#GUNSIN-PATCHLIST 2026-12-23 03:08:19
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
 f65c15f9f523908a1c35a5b647e1dbe6|1191622|0|data\Config\config.pk
@@ -848,9 +848,9 @@ fbe37b802e13aa328f201d366653de8e|808|0|data\profile\[1]IC.sys
 3378dafabf202f32b7fafbca55ed8c4f|808|0|data\profile\[1]IG.sys
 b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IG_QUEST.sys
-26780a35801e9efc3d72b73e9cabd33f|808|0|data\profile\[1]Intense.sys
-f0ff71f56d49218ce0896b9211b20d5d|22276|2150|data\profile\[1]Intense_Inven.sys
-5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Intense_QUEST.sys
+6c2979198ab1f379a053f35c633a87b4|808|0|data\profile\[1]Intense.sys
+16196cded7cfb036e03639237d38db5d|21892|1935|data\profile\[1]Intense_Inven.sys
+f98e6b25b0bbdcd69bc02f35fb735813|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]IntenseARCH.sys
 622dd874d471d6a77afa2d36d9b9760d|808|0|data\profile\[1]Intensee.sys
 744868d4845f2350a312197ca84decb3|3332|399|data\profile\[1]Intensee_Inven.sys
@@ -1144,13 +1144,13 @@ d4a3f417aad25227bea9e60c360d0364|8456|314|data\UI\stari-tab1-on.bmp
 825a7bd39be861ce13266c78bd1d2a35|8454|321|data\UI\stari-tab2-on.bmp
 ab59a8d6c6f47b4b567e8a8cf2ee01e1|1134534|1170|data\UI\UI-boo-back.bmp
 a6335895ea1de4158063cfd1b908714e|1463768|42687|data\UI\UI-Login-popup-image.bmp
-25f47e55c18f9d127e1b1b06f4db86f0|325120|147083|Engine.dll
+f768228421072567c189794918644c3d|328704|148505|Engine.dll
 a844c27d00c81a9182cac585cb9f74fa|171008|0|GunsinLauncher.exe
 1b9e1ac2a41bfc5a15af3e6e6be60db0|30890|13056|map\lib\stone01.gb
 00b198a5963b78f3741a47d3a0a3b1eb|618944|188425|MSVCP140.dll
 53a70fa1407570d6ea1c134c7e81f7d1|33728|17713|MSVCP140_1.dll
 cd4f26f651b1312e481780e49a7e0e6e|261056|96948|MSVCP140_2.dll
-d074151a47e15bbdd19f92ffcc95a30c|3047196|0|uiset\new\data\HyperText\nui\script.pk
+f88993c530091f701da886bb2cb681da|3047221|0|uiset\new\data\HyperText\nui\script.pk
 e24e5e930b3791f926112d1a15fa91f9|224|0|uiset\new\data\UI\action-prograss-l.bmp
 07df9f7157d44fab4fe867ab44d236ea|224|0|uiset\new\data\UI\action-prograss-r.bmp
 61c26164f9a324275c85e29cfb684d91|408714|2383|uiset\new\data\UI\info-inventory-image_dva_prozora.bmp
@@ -1171,7 +1171,7 @@ d17ca667f42addfccf9498bbb7a11bf8|308|0|uiset\new\data\UI\main-prograss-red-c.bmp
 50037a6468db4e7de309e67ca1f35748|74|0|uiset\new\data\UI\main-prograss-target mophp-r.bmp
 b9e44d0ed3f9e19e87d1154d858d0ce9|16438|5543|uiset\new\data\UI\stari-kompas.bmp
 64fc821badaad973f5f10b86f8486ba2|5709824|2330628|uiset\new\engine.exe
-9ba098b69d4d1aa2246fcf349408a14c|2481240|0|uiset\old\data\HyperText\nui\script.pk
+5db5529df0bd4227eb4add2a593eb18e|2481266|0|uiset\old\data\HyperText\nui\script.pk
 eeea15ad0983516869a4e8da980554c1|18596|3330|uiset\old\data\UI\700+_down.bmp
 9b482a579c523742d3a41fc903ac4c31|18596|3299|uiset\old\data\UI\700+_nor.bmp
 edd01c86577677d1bf5fa56e4ab41ddc|18596|2906|uiset\old\data\UI\700+_up.bmp
