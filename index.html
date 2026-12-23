@@ -710,11 +710,10 @@ window.gunsinThree = function () {
     <h2>DOWNLOAD<br>GAME CLIENT</h2>
     <div class="body">
       <div class="dlbox">
-        <span class="dl-new">NEW <b id="dl-date">12 Nov 2026</b></span>
-        <div class="dl-pane" data-pane="client">
+        <span class="dl-new">NEW <b id="dl-date">23 Dec 2026</b></span>
+        <div class="dl-pane" data-pane="client" style="grid-template-columns:1fr">
           <div class="dl-col"><h3>Game client</h3><a class="btn primary dl-btn" id="download-link" href="#community" aria-disabled="true">Download</a></div>
-          <div class="dl-col"><h3>Patch</h3><a class="btn primary dl-btn" id="download-patch" href="#community" aria-disabled="true">Download</a></div>
-          <p class="dl-note" style="margin:16px 18px 18px">Download links are hosted on MEGA. Already have the client? The launcher updates the game automatically. If the update fails, download the patch and unzip it into your game folder (replace all files).</p>
+          <p class="dl-note" style="margin:16px 18px 18px">Client size: about 1.2 GB (.rar file, unpack it with WinRAR or 7-Zip). Already have the client? The launcher updates the game automatically.</p>
         </div>
       </div>
       <ol class="steps">
@@ -732,6 +731,7 @@ window.gunsinThree = function () {
   <div class="panel narrow">
     <h2>CREATE ACCOUNT</h2>
     <div class="body">
+      <p class="center" id="reg-closed" hidden style="font-size:18px;line-height:1.6;text-shadow:0 1px 3px rgba(0,0,0,.9)">Registration is closed right now.<br>Follow our Discord to know when it opens.</p>
       <form class="form" id="reg-form" novalidate autocomplete="off">
         <div class="field"><label class="sr" for="reg-user">Username</label><input id="reg-user" name="user" autocomplete="username" maxlength="16" placeholder="Username"></div>
         <div class="field pw-wrap"><label class="sr" for="reg-pass">Password</label><input id="reg-pass" name="pass" type="password" autocomplete="new-password" maxlength="16" placeholder="Password"><button type="button" class="pw-eye" id="reg-eye" aria-label="Show password" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
@@ -959,7 +959,7 @@ window.gunsinThree = function () {
 <script>
 (function () {
   /* Fill these in to activate the buttons. Server status is checked live below. */
-  var LINKS = { discord: "https://discord.gg/K9QF5W3Fwc", download: "", mirror: "", patch: "" };
+  var LINKS = { discord: "https://discord.gg/K9QF5W3Fwc", download: "https://files.gunsinonline.com/GunsinOnline_Client_2026-12-23.rar", mirror: "", patch: "" };
 
   function setLink(id, url) { var a = document.getElementById(id); if (!a) return; if (url) { a.href = url; a.target = "_blank"; a.rel = "noopener"; a.removeAttribute("aria-disabled"); } }
   setLink("discord-float", LINKS.discord); setLink("nav-discord", LINKS.discord); setLink("reg-discord-btn", LINKS.discord);
@@ -1384,7 +1384,8 @@ window.gunsinThree = function () {
     });
   }
   function setStatus(on) { var d = document.getElementById("status-dot"); d.classList.remove("wait"); d.classList.toggle("off", !on); document.getElementById("status-text").textContent = on ? "Online" : "Offline"; }
-  function checkStatus() { apiCall("/status", {}).then(function (j) { setStatus(!!(j && j.ok && j.online)); }, function () { setStatus(false); }); }
+  function setReg(open) { document.getElementById("reg-form").style.display = open ? "" : "none"; document.getElementById("reg-closed").hidden = open; }
+  function checkStatus() { apiCall("/status", {}).then(function (j) { setStatus(!!(j && j.ok && j.online)); if (j && j.ok) setReg(j.reg !== false); }, function () { setStatus(false); }); }
   checkStatus(); setInterval(checkStatus, 60000);
   function stat(id, t, err) { var e = document.getElementById(id); e.textContent = t; e.classList.toggle("err", !!err); }
   function setMode(on) { var v = document.getElementById("acc-view"), b = document.getElementById("acc-setbtn");
