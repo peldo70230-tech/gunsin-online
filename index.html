@@ -113,11 +113,11 @@ a { color: inherit; }
 .home h1 { animation: rise 1.4s cubic-bezier(.2,.7,.2,1) both .55s; }
 .home .tag, .trio, .home .actions { animation: rise 1.2s cubic-bezier(.2,.7,.2,1) both .8s; }
 @keyframes rise { from { opacity: 0; transform: translateY(30px) scale(.96); filter: blur(6px); } }
-.home .han { background: linear-gradient(105deg, #9aa3ad 0%, #9aa3ad 7%, #6f7883 15%, #b9c1ca 25%, #ffffff 32%, #b9c1ca 39%, #5f6874 51%, #a7b0ba 61%, #eef2f6 69%, #a7b0ba 77%, #6f7883 86%, #9aa3ad 93%, #9aa3ad 100%); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
-  animation: rise 1.4s cubic-bezier(.2,.7,.2,1) both .3s, hangold 5s linear infinite, hanfloat 6s ease-in-out infinite, hanglow 3.5s ease-in-out infinite; text-shadow: none; will-change: translate, filter; }
-@keyframes hanfloat { 0%, 100% { translate: 0 -5px; rotate: -.5deg; scale: 1; } 50% { translate: 0 7px; rotate: .5deg; scale: 1.025; } }
-@keyframes hanglow { 0%, 100% { filter: drop-shadow(0 1px 0 rgba(18,24,34,.9)) drop-shadow(0 6px 22px rgba(0,0,0,.7)) drop-shadow(0 0 12px rgba(170,195,225,.18)); } 50% { filter: drop-shadow(0 1px 0 rgba(18,24,34,.9)) drop-shadow(0 6px 22px rgba(0,0,0,.7)) drop-shadow(0 0 34px rgba(190,212,240,.6)); } }
-@keyframes hangold { from { background-position: 200% 0; } to { background-position: 0% 0; } }
+.home .han { background: linear-gradient(105deg, rgba(255,255,255,0) 43%, rgba(255,255,255,.95) 50%, rgba(255,255,255,0) 57%) 100% 0 / 250% 100% no-repeat, linear-gradient(180deg, #ffffff 8%, #dfe7f0 30%, #a9b6c6 49%, #6d7b8f 54%, #b4c1d1 66%, #eef4fa 84%, #9fb0c4 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: rise 1.4s cubic-bezier(.2,.7,.2,1) both .3s, hangold 6s ease-in-out infinite, hanfloat 8s ease-in-out infinite, hanglow 6s ease-in-out infinite; text-shadow: none; will-change: translate, filter; }
+@keyframes hanfloat { 0%, 100% { translate: 0 -4px; } 50% { translate: 0 5px; } }
+@keyframes hanglow { 0%, 100% { filter: drop-shadow(0 1px 0 rgba(18,24,34,.9)) drop-shadow(0 6px 22px rgba(0,0,0,.7)) drop-shadow(0 0 12px rgba(170,195,225,.18)); } 50% { filter: drop-shadow(0 1px 0 rgba(18,24,34,.9)) drop-shadow(0 6px 22px rgba(0,0,0,.7)) drop-shadow(0 0 34px rgba(165,205,250,.55)); } }
+@keyframes hangold { 0%, 35% { background-position: 100% 0, 0 0; } 75%, 100% { background-position: 0% 0, 0 0; } }
 @keyframes shine { 0%, 60% { background-position: 100% 0; } 100% { background-position: -100% 0; } }
 .panel { opacity: 0; transform: translateY(40px) rotateX(8deg); transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
 .panel.in { opacity: 1; transform: none; }
