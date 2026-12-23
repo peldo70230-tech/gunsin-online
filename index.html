@@ -1366,7 +1366,10 @@ window.gunsinThree = function () {
         body: JSON.stringify({ user: u, pass: p, email: m, website: val("reg-web"), cf_token: cftok }) })
         .then(function (r) { return r.json().catch(function () { return { ok: false, error: "Server error (" + r.status + ")." }; }); }, function () { throw { msg: "Can't reach the registration server. Please try again in a few minutes." }; });
     }).then(function (j) {
-      if (j && j.ok) { f.reset(); say(j.message || ("Account “" + u + "” created! Your secret number was sent to " + m + ".")); }
+      if (j && j.ok && j.sn) { f.reset(); st.classList.remove("err"); st.textContent = "";
+        [["div", "Account “" + u + "” created! Your secret number (S/N):", ""], ["div", String(j.sn), "font-size:32px;letter-spacing:.14em;color:#fff;margin:8px 0;user-select:all"], ["div", "Save this number now. You need it to recover your account, and the email may not arrive.", "color:#f3c977"]]
+          .forEach(function (x) { var e = document.createElement(x[0]); e.textContent = x[1]; e.style.cssText = x[2]; st.appendChild(e); }); st.scrollIntoView({ block: "center" }); }
+      else if (j && j.ok) { f.reset(); say(j.message || ("Account “" + u + "” created! Your secret number was sent to " + m + ".")); }
       else say((j && j.error) || "Registration failed.", true);
     }).catch(function (x) { say((x && x.msg) || "Registration failed.", true); })
       .then(function () { sb.disabled = false; cfReset(); });
