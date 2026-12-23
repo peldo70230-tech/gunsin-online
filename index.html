@@ -113,7 +113,7 @@ a { color: inherit; }
 .home h1 { animation: rise 1.4s cubic-bezier(.2,.7,.2,1) both .55s; }
 .home .tag, .trio, .home .actions { animation: rise 1.2s cubic-bezier(.2,.7,.2,1) both .8s; }
 @keyframes rise { from { opacity: 0; transform: translateY(30px) scale(.96); filter: blur(6px); } }
-.home .han { background: linear-gradient(100deg, var(--ivory) 40%, #fff6dc 50%, var(--ivory) 60%); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
+.home .han { background: linear-gradient(100deg, #d9ae5c 0%, #c8963f 38%, #fff0bd 50%, #c8963f 62%, #d9ae5c 100%); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
   animation: rise 1.4s cubic-bezier(.2,.7,.2,1) both .3s, shine 7s ease-in-out infinite 2s; text-shadow: none; filter: drop-shadow(0 6px 30px rgba(0,0,0,.7)) drop-shadow(0 0 24px rgba(255,140,80,.35)); }
 @keyframes shine { 0%, 60% { background-position: 100% 0; } 100% { background-position: -100% 0; } }
 .panel { opacity: 0; transform: translateY(40px) rotateX(8deg); transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
@@ -910,7 +910,6 @@ window.gunsinThree = function () {
         <button class="tab" role="tab" data-rank="honor" aria-selected="false" aria-controls="rank-panel">Honor</button>
         <button class="tab" role="tab" data-rank="class" aria-selected="false" aria-controls="rank-panel">Top per class</button>
         <button class="tab" role="tab" data-rank="guild" aria-selected="false" aria-controls="rank-panel">Guild</button>
-        <button class="tab" role="tab" data-rank="vote" aria-selected="false" aria-controls="rank-panel">Vote Event</button>
       </div>
       <div class="rank-wrap" id="rank-panel" role="tabpanel"></div>
       <p class="updated" id="rank-updated"></p>
