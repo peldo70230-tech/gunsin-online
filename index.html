@@ -114,7 +114,9 @@ a { color: inherit; }
 .home .tag, .trio, .home .actions { animation: rise 1.2s cubic-bezier(.2,.7,.2,1) both .8s; }
 @keyframes rise { from { opacity: 0; transform: translateY(30px) scale(.96); filter: blur(6px); } }
 .home .han { background: linear-gradient(105deg, #a87a3a 0%, #a87a3a 7%, #8a5e2a 15%, #c79a55 25%, #f6e6c2 32%, #c79a55 39%, #7d5426 51%, #b98a48 61%, #e9cf9a 69%, #b98a48 77%, #8a5e2a 86%, #a87a3a 93%, #a87a3a 100%); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
-  animation: rise 1.4s cubic-bezier(.2,.7,.2,1) both .3s, hangold 9s linear infinite; text-shadow: none; filter: drop-shadow(0 1px 0 rgba(60,34,8,.9)) drop-shadow(0 6px 26px rgba(0,0,0,.7)) drop-shadow(0 0 22px rgba(214,150,70,.28)); }
+  animation: rise 1.4s cubic-bezier(.2,.7,.2,1) both .3s, hangold 5s linear infinite, hanfloat 6s ease-in-out infinite, hanglow 3.5s ease-in-out infinite; text-shadow: none; will-change: translate, filter; }
+@keyframes hanfloat { 0%, 100% { translate: 0 -5px; rotate: -.5deg; scale: 1; } 50% { translate: 0 7px; rotate: .5deg; scale: 1.025; } }
+@keyframes hanglow { 0%, 100% { filter: drop-shadow(0 1px 0 rgba(60,34,8,.9)) drop-shadow(0 6px 22px rgba(0,0,0,.7)) drop-shadow(0 0 12px rgba(214,150,70,.18)); } 50% { filter: drop-shadow(0 1px 0 rgba(60,34,8,.9)) drop-shadow(0 6px 22px rgba(0,0,0,.7)) drop-shadow(0 0 34px rgba(230,165,80,.6)); } }
 @keyframes hangold { from { background-position: 200% 0; } to { background-position: 0% 0; } }
 @keyframes shine { 0%, 60% { background-position: 100% 0; } 100% { background-position: -100% 0; } }
 .panel { opacity: 0; transform: translateY(40px) rotateX(8deg); transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
