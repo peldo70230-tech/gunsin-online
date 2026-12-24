@@ -828,7 +828,7 @@ window.gunsinThree = function () {
             <label class="terms" for="shop-terms"><input type="checkbox" id="shop-terms"><span>I have read and accept the <a href="#rules">donation terms</a>: Donation Coins are virtual items delivered to my character right after payment, so all donations are <b>final and non-refundable</b>. A payment dispute or chargeback leads to removal of the coins and items and a ban of the account.</span></label>
             <div id="pp-buttons" class="pp-buttons"></div>
             <button class="btn" id="shop-buy" type="button" disabled>Order by bank transfer</button>
-            <p class="acc-sub center" id="shop-status">Donations open on 1 January.</p>
+            <p class="acc-sub center" id="shop-status">Donations are not available right now. Please try again later.</p>
             <div class="payinfo" id="payinfo" hidden></div>
           </section>
           <section class="dcard d-act">
@@ -1491,7 +1491,7 @@ window.gunsinThree = function () {
         document.getElementById("coin-hint").textContent = CPE + " Donation Coins = 1 € · from " + fmtNum(CMIN) + " to " + fmtNum(CMAX) + " (minimum " + (CMIN / CPE) + " €)"; packLabels(); }
       shopUpd();
       document.getElementById("shop-buy").disabled = !shopOn;
-      document.getElementById("shop-status").textContent = (shopOn || j.paypal) ? "" : "Donations open on 1 January.";
+      document.getElementById("shop-status").textContent = (shopOn || j.paypal) ? "" : "Donations are not available right now. Please try again later.";
       document.getElementById("shop-buy").hidden = !shopOn;
     }).catch(function () {});
   }
