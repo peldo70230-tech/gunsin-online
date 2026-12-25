@@ -1501,11 +1501,12 @@ window.gunsinThree = function () {
   function voteRender(j) {
     var el = document.getElementById("vote-list");
     if (!j || !j.ok || !j.enabled) { el.innerHTML = '<p class="acc-sub">Voting is not open yet.</p>'; return; }
-    document.getElementById("vote-info").textContent = "Reward per vote: " + j.reward + ". Vote, then come back and claim it for the selected character.";
+    document.getElementById("vote-info").textContent = "Reward per vote: " + j.reward + ". It is sent automatically to the selected character after you vote.";
     var h = "";
     j.sites.forEach(function (v) {
       var w = v.wait > 0 ? "Again in " + Math.floor(v.wait / 3600) + " h " + Math.floor((v.wait % 3600) / 60) + " min" : "Every " + v.hours + " h";
-      var st = voteState[v.id];
+      var st = v.confirmed || (voteState[v.id] && !v.auto);
+      if (v.wait > 0 && voteState[v.id]) { delete voteState[v.id]; stat("vote-status", "Thank you for voting! Your reward was sent. Log in to the game to receive it."); }
       var btn = v.wait > 0 ? '<button class="btn" type="button" disabled>Voted</button>'
         : st ? '<button class="btn primary" type="button" data-claim="' + v.id + '">Claim reward</button>'
         : '<button class="btn" type="button" data-vote="' + v.id + '">Vote</button>';
@@ -1536,13 +1537,14 @@ window.gunsinThree = function () {
     var b = e.target.closest ? e.target.closest("button") : null; if (!b) return;
     var vs = b.getAttribute("data-vote"), cs = b.getAttribute("data-claim");
     if (vs) {
+      var vc = curChar(); if (!vc && ME && ME.chars && ME.chars.length) return stat("vote-status", "Choose a character first.", true);
       var win = null; try { win = window.open("about:blank", "_blank"); } catch (x) {}
       b.disabled = true; stat("vote-status", "Opening the vote page…");
-      apiCall("/vote/start", { token: TOKEN, site: +vs }).then(function (j) {
+      apiCall("/vote/start", { token: TOKEN, site: +vs, pid: vc ? vc.pid : 0 }).then(function (j) {
         if (needRelogin(j)) { if (win) win.close(); return; }
         if (!j.ok) { if (win) win.close(); stat("vote-status", j.error || "Error.", true); b.disabled = false; return; }
         if (win) { try { win.opener = null; } catch (x) {} win.location = j.url; } else window.open(j.url, "_blank", "noopener");
-        voteState[vs] = Date.now(); stat("vote-status", "Vote on the opened page, then come back and click Claim reward.");
+        voteState[vs] = Date.now(); stat("vote-status", "Finish the vote on the opened page. The reward is sent automatically.");
         loadVotes();
       }).catch(function (x) { if (win) win.close(); stat("vote-status", x.msg || "Error.", true); b.disabled = false; });
     } else if (cs) {
@@ -1556,6 +1558,10 @@ window.gunsinThree = function () {
       }).catch(function (x) { stat("vote-status", x.msg || "Error.", true); b.disabled = false; });
     }
   });
+  /* Vote reward is sent by the server; refresh the list while we wait for the confirmation */
+  function votePending() { var n = Date.now(), k; for (k in voteState) if (n - voteState[k] < 1800000) return true; return false; }
+  window.addEventListener("focus", function () { if (TOKEN && votePending()) loadVotes(); });
+  setInterval(function () { if (TOKEN && !document.hidden && votePending()) loadVotes(); }, 20000);
   var ppLoaded = false;
   function termsOk() { var t = document.getElementById("shop-terms"); if (t && t.checked) return true; stat("shop-status", "Please accept the donation terms first (tick the box above the payment buttons).", true); return false; }
   function loadPayPal(cid) {
