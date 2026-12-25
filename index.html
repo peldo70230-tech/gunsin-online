@@ -1172,7 +1172,7 @@ window.gunsinThree = function () {
     "Archer": ["Wandering Archer", "Apprentice Archer", "Imperial Commander", "Expert Archer", "God of Bow", "Imperial General"],
     "Thief": ["Wandering Thief", "Thief Guild member", "Hitman", "I. Swordman", "Dark Shadow", "Unearthly Ghost"]
   };
-  function specName(r) { var t = TITLES[r.cls]; if (!t) return r.cls || ""; var s = parseInt(r.spec, 10); if (!(s >= 1)) s = 1; return t[Math.min(s, t.length) - 1]; }
+  function specName(r) { var t = TITLES[r.cls]; if (!t) return r.cls || ""; var s = parseInt(r.spec, 10); if (!(s >= 1)) s = 1; var i = 0; while (s > 1) { s = s >> 1; i++; } return t[Math.min(i, t.length - 1)]; }
   var CLSIMG = { "Knight": "knight", "Mage": "mage", "Archer": "archer", "Thief": "thief" };
   function classIcon(c) { var f = CLSIMG[c]; return f ? '<img class="cico" src="assets/cls_' + f + '.png" width="36" height="36" alt="' + esc(c) + '" title="' + esc(c) + '" loading="lazy">' : esc(c); }
   function medal(n) { var c = n === 1 ? ["#f5c542", "#b8860b"] : n === 2 ? ["#e3edf5", "#7f9bb3"] : ["#e8955a", "#9a4f1e"];
