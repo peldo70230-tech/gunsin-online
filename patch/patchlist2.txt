@@ -1,12 +1,13 @@
-#GUNSIN-PATCHLIST 2026-12-25 17:45:23
+#GUNSIN-PATCHLIST 2026-12-26 12:20:35
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
-35abeeff09d5abe53babf79922565493|1191709|0|data\Config\config.pk
+86990b90097956cec821d3f1d839706a|1191712|0|data\Config\config.pk
 e15365175370a59270115e1117ecb505|6866|1915|data\Config\GunsinQuestMobs.txt
 d7854124a6893d8ba76049d5cb7978e9|6831|630|data\Effect\Sprite\explosion01.dat
 532e7b73936b8983528bf46149e1c4bf|16512|4517|data\Effect\Tex\Gunma028_01.gtx
 e144d9f670c0379e64471dd630ae450c|3126|0|data\HyperText\bof8005.bmp
 adaa11ca6da7afd007a8d443246de851|1782|0|data\HyperText\buff_honor.bmp
+7dcd98473393305bc3f7490912fad844|1784|0|data\HyperText\buff058.BMP
 a45f85d1f7e8260d0cf32190e3259b83|921654|160842|data\HyperText\event_bg.bmp
 3a66f3a7f5fc176b90e7e269b7ea5df9|4462|342|data\HyperText\gunsin_dropslot.bmp
 62902548c5830b59012bd7e71070b837|4152|1110|data\HyperText\item002.bmp
@@ -849,7 +850,7 @@ dbb678f0fcc1bf1991b1b7b26865125f|12|0|data\profile\[1]IC_QUEST.sys
 b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IG_QUEST.sys
 b1896e4151fa593f0a2c45bd6c197744|808|0|data\profile\[1]Intense.sys
-419b79cc6ffc8c653b189f3a5c1ac689|21764|1890|data\profile\[1]Intense_Inven.sys
+467187b31de5232fbdcee6024d72a8a9|21892|1915|data\profile\[1]Intense_Inven.sys
 f98e6b25b0bbdcd69bc02f35fb735813|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]IntenseARCH.sys
 622dd874d471d6a77afa2d36d9b9760d|808|0|data\profile\[1]Intensee.sys
@@ -861,6 +862,9 @@ f98e6b25b0bbdcd69bc02f35fb735813|12|0|data\profile\[1]Intense_QUEST.sys
 63139b3148a43486cf337d1e02a24887|808|0|data\profile\[1]IntenseTHIEF.sys
 5ab4b0f2d56ff3cc925d47ebc7cc85a3|2180|294|data\profile\[1]IntenseTHIEF_Inven.sys
 dbb678f0fcc1bf1991b1b7b26865125f|12|0|data\profile\[1]IntenseTHIEF_QUEST.sys
+7b651e2c83a9bba0bed3974c07c95ee0|808|0|data\profile\[1]Jessie.sys
+bec2ee50d4ad79397115ef64f9579188|2948|373|data\profile\[1]Jessie_Inven.sys
+5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Jessie_QUEST.sys
 1be329ba33113a6e9b8b6d3dbc37a234|808|0|data\profile\[1]kjjj.sys
 abad7cda0e692400fe78f085abfc471f|772|0|data\profile\[1]kjjj_Inven.sys
 b9e24ba654cc4b15369c6b5ae95a068a|12|0|data\profile\[1]kjjj_QUEST.sys
@@ -873,9 +877,9 @@ d4b4bd4ce65ad76a19175b49a2a3c408|9220|858|data\profile\[1]mage1_Inven.sys
 14f9e644e810fefc30202cd22d03f291|808|0|data\profile\[1]qwe.sys
 5c668a9edd7eefd56de66730a06bb22e|4100|492|data\profile\[1]qwe_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]qwe_QUEST.sys
-a287c1f66310de2adcedf002b6f44ad7|808|0|data\profile\[1]Riki.sys
-82bd8da5f0b493f92d0d4daadc9b541d|4356|504|data\profile\[1]Riki_Inven.sys
-5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Riki_QUEST.sys
+27eeac16d9de3ffdc927f8de11b13c14|808|0|data\profile\[1]Riki.sys
+32ec902ef1339914ef96d398f253279d|1028|0|data\profile\[1]Riki_Inven.sys
+f176444187f9d462a2c315335851950d|12|0|data\profile\[1]Riki_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]sad.sys
 f53b248b66784cbe5f8fe924cd885a57|132|0|data\profile\[1]sad_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]sad_QUEST.sys
