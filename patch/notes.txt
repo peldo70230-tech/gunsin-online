@@ -4,9 +4,11 @@
 
 Update 27.12.2026
 - Medium Medicine (300 HP) is cheaper: 50 geons (was 70)
-- Small Magic Potion (300 MP) is now sold by the merchants who sell HP medicine: 100 geons, up to 150 per day per account
+- Small Magic Potion (300 MP) is now sold by the merchants who sell HP medicine: 100 geons, bound, up to 150 per day per account
 - Stone of BlackSmith (6/6) is cheaper: 200,000 geons (was 500,000)
+- Kal Shop: Baked Eel and Eel Soup, 5 for 10 coins (Scrolls tab)
 - Picture of Hell now also gives 500x Medium Medicine and 50x Small Magic Potion (bound) to every player who completes it
+- Launcher: other games running on your PC no longer stop the HD textures download
 
 Update 23.12.2026
 - Honor Shop: accessories, skill books, Honor Talismans and Guardian weapons, with prices shown in the item description
