@@ -1292,10 +1292,15 @@ window.gunsinThree = function () {
     if (!window.fetch || location.protocol === "file:") return;
     function get(u) { return fetch(u + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }); }
     get("https://api.gunsinonline.com/ranking").catch(function () { return null; })
-      .then(function (j) { return j && Array.isArray(j.level) ? j : get("ranking.json"); })
-      .then(function (j) { if (j && Array.isArray(j.level)) { data = j; live = true; render(curKind); } }).catch(function () {});
+      .then(function (j) {
+        if (j && Array.isArray(j.level)) { data = j; live = true; render(curKind); return; }
+        if (live) return;   /* server briefly unavailable: keep the last live data */
+        return get("ranking.json").then(function (k) { if (k && Array.isArray(k.level)) { data = k; render(curKind); } });
+      }).catch(function () {});
   }
-  loadRanking(); setInterval(loadRanking, 120000);
+  loadRanking(); setTimeout(loadRanking, 8000);   /* the first visit may trigger a fresh ranking on the server */
+  setInterval(function () { if (!document.hidden) loadRanking(); }, 30000);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) loadRanking(); });
 
 
   /* Old UI / New UI video tabs */
