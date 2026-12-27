@@ -8,6 +8,8 @@ Update 27.12.2026
 - Stone of BlackSmith (6/6) is cheaper: 200,000 geons (was 500,000)
 - Kal Shop: Baked Eel and Eel Soup, 5 for 10 coins (Scrolls tab)
 - Picture of Hell now also gives 500x Medium Medicine and 50x Small Magic Potion (bound) to every player who completes it
+- Doggebi with a Mask of Black Crow (49) now has the same drop as Drunken Doggebi (48), and Black Panther (50) drops more talismans
+- Fixed: Saving Scroll of Location and Moving Scroll of Location now work
 - Launcher: other games running on your PC no longer stop the HD textures download
 
 Update 23.12.2026
