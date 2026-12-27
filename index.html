@@ -1287,10 +1287,12 @@ window.gunsinThree = function () {
   }
   document.querySelectorAll(".tab").forEach(function (b) { b.addEventListener("click", function () { render(b.getAttribute("data-rank")); }); });
   render("level");
-  /* Live ranking: ranking.json is refreshed from the game database by the server PC */
+  /* Live ranking: read from the game server (api /ranking); ranking.json is only a fallback */
   function loadRanking() {
     if (!window.fetch || location.protocol === "file:") return;
-    fetch("ranking.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; })
+    function get(u) { return fetch(u + "?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }); }
+    get("https://api.gunsinonline.com/ranking").catch(function () { return null; })
+      .then(function (j) { return j && Array.isArray(j.level) ? j : get("ranking.json"); })
       .then(function (j) { if (j && Array.isArray(j.level)) { data = j; live = true; render(curKind); } }).catch(function () {});
   }
   loadRanking(); setInterval(loadRanking, 120000);
