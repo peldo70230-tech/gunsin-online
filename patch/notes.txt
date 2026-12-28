@@ -4,6 +4,11 @@
 
 Update 28.12.2026
 - Enchanting talismans is faster: 2 seconds instead of 5
+- Baked Eel and Eel Soup now stay active after you die or relog, and their time is paused while you are offline
+- Vote Reward Box can now be opened every 23 hours (was 24), same as voting
+- Fixed: buff icons (Stone of EXP, scrolls, Baked Eel, Eel Soup) could be missing after relog while the buff was active
+- Fixed: Baked Eel and Eel Soup now show the correct remaining time
+- Fixed: four scroll buffs had the wrong name on their icon (Power Improvement, Damage Reduction and both Explosive Blow scrolls)
 
 Update 27.12.2026
 - Medium Medicine (300 HP) is cheaper: 50 geons (was 70)

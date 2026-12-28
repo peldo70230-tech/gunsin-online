@@ -1,7 +1,7 @@
-#GUNSIN-PATCHLIST 2026-12-28 03:42:40
+#GUNSIN-PATCHLIST 2026-12-28 05:36:33
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
-c46ffb4d5414bd59fe900be975d86494|1191704|0|data\Config\config.pk
+28b8da76aca5b11a1f4e1c4f0b5d0ac1|1191750|0|data\Config\config.pk
 e15365175370a59270115e1117ecb505|6866|1915|data\Config\GunsinQuestMobs.txt
 d7854124a6893d8ba76049d5cb7978e9|6831|630|data\Effect\Sprite\explosion01.dat
 532e7b73936b8983528bf46149e1c4bf|16512|4517|data\Effect\Tex\Gunma028_01.gtx
@@ -816,7 +816,7 @@ bbb1ac325a085a8f908b505bafbf22eb|808|0|data\profile\[1]dsad.sys
 f364f239fe62fd5de7b1331265a3e45f|1796|0|data\profile\[1]dsad_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]dsad_QUEST.sys
 bf22ac7e270c30f5902d7c02847cadbd|808|0|data\profile\[1]dsd.sys
-9537a09fe264bf17134196e4de44d201|4868|525|data\profile\[1]dsd_Inven.sys
+5745393be3ebbbcaf748ef17c49e0b3f|4868|529|data\profile\[1]dsd_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]dsd_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]dsds.sys
 5e21a9556794471aab464dee64554ac0|772|0|data\profile\[1]dsds_Inven.sys
@@ -849,8 +849,8 @@ dbb678f0fcc1bf1991b1b7b26865125f|12|0|data\profile\[1]IC_QUEST.sys
 3378dafabf202f32b7fafbca55ed8c4f|808|0|data\profile\[1]IG.sys
 b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IG_QUEST.sys
-ba60d8106a01b1ed017b0b94fcb45b74|808|0|data\profile\[1]Intense.sys
-c5b9cd9d31c083f05bc50c9f57b92dc4|22020|1904|data\profile\[1]Intense_Inven.sys
+790d217fad588d8cb75517b80c5d5782|808|0|data\profile\[1]Intense.sys
+d242ecca71cb808e141f94ab30d71c22|22276|1923|data\profile\[1]Intense_Inven.sys
 dcdb8a587726ee0da8c9f3c66087f679|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]IntenseARCH.sys
 622dd874d471d6a77afa2d36d9b9760d|808|0|data\profile\[1]Intensee.sys
@@ -859,9 +859,9 @@ dcdb8a587726ee0da8c9f3c66087f679|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]Intenseee.sys
 4fa37460efcf5bc7cb08ea28dcbba641|1156|0|data\profile\[1]Intenseee_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Intenseee_QUEST.sys
-954f0fec198ce5fbb128a95f8da05699|808|0|data\profile\[1]IntenseIC.sys
-8218289dd0e99d076d1abecc4ba9ca46|8452|821|data\profile\[1]IntenseIC_Inven.sys
-5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IntenseIC_QUEST.sys
+01ae99cf6f9395abd3912b48d2245711|808|0|data\profile\[1]IntenseIC.sys
+e75f3a98cd9e0c26006237f0aa6c4b79|8964|853|data\profile\[1]IntenseIC_Inven.sys
+3ca0fc8627352f7c8e8b0ff2909184c4|20|0|data\profile\[1]IntenseIC_QUEST.sys
 63139b3148a43486cf337d1e02a24887|808|0|data\profile\[1]IntenseTHIEF.sys
 5ab4b0f2d56ff3cc925d47ebc7cc85a3|2180|294|data\profile\[1]IntenseTHIEF_Inven.sys
 dbb678f0fcc1bf1991b1b7b26865125f|12|0|data\profile\[1]IntenseTHIEF_QUEST.sys
@@ -881,7 +881,7 @@ d4b4bd4ce65ad76a19175b49a2a3c408|9220|858|data\profile\[1]mage1_Inven.sys
 5c668a9edd7eefd56de66730a06bb22e|4100|492|data\profile\[1]qwe_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]qwe_QUEST.sys
 b138bacd7ce91e68bd846d78416b410c|808|0|data\profile\[1]Riki.sys
-b455f4ede4eba6fa263d62d42dde0fb4|8964|817|data\profile\[1]Riki_Inven.sys
+d9a27804123b7004056186110fe18296|8324|804|data\profile\[1]Riki_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Riki_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]sad.sys
 f53b248b66784cbe5f8fe924cd885a57|132|0|data\profile\[1]sad_Inven.sys
@@ -1156,7 +1156,7 @@ d4a3f417aad25227bea9e60c360d0364|8456|314|data\UI\stari-tab1-on.bmp
 825a7bd39be861ce13266c78bd1d2a35|8454|321|data\UI\stari-tab2-on.bmp
 ab59a8d6c6f47b4b567e8a8cf2ee01e1|1134534|1170|data\UI\UI-boo-back.bmp
 a6335895ea1de4158063cfd1b908714e|1463768|42687|data\UI\UI-Login-popup-image.bmp
-9144c3cb4e3de687de47ed3462d6ab65|334848|151858|Engine.dll
+2b033052074e2b2a58830a1b5c8f0df2|335360|152270|Engine.dll
 3e02106fadecd3f29c92016d8c229d14|172032|0|GunsinLauncher.exe
 1b9e1ac2a41bfc5a15af3e6e6be60db0|30890|13056|map\lib\stone01.gb
 00b198a5963b78f3741a47d3a0a3b1eb|618944|188425|MSVCP140.dll
