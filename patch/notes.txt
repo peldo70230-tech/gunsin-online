@@ -2,6 +2,9 @@
 # Najnoviji update pisi NA VRH. Redovi koji pocinju sa # se ne prikazuju.
 # Poslije izmjene pokreni OBJAVI_UPDATE.bat
 
+Update 28.12.2026
+- Enchanting talismans is faster: 2 seconds instead of 5
+
 Update 27.12.2026
 - Medium Medicine (300 HP) is cheaper: 50 geons (was 70)
 - Small Magic Potion (300 MP) is now sold by the merchants who sell HP medicine: 100 geons, bound, up to 150 per day per account
