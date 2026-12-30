@@ -2,6 +2,14 @@
 # Najnoviji update pisi NA VRH. Redovi koji pocinju sa # se ne prikazuju.
 # Poslije izmjene pokreni OBJAVI_UPDATE.bat
 
+Update 30.12.2026
+- Fixed: item drops were sometimes not visible on the ground
+- Fixed: Staggering Blow bug when you hit a mob with a normal attack first
+- Fixed: using Speed up Medicine twice quickly no longer removes your speed buff
+- Fixed: answering the AFK check no longer opens the menu bound to that key
+- Quest teleport for the assassin heads quest now takes you to the assassin whose head you still need, then to the NPC
+- Same for other quests that need items from several different mobs
+
 Update 28.12.2026
 - Enchanting talismans is faster: 2 seconds instead of 5
 - Baked Eel and Eel Soup now stay active after you die or relog, and their time is paused while you are offline
