@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-31 02:25:37
+#GUNSIN-PATCHLIST 2026-12-31 02:41:48
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
 2c772bbe4001f384ba3d627350c1a905|1191750|0|data\Config\config.pk
@@ -816,7 +816,7 @@ bbb1ac325a085a8f908b505bafbf22eb|808|0|data\profile\[1]dsad.sys
 f364f239fe62fd5de7b1331265a3e45f|1796|0|data\profile\[1]dsad_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]dsad_QUEST.sys
 587762a1d065d51ab7fb4def1d05e310|808|0|data\profile\[1]dsd.sys
-5745393be3ebbbcaf748ef17c49e0b3f|4868|529|data\profile\[1]dsd_Inven.sys
+877bd3f2dcf2c5ad6a5625ef3d225375|5764|614|data\profile\[1]dsd_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]dsd_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]dsds.sys
 5e21a9556794471aab464dee64554ac0|772|0|data\profile\[1]dsds_Inven.sys
@@ -880,8 +880,8 @@ d4b4bd4ce65ad76a19175b49a2a3c408|9220|858|data\profile\[1]mage1_Inven.sys
 14f9e644e810fefc30202cd22d03f291|808|0|data\profile\[1]qwe.sys
 5c668a9edd7eefd56de66730a06bb22e|4100|492|data\profile\[1]qwe_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]qwe_QUEST.sys
-b138bacd7ce91e68bd846d78416b410c|808|0|data\profile\[1]Riki.sys
-d9a27804123b7004056186110fe18296|8324|804|data\profile\[1]Riki_Inven.sys
+770ba51ed441c4425d1c2153559de078|808|0|data\profile\[1]Riki.sys
+bbd46a31a5e8e5c0b686fc5ee9c4ba68|8836|840|data\profile\[1]Riki_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Riki_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]sad.sys
 f53b248b66784cbe5f8fe924cd885a57|132|0|data\profile\[1]sad_Inven.sys
