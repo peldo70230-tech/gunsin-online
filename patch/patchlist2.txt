@@ -1,4 +1,4 @@
-#GUNSIN-PATCHLIST 2026-12-31 06:49:23
+#GUNSIN-PATCHLIST 2026-12-31 18:58:39
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
 2c772bbe4001f384ba3d627350c1a905|1191750|0|data\Config\config.pk
@@ -850,7 +850,7 @@ dbb678f0fcc1bf1991b1b7b26865125f|12|0|data\profile\[1]IC_QUEST.sys
 b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IG_QUEST.sys
 ba60d8106a01b1ed017b0b94fcb45b74|808|0|data\profile\[1]Intense.sys
-9f486e031c6773e258efbfdaad186238|22020|1901|data\profile\[1]Intense_Inven.sys
+a300da3d1e57a67261f9118f0b2d0e5f|22020|1905|data\profile\[1]Intense_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]IntenseARCH.sys
 622dd874d471d6a77afa2d36d9b9760d|808|0|data\profile\[1]Intensee.sys
@@ -860,13 +860,13 @@ ba60d8106a01b1ed017b0b94fcb45b74|808|0|data\profile\[1]Intense.sys
 4fa37460efcf5bc7cb08ea28dcbba641|1156|0|data\profile\[1]Intenseee_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Intenseee_QUEST.sys
 81953d87d972deb9337f1874791f449d|808|0|data\profile\[1]IntenseIC.sys
-908e894d5763f14795f48e7c9344ff34|8452|795|data\profile\[1]IntenseIC_Inven.sys
+533119d4dc1d9116b565c17eba5d7f16|8452|807|data\profile\[1]IntenseIC_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IntenseIC_QUEST.sys
 63139b3148a43486cf337d1e02a24887|808|0|data\profile\[1]IntenseTHIEF.sys
 5ab4b0f2d56ff3cc925d47ebc7cc85a3|2180|294|data\profile\[1]IntenseTHIEF_Inven.sys
 dbb678f0fcc1bf1991b1b7b26865125f|12|0|data\profile\[1]IntenseTHIEF_QUEST.sys
 7b651e2c83a9bba0bed3974c07c95ee0|808|0|data\profile\[1]Jessie.sys
-86530430fe127bebae2be27d0b5f563a|8708|800|data\profile\[1]Jessie_Inven.sys
+46911b17e33e0de6e459d5c2deaa07bf|8196|868|data\profile\[1]Jessie_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Jessie_QUEST.sys
 1be329ba33113a6e9b8b6d3dbc37a234|808|0|data\profile\[1]kjjj.sys
 abad7cda0e692400fe78f085abfc471f|772|0|data\profile\[1]kjjj_Inven.sys
@@ -881,7 +881,7 @@ d4b4bd4ce65ad76a19175b49a2a3c408|9220|858|data\profile\[1]mage1_Inven.sys
 5c668a9edd7eefd56de66730a06bb22e|4100|492|data\profile\[1]qwe_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]qwe_QUEST.sys
 770ba51ed441c4425d1c2153559de078|808|0|data\profile\[1]Riki.sys
-bbd46a31a5e8e5c0b686fc5ee9c4ba68|8836|840|data\profile\[1]Riki_Inven.sys
+ebafa3a9769c8fd665b13614b76d25ac|8964|852|data\profile\[1]Riki_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Riki_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]sad.sys
 f53b248b66784cbe5f8fe924cd885a57|132|0|data\profile\[1]sad_Inven.sys
@@ -1156,7 +1156,7 @@ d4a3f417aad25227bea9e60c360d0364|8456|314|data\UI\stari-tab1-on.bmp
 825a7bd39be861ce13266c78bd1d2a35|8454|321|data\UI\stari-tab2-on.bmp
 ab59a8d6c6f47b4b567e8a8cf2ee01e1|1134534|1170|data\UI\UI-boo-back.bmp
 a6335895ea1de4158063cfd1b908714e|1463768|42687|data\UI\UI-Login-popup-image.bmp
-2dcfa4c8ad2148e73370d07451dbc3a8|344064|156621|Engine.dll
+2b592eef28ae98239adf8e5c48bb9866|344576|156820|Engine.dll
 3e02106fadecd3f29c92016d8c229d14|172032|0|GunsinLauncher.exe
 1b9e1ac2a41bfc5a15af3e6e6be60db0|30890|13056|map\lib\stone01.gb
 00b198a5963b78f3741a47d3a0a3b1eb|618944|188425|MSVCP140.dll
