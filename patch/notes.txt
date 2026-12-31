@@ -2,6 +2,12 @@
 # Najnoviji update pisi NA VRH. Redovi koji pocinju sa # se ne prikazuju.
 # Poslije izmjene pokreni OBJAVI_UPDATE.bat
 
+Update 31.12.2026
+- Old UI: the Guild window is back in the original old Kal style
+- New UI: the Guild tab is back in the Community window, next to Friend and Alumni
+- Guild window: Guild Info, Members Info, Alliance, Commission and Notice on separate pages
+- You can close the Guild window with Esc
+
 Update 30.12.2026
 - Fixed: item drops were sometimes not visible on the ground
 - Fixed: Staggering Blow bug when you hit a mob with a normal attack first
