@@ -9,6 +9,8 @@ Update 31.12.2026
 - You can close the Guild window with Esc
 - Guild window: Experience now shows the correct value
 - Prophet: new option [Reset All Skills], resets all your skills at once with one High-Grade Stone of Chance
+- Old UI: fixed clicking a name in the party list, it now targets that player (heal, buffs)
+- Old UI: party list is taller, HP of all 8 members is visible
 
 Update 30.12.2026
 - Fixed: item drops were sometimes not visible on the ground
