@@ -1168,9 +1168,9 @@ window.gunsinThree = function () {
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   var curKind = "level", live = false;
   var TITLES = {
-    "Knight": ["Wandering Knight", "Apprentice Knight", "Commander", "Vagabond Swordman", "God of Sword", "General"],
+    "Knight": ["Wandering Knight", "Apprentice Knight", "Vagabond Swordman", "Commander", "God of Sword", "General"],
     "Mage": ["Scholar", "Literary Man", "Hermit", "Chairperson of Joong-Bang", "Ascetic", "Military Adviser"],
-    "Archer": ["Wandering Archer", "Apprentice Archer", "Imperial Commander", "Expert Archer", "God of Bow", "Imperial General"],
+    "Archer": ["Wandering Archer", "Apprentice Archer", "Expert Archer", "Imperial Commander", "God of Bow", "Imperial General"],
     "Thief": ["Wandering Thief", "Thief Guild member", "Hitman", "I. Swordman", "Dark Shadow", "Unearthly Ghost"]
   };
   function specName(r) { var t = TITLES[r.cls]; if (!t) return r.cls || ""; var s = parseInt(r.spec, 10); if (!(s >= 1)) s = 1; var i = 0; while (s > 1) { s = s >> 1; i++; } return t[Math.min(i, t.length - 1)]; }
