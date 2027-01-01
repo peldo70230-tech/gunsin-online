@@ -1,8 +1,8 @@
-#GUNSIN-PATCHLIST 2026-12-31 22:33:02
+#GUNSIN-PATCHLIST 2027-01-01 02:14:40
 d41d8cd98f00b204e9800998ecf8427e|0|0|_test_pisanja.txt
 4057266fbed80cd79dc7ec4da8430fe0|314816|141752|CONCRT140.dll
-2c772bbe4001f384ba3d627350c1a905|1191750|0|data\Config\config.pk
-e15365175370a59270115e1117ecb505|6866|1915|data\Config\GunsinQuestMobs.txt
+3ff0db4a6a9892bbafc266340dca2691|1191937|0|data\Config\config.pk
+e202c8b6b09412cee28b0446435b1562|7194|1964|data\Config\GunsinQuestMobs.txt
 d7854124a6893d8ba76049d5cb7978e9|6831|630|data\Effect\Sprite\explosion01.dat
 532e7b73936b8983528bf46149e1c4bf|16512|4517|data\Effect\Tex\Gunma028_01.gtx
 e144d9f670c0379e64471dd630ae450c|3126|0|data\HyperText\bof8005.bmp
@@ -815,8 +815,8 @@ dbb678f0fcc1bf1991b1b7b26865125f|12|0|data\profile\[1]ddddd_QUEST.sys
 bbb1ac325a085a8f908b505bafbf22eb|808|0|data\profile\[1]dsad.sys
 f364f239fe62fd5de7b1331265a3e45f|1796|0|data\profile\[1]dsad_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]dsad_QUEST.sys
-4c4aba341c2ce1dd0878d5b6413061e8|808|0|data\profile\[1]dsd.sys
-8f8bb430aaca9b70819fa57fd2cd2305|4740|516|data\profile\[1]dsd_Inven.sys
+d0553b134868ec0f006d0fd3855fb2ce|808|0|data\profile\[1]dsd.sys
+9d42a78746eb220b557ad281508ba0f4|5508|603|data\profile\[1]dsd_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]dsd_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]dsds.sys
 5e21a9556794471aab464dee64554ac0|772|0|data\profile\[1]dsds_Inven.sys
@@ -850,7 +850,7 @@ dbb678f0fcc1bf1991b1b7b26865125f|12|0|data\profile\[1]IC_QUEST.sys
 b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]IG_QUEST.sys
 68a98370b03364970e92526375377627|808|0|data\profile\[1]Intense.sys
-3cda99c35a34f8e3db49e7807c75c830|22020|1900|data\profile\[1]Intense_Inven.sys
+8c6501c9622b8220725bc110731d3e37|21892|1890|data\profile\[1]Intense_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Intense_QUEST.sys
 970d0a732469dcc916cc07792cea1048|808|0|data\profile\[1]IntenseARCH.sys
 622dd874d471d6a77afa2d36d9b9760d|808|0|data\profile\[1]Intensee.sys
@@ -865,8 +865,8 @@ b593096b589ea725f868b42aeb00520d|1412|0|data\profile\[1]IG_Inven.sys
 63139b3148a43486cf337d1e02a24887|808|0|data\profile\[1]IntenseTHIEF.sys
 5ab4b0f2d56ff3cc925d47ebc7cc85a3|2180|294|data\profile\[1]IntenseTHIEF_Inven.sys
 dbb678f0fcc1bf1991b1b7b26865125f|12|0|data\profile\[1]IntenseTHIEF_QUEST.sys
-7b651e2c83a9bba0bed3974c07c95ee0|808|0|data\profile\[1]Jessie.sys
-46911b17e33e0de6e459d5c2deaa07bf|8196|868|data\profile\[1]Jessie_Inven.sys
+0b1667aedd605914d5da87479e07efbf|808|0|data\profile\[1]Jessie.sys
+92752e4361f1a59bab25636a436346e3|3076|354|data\profile\[1]Jessie_Inven.sys
 5868f47b23d307e5748b82a3fe76acac|12|0|data\profile\[1]Jessie_QUEST.sys
 1be329ba33113a6e9b8b6d3dbc37a234|808|0|data\profile\[1]kjjj.sys
 abad7cda0e692400fe78f085abfc471f|772|0|data\profile\[1]kjjj_Inven.sys
@@ -1162,7 +1162,7 @@ a6335895ea1de4158063cfd1b908714e|1463768|42687|data\UI\UI-Login-popup-image.bmp
 00b198a5963b78f3741a47d3a0a3b1eb|618944|188425|MSVCP140.dll
 53a70fa1407570d6ea1c134c7e81f7d1|33728|17713|MSVCP140_1.dll
 cd4f26f651b1312e481780e49a7e0e6e|261056|96948|MSVCP140_2.dll
-c3d618c33cbc304dbe4eb0483b937f53|3078598|0|uiset\new\data\HyperText\nui\script.pk
+22c1c7661da8cb6472ac809e07c85240|3078801|0|uiset\new\data\HyperText\nui\script.pk
 e24e5e930b3791f926112d1a15fa91f9|224|0|uiset\new\data\UI\action-prograss-l.bmp
 07df9f7157d44fab4fe867ab44d236ea|224|0|uiset\new\data\UI\action-prograss-r.bmp
 61c26164f9a324275c85e29cfb684d91|408714|2383|uiset\new\data\UI\info-inventory-image_dva_prozora.bmp
@@ -1183,7 +1183,7 @@ d17ca667f42addfccf9498bbb7a11bf8|308|0|uiset\new\data\UI\main-prograss-red-c.bmp
 50037a6468db4e7de309e67ca1f35748|74|0|uiset\new\data\UI\main-prograss-target mophp-r.bmp
 b9e44d0ed3f9e19e87d1154d858d0ce9|16438|5543|uiset\new\data\UI\stari-kompas.bmp
 64fc821badaad973f5f10b86f8486ba2|5709824|2330628|uiset\new\engine.exe
-60c3b727856159d366ee098fcff1a77c|2505681|0|uiset\old\data\HyperText\nui\script.pk
+76361a7f4ceee459292c7923f240edee|2505896|0|uiset\old\data\HyperText\nui\script.pk
 eeea15ad0983516869a4e8da980554c1|18596|3330|uiset\old\data\UI\700+_down.bmp
 9b482a579c523742d3a41fc903ac4c31|18596|3299|uiset\old\data\UI\700+_nor.bmp
 edd01c86577677d1bf5fa56e4ab41ddc|18596|2906|uiset\old\data\UI\700+_up.bmp

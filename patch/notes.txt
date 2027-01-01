@@ -2,6 +2,11 @@
 # Najnoviji update pisi NA VRH. Redovi koji pocinju sa # se ne prikazuju.
 # Poslije izmjene pokreni OBJAVI_UPDATE.bat
 
+Update 1.1.2027
+- 10 new daily quests for Dungeon 2 (level 50+), from the Daily Quest NPC in Temporary Fort
+- Daily Quest window: Dungeon 1 and Dungeon 2 quests are now separated
+- Demon Water Dragon Commander drops G32 gear with +6 Health (Knight, Archer) and +6 Wisdom (Mage), with a higher drop rate
+
 Update 31.12.2026
 - Old UI: the Guild window is back in the original old Kal style
 - New UI: the Guild tab is back in the Community window, next to Friend and Alumni
