@@ -6,6 +6,11 @@ Update 1.1.2027
 - 10 new daily quests for Dungeon 2 (level 50+), from the Daily Quest NPC in Temporary Fort
 - Daily Quest window: Dungeon 1 and Dungeon 2 quests are now separated
 - Demon Water Dragon Commander drops G32 gear with +6 Health (Knight, Archer) and +6 Wisdom (Mage), with a higher drop rate
+- Dungeon 1 daily quests (level 40-49) give 50% more EXP
+- Battlefield: new board with kills and deaths of every player (top 20 per team), press TAB to open or close it
+- Mix stones no longer stack, each stone takes its own inventory slot
+- Mix Master success rate now depends on weapon grade (mix and Imperial): G40-G45 40%, G48-G50 30%, G53 22%, G56 18%, G59 and above 15%
+- Fixed: some player names changed colour by mistake
 
 Update 31.12.2026
 - Old UI: the Guild window is back in the original old Kal style
