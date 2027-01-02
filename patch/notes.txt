@@ -2,6 +2,21 @@
 # Najnoviji update pisi NA VRH. Redovi koji pocinju sa # se ne prikazuju.
 # Poslije izmjene pokreni OBJAVI_UPDATE.bat
 
+Update 2.1.2027
+- E-Mok is now open for Knight and Archer from level 50 (Mage from level 65 as before)
+- E-Mok: Knight and Archer now hit much higher level monsters far more often
+- E-Mok: more EXP from Ghost of Smith, Ghost of Guard, Sealed Ghost and Small E-Moogi
+- E-Mok gear drop is now G50 armor, G53 weapons and G56 weapons (G55 and G59 removed)
+- Dungeon 3: Knight and Archer can enter from level 45 (Mage from level 50)
+- Dungeon 3 F7: Mage needs level 60, lower level Mages are moved to town
+- Daily quests: every kill counts as 2 for Knight and Archer (Mage stays at 1)
+- Picture of Hell: bosses now resist part of the magic damage
+- G46 armor drops much more often in Dungeon 1, Dungeon 2, from Doggebi monsters and Royal Tomb Keepers
+- G40, G45 and G48 weapons drop more often
+- G50 armor now has the same drop rate in Safe Hill, Dungeon 3 and E-Mok (lower in Safe Hill, higher on many Dungeon 3 monsters)
+- Dungeon 3: G50 weapons drop less often, G53 and G56 weapons are evened out; FoE: G56 weapons drop less often
+- Ctrl + mouse on a monster shows the updated drop list (E-Mok, Dungeon 1, Safe Hill)
+
 Update 1.1.2027
 - 10 new daily quests for Dungeon 2 (level 50+), from the Daily Quest NPC in Temporary Fort
 - Daily Quest window: Dungeon 1 and Dungeon 2 quests are now separated
